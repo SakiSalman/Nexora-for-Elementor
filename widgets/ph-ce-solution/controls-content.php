@@ -24,6 +24,8 @@ if ( ! function_exists( 'nexora_ph_ce_solution_register_content_controls' ) ) {
 			return;
 		}
 
+		require_once NEXORA_ELE_PATH . 'widgets/ph-ob-lib/lib.php';
+
 		// Pulled in here so the defaults function is available in this scope.
 		require_once __DIR__ . '/defaults.php';
 
@@ -221,7 +223,7 @@ if ( ! function_exists( 'nexora_ph_ce_solution_register_content_controls' ) ) {
 					'b830b08605' => esc_html__( 'Improve cold email deliverability', 'nexora-elementor' ),
 					'20614a6dbe' => esc_html__( 'Human touch in every outreach', 'nexora-elementor' ),
 					'7286789170' => esc_html__( 'Qualified sales meetings', 'nexora-elementor' ),
-				],
+				] + nexora_ph_ob_shared_icon_options(),
 				'default'     => '5c15cf1a97',
 				'description' => esc_html__( 'Design icon set for this section.', 'nexora-elementor' ),
 			]

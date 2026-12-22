@@ -1,0 +1,13 @@
+/* cm-process delta CSS: the rules the Content Marketing process design (CM7) adds on top of CE Process.
+   Every selector is scoped with .nexora-ph-ce-process .cm-tpl, so only the "B2B Content Marketing" template style uses them. */
+.nexora-ph-ce-process .cm-tpl .stk-panel .ce-v3{gap:10px}
+.nexora-ph-ce-process .cm-tpl .stk-panel .ce-v3-mail{font-size:12px;line-height:1.5;padding:10px 14px}
+.nexora-ph-ce-process .cm-tpl .stk-panel .ce-v3-mail p{margin-top:3px !important}
+.nexora-ph-ce-process .cm-tpl .stk-panel .ce-v3-subj{margin-bottom:4px}
+.nexora-ph-ce-process .cm-tpl .stk-panel .ce-v3-mail mark{padding:0 4px}
+.nexora-ph-ce-process .cm-tpl .ce-v3-seq.aw-seq5{display:grid !important;grid-template-columns:repeat(5,minmax(0,1fr)) !important;gap:6px !important}
+.nexora-ph-ce-process .cm-tpl .ce-v3-seq.aw-seq5 span{min-width:0;padding-left:4px !important;padding-right:4px !important;font-size:12px}
+.nexora-ph-ce-process .cm-tpl .stk-out{display:inline-flex;align-self:flex-start;width:auto;max-width:100%}
+.nexora-ph-ce-process .cm-tpl .stk-left{align-items:flex-start}
+.nexora-ph-ce-process .cm-tpl .fw-board{padding-bottom:56px}
+.nexora-ph-ce-process .cm-tpl .fw-mover{top:auto !important;bottom:12px !important;width:auto !important;white-space:nowrap}

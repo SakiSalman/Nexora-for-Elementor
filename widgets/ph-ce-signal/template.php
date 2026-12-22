@@ -66,7 +66,7 @@ $ce_mark_delays = static function ( string $html ): string {
 </div>
 <div class="ce-sig-grid">
 <div class="glass ce-acct reveal">
-<div class="ce-acct-h"><span class="icon-o" style="width: 42px; height: 42px; border-radius: 12px"><?php echo nexora_ph_ce_svg( $ce_acct_icon ); ?></span><div><strong><?php echo $ce_acct_name; ?></strong><small><?php echo $ce_acct_label; ?></small></div></div>
+<div class="ce-acct-h"><span class="icon-o" style="width: 42px; height: 42px; border-radius: 12px"><?php echo nexora_ph_ce_svg( $ce_acct_icon, 'a5f1cbccc8' ); ?></span><div><strong><?php echo $ce_acct_name; ?></strong><small><?php echo $ce_acct_label; ?></small></div></div>
 <span class="ce-lab"><?php echo $ce_sig_label; ?></span>
 <div class="ce-sigs"><?php foreach ( $ce_signals as $i => $row ) { $ce_delay = ( $i >= 4 ) ? ' style="animation-delay:' . ( 2 * $i ) . 's"' : ''; ?><span<?php echo $ce_delay; ?>><?php echo esc_html( $row['signal_text'] ); ?></span><?php } ?></div>
 </div>
@@ -78,7 +78,7 @@ $ce_mark_delays = static function ( string $html ): string {
 </div>
 </div>
 <div class="ce-stats reveal" style="display: flex; flex-direction: column; gap: 16px">
-<?php foreach ( $ce_stats as $i => $row ) { ?><div class="glass ce-stat"><span class="<?php echo 0 === $i ? 'icon' : 'icon-b'; ?>" style="width: 42px; height: 42px; border-radius: 12px"><?php echo nexora_ph_ce_svg( $row['signal_stat_icon'] ); ?></span><b class="grad-text"><?php echo esc_html( $row['signal_stat_value'] ); ?></b><small><?php echo esc_html( $row['signal_stat_label'] ); ?></small></div>
+<?php foreach ( $ce_stats as $i => $row ) { ?><div class="glass ce-stat"><span class="<?php echo 0 === $i ? 'icon' : 'icon-b'; ?>" style="width: 42px; height: 42px; border-radius: 12px"><?php echo nexora_ph_ce_svg( $row['signal_stat_icon'], 'fb04fde6c8' ); ?></span><b class="grad-text"><?php echo esc_html( $row['signal_stat_value'] ); ?></b><small><?php echo esc_html( $row['signal_stat_label'] ); ?></small></div>
 <?php } ?></div>
 </div>
 <a class="btn btn-dark sheen reveal" href="<?php echo $ce_button['url']; ?>"<?php echo $ce_button['target'] . $ce_button['rel']; ?> style="align-self: center"><?php echo $ce_button_text; ?> <svg class="btn-arr" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"></path><path d="M8 7h9v9"></path></svg></a>

@@ -59,6 +59,11 @@
 			alt: '',
 			points: [],
 		};
+		// The default image travels as the design path assets/impact.webp; map it to the plugin image URL
+		// (data-ph-base) so it does not resolve against the page URL.
+		if (current.image && typeof NexoraPH.asset === 'function') {
+			current = Object.assign({}, current, { image: NexoraPH.asset(this.root, current.image) });
+		}
 
 		this.queueTabSync();
 

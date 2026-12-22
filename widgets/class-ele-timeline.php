@@ -82,10 +82,11 @@ class Nexora_Timeline_Widget extends Nexora_Ele_Widget_Base {
 	}
 
 	/**
-	 * Elementor compatibility.
+	 * Elementor compatibility: keep the inner wrapper when optimized markup is off,
+	 * so Advanced > Layout margin/padding (and background/border) have a target.
 	 */
 	public function has_widget_inner_wrapper(): bool {
-		return false;
+		return ! \Elementor\Plugin::$instance->experiments->is_feature_active( 'e_optimized_markup' );
 	}
 
 	/**

@@ -12,6 +12,8 @@ if ( ! defined( 'ABSPATH' ) ) {
 use Elementor\Controls_Manager;
 use Elementor\Repeater;
 
+require_once __DIR__ . '/controls-ob.php';
+
 if ( ! function_exists( 'nexora_ph_impact_register_content_controls' ) ) {
 	/**
 	 * Register content controls. Defaults are the original design copy.
@@ -45,6 +47,33 @@ if ( ! function_exists( 'nexora_ph_impact_register_content_controls' ) ) {
 
 		$widget->end_controls_section();
 
+		$widget->start_controls_section(
+			'section_impact_template',
+			[
+				'label' => esc_html__( 'Template style', 'nexora-elementor' ),
+				'tab'   => Controls_Manager::TAB_CONTENT,
+			]
+		);
+		$widget->add_control(
+			'impact_template',
+			[
+				'label'       => esc_html__( 'Template style', 'nexora-elementor' ),
+				'type'        => Controls_Manager::SELECT,
+				'render_type' => 'template',
+				'default'     => 'default',
+				'options'     => [
+					'default'  => esc_html__( 'Default (image + tab panel)', 'nexora-elementor' ),
+					'ob-brand' => esc_html__( 'Template 2: Brand protection tabs', 'nexora-elementor' ),
+					'abm-expertise' => esc_html__( 'Template 3: ABM expertise tabs', 'nexora-elementor' ),
+				],
+			]
+		);
+		$widget->end_controls_section();
+
+		if ( function_exists( 'nexora_ph_impact_ob_register_controls' ) ) {
+			nexora_ph_impact_ob_register_controls( $widget );
+		}
+
 		if ( ! function_exists( 'nexora_ph_register_mapped_controls' ) ) {
 			require_once NEXORA_ELE_PATH . 'includes/ph-content.php';
 		}
@@ -57,8 +86,9 @@ if ( ! function_exists( 'nexora_ph_impact_register_content_controls' ) ) {
 		$widget->start_controls_section(
 			'section_impact_tabs',
 			[
-				'label' => esc_html__( 'Tabs', 'nexora-elementor' ),
-				'tab'   => Controls_Manager::TAB_CONTENT,
+				'label'     => esc_html__( 'Tabs', 'nexora-elementor' ),
+				'tab'       => Controls_Manager::TAB_CONTENT,
+				'condition' => [ 'impact_template!' => [ 'ob-brand', 'abm-expertise' ] ],
 			]
 		);
 
@@ -141,5 +171,7 @@ if ( ! function_exists( 'nexora_ph_impact_register_content_controls' ) ) {
 		);
 
 		$widget->end_controls_section();
+		require_once NEXORA_ELE_PATH . 'includes/ph-tpl.php';
+		nexora_ph_tpl_setup( $widget, 'ph-impact', 'impact_template', [ 'em' => esc_html__( 'Email Marketing', 'nexora-elementor' ) ] );
 	}
 }

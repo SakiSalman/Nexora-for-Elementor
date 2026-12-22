@@ -24,6 +24,8 @@ if ( ! function_exists( 'nexora_ph_li_signal_register_content_controls' ) ) {
 			return;
 		}
 
+		require_once NEXORA_ELE_PATH . 'widgets/ph-ob-lib/lib.php';
+
 		require_once __DIR__ . '/defaults.php';
 
 		$d = nexora_ph_li_signal_defaults();
@@ -44,6 +46,25 @@ if ( ! function_exists( 'nexora_ph_li_signal_register_content_controls' ) ) {
 			]
 		);
 
+		$widget->end_controls_section();
+
+		$widget->start_controls_section(
+			'section_li_template',
+			[
+				'label' => esc_html__( 'Template style', 'nexora-elementor' ),
+				'tab'   => Controls_Manager::TAB_CONTENT,
+			]
+		);
+		$widget->add_control(
+			'li_template',
+			[
+				'label'       => esc_html__( 'Template style', 'nexora-elementor' ),
+				'type'        => Controls_Manager::SELECT,
+				'render_type' => 'template',
+				'default'     => 'default',
+				'options'     => [ 'default' => esc_html__( 'Default', 'nexora-elementor' ) ],
+			]
+		);
 		$widget->end_controls_section();
 
 		$widget->start_controls_section(
@@ -270,7 +291,7 @@ if ( ! function_exists( 'nexora_ph_li_signal_register_content_controls' ) ) {
 			[
 				'label'   => esc_html__( 'Icon', 'nexora-elementor' ),
 				'type'    => Controls_Manager::SELECT,
-				'options' => $node_icon_options,
+				'options' => $node_icon_options + nexora_ph_ob_shared_icon_options(),
 				'default' => '5f8e77c078',
 			]
 		);
@@ -329,7 +350,7 @@ if ( ! function_exists( 'nexora_ph_li_signal_register_content_controls' ) ) {
 			[
 				'label'   => esc_html__( 'Icon', 'nexora-elementor' ),
 				'type'    => Controls_Manager::SELECT,
-				'options' => $node_icon_options,
+				'options' => $node_icon_options + nexora_ph_ob_shared_icon_options(),
 				'default' => $d['outcome_icon'],
 			]
 		);
@@ -355,5 +376,7 @@ if ( ! function_exists( 'nexora_ph_li_signal_register_content_controls' ) ) {
 		);
 
 		$widget->end_controls_section();
+		require_once NEXORA_ELE_PATH . 'includes/ph-tpl.php';
+		nexora_ph_tpl_setup( $widget, 'ph-li-signal', 'li_template', [ 'hs' => esc_html__( 'HubSpot CRM Consulting', 'nexora-elementor' ) ] );
 	}
 }

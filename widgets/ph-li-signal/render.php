@@ -28,6 +28,13 @@ if ( ! is_array( $settings ) ) {
 	$settings = [];
 }
 
+// Template presets: design copy of a service page, compiled from its design (see includes/ph-tpl.php).
+if ( isset( $settings['li_template'] ) && in_array( $settings['li_template'], [ 'hs' ], true ) ) {
+	require_once NEXORA_ELE_PATH . 'includes/ph-tpl.php';
+	nexora_ph_tpl_render( 'li-signal', 'ph-li-signal', (string) $settings['li_template'], $uid, $settings );
+	return;
+}
+
 ob_start();
 include NEXORA_ELE_PATH . 'widgets/ph-li-signal/template.php';
 $html = (string) ob_get_clean();

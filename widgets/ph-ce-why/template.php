@@ -27,13 +27,13 @@ $rows        = nexora_ph_ce_rows( $settings, 'why_rows', $ce_d['rows'] );
 <!-- CE9 WHY CHOOSE US -->
 <section class="sec ivory">
 <div class="wrap" style="display: flex; flex-direction: column; gap: 64px">
-<div class="head reveal" style="max-width: 860px">
+<div class="head reveal" style="max-width: <?php echo 'yes' === nexora_ph_ce_setting( $settings, 'why_highlight_break', '' ) ? '1000px' : '860px'; ?>">
 <span class="tag" style="align-self: flex-start"><?php echo $eyebrow; ?></span>
-<<?php echo $heading_tag; ?> class="h2"><?php echo $heading; ?> <span class="grad-text"><?php echo $highlight; ?></span></<?php echo $heading_tag; ?>>
+<<?php echo $heading_tag; ?> class="h2"><?php echo $heading; ?> <?php echo 'yes' === nexora_ph_ce_setting( $settings, 'why_highlight_break', '' ) ? '<br class="h2br">' : ''; ?><span class="grad-text"><?php echo $highlight; ?></span></<?php echo $heading_tag; ?>>
 </div>
 <div class="g3 hv-grid" style="row-gap: 52px">
 <?php foreach ( $rows as $i => $row ) { $row_tag = nexora_ph_ce_heading_tag( $row, 'why_tag', $ce_d['row_tag'] ); ?>
-<div class="card reveal hv-card" style="position: relative; padding: 42px 28px 28px; display: flex; flex-direction: column; gap: 12px"><span class="icon-top"><?php echo nexora_ph_ce_svg( nexora_ph_ce_setting( $row, 'why_icon', '' ) ); ?></span><<?php echo $row_tag; ?> style="font-size: 20px; font-weight: 600"><?php echo nexora_ph_ce_text( $row, 'why_title', '' ); ?></<?php echo $row_tag; ?>><p class="muted" style="font-size: 15px; line-height: 1.65"><?php echo nexora_ph_ce_text( $row, 'why_description', '' ); ?></p></div>
+<div class="card reveal hv-card" style="position: relative; padding: 42px 28px 28px; display: flex; flex-direction: column; gap: 12px"><span class="icon-top"><?php echo nexora_ph_ce_svg( nexora_ph_ce_setting( $row, 'why_icon', '' ), '1ab43d91f1' ); ?></span><<?php echo $row_tag; ?> style="font-size: 20px; font-weight: 600"><?php echo nexora_ph_ce_text( $row, 'why_title', '' ); ?></<?php echo $row_tag; ?>><p class="muted" style="font-size: 15px; line-height: 1.65"><?php echo nexora_ph_ce_text( $row, 'why_description', '' ); ?></p></div>
 <?php } ?>
 </div>
 </div>

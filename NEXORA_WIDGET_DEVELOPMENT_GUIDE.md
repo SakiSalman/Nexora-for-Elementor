@@ -2343,6 +2343,77 @@ Every CE widget registers its curated inventory through the shared registrar `in
 
 `node bin/ce-parity.mjs <rendered-file>` compares every rendered instance against its `markup.html` slice after reverting `var(--ph-*, fallback)` to the fallback and excluding the pipeline JSON script and the `<template>` wrapper. Defaults must stay byte-identical, which is why `markup.html` is never edited and template holes print the design copy.
 
+## 40. Outbound Marketing widgets and template styles
+
+The Outbound Marketing design export (`dist/Outbound Marketing/OutboundMarketing.dc.html`) adds three widgets and two template styles on existing widgets. They follow the Cold Email conventions in section 39 (golden `markup.html`, `defaults.php`, `template.php` with editable holes, `widgets/ph-ce-lib/fields.php` helpers).
+
+| Design section | Where it lives | Notes |
+| --- | --- | --- |
+| OB1 HERO + OB2 LOGOS | `ele-ph-ob-hero` (`Nexora_PH_OB_Hero_Widget`) | Orbit icons are spread evenly (360° / count). Client logos repeat automatically for the marquee. |
+| OB3 PROBLEM | `ele-ph-ce-problem`, Template style **Outbound health audit card** (`problem_template = ob-audit`) | Same scroll timeline script. Audit card gauges: one line per gauge, `Title | value | tag | ring fill %`. |
+| OB4 SOLUTION | `ele-ph-ob-solution` (`Nexora_PH_OB_Solution_Widget`) | The loop has four fixed node positions; the first four nodes render. |
+| OB6 BRAND PROTECTION | `ele-ph-impact`, Template style **Template 2: Brand protection tabs** (`impact_template = ob-brand`) | Server-rendered tabs and panes; each tab picks a visual type (domain, list, send, message, risk). |
+| OB9 METRICS | `ele-ph-ob-metrics` (`Nexora_PH_OB_Metrics_Widget`) | Tile data uses the lines convention (`Label | width %`). |
+
+Shared pieces:
+
+- `widgets/ph-ob-lib/lib.php`: named line icons (`nexora_ph_ob_svg()`), image src that survives the renderer's `assets/` rewrite (`nexora_ph_ob_src()`), number clamp, `a | b | c` line parts, link attributes, and the shared Header controls.
+- `assets/js/nexora-ph-ob.js`: `.ph-off` pausing for the OB widgets and `[data-ob-tabs]` tabs (arrow keys, auto-advance on the tab fill animation, stops on click). Registered on the three OB widgets, CE Problem and PH Impact.
+- `bin/ob-css-diff.mjs`: writes `assets/css/nexora-ph-ob-{hero,problem,solution,brand,metrics}.css` and the golden slices `widgets/ph-ob-*/markup.html`. Template-style CSS is scoped under the host widget plus `.ob-tpl` (the render wraps the template in `<div class="ob-tpl">`), so the default style never sees it.
+- Template styles: the host widget's original sections get `condition` on the template select. Mapped PH sections are hidden with the content-map key `sectionCondition` (read by `includes/ph-content.php`).
+- SVG gradients referenced from CSS (`#psg`, `#obLg`) are set inline (`style="stroke: url(#id)"`) so the renderer can suffix the id per instance; parity checks ignore that attribute.
+
+Defaults of every OB template reproduce its golden slice byte for byte (checked with a PHP parity harness while building).
+
+## 41. ABM Services design
+
+Every ABM section was matched against the existing widgets. Defaults of existing widgets were not changed; new looks are opt-in template styles or new options.
+
+| ABM section | Where it lives |
+| --- | --- |
+| ABM1 HERO + ABM2 LOGOS | `ele-ph-ob-hero`, Template style **Centered with tier cards (ABM)** (`hero_template = abm-centered`). The logo strip is the shared partial `widgets/ph-ob-hero/logos.php`. |
+| ABM3 PROBLEM | Same as OB3: `ele-ph-ce-problem` with **Outbound health audit card**. |
+| ABM4 SOLUTION | `ele-ph-ob-solution`, Template style **Account plan card (ABM)** (`solution_template = abm-plan`). |
+| ABM5 SERVICES | `ele-ph-ce-services` card layouts (standard / wide / wide with chips / checklist) + highlight line break. |
+| ABM6 EXPERTISE | `ele-ph-impact`, **Template 3: ABM expertise tabs** (`impact_template = abm-expertise`, control prefix `abm_`). Same renderer as Template 2, which gained the visual types `committee`, `revenue`, `owners` and optional big numbers / check chips on `list`. |
+| ABM7 PROCESS | `ele-ph-ce-process` step visuals + new **Highlight on a new line** switch. |
+| ABM8 TECH | New widget `ele-ph-abm-tech` (`Nexora_PH_ABM_Tech_Widget`). |
+| ABM9 MODELS | New widget `ele-ph-abm-models` (`Nexora_PH_ABM_Models_Widget`). |
+| ABM10 WHY | `ele-ph-ce-why` + **Highlight on a new line** (also widens the header to 1000px). |
+| ABM11 COMPARISON | `ele-ph-approach`, Template style **Comparison with description** (`approach_template = abm`). |
+| ABM12 REVIEWS | `ele-ph-stories` (same structure). |
+| ABM13 PARTNERS | `ele-ph-partners`, Template style **Side heading with floating badges (ABM)** (`partners_template = abm-float`). |
+| ABM14 FAQ | `ele-ph-faq`, Template style **Wide intro column, non-sticky** (`faq_template = abm`). |
+| ABM15 CTA | `ele-ph-cta`, Template style **Grid lines background** (`cta_template = abm`). |
+
+Mechanics:
+
+- `node bin/ob-css-diff.mjs abm` writes `assets/css/nexora-ph-abm-*.css` and parity goldens in `dist/ABM Services/goldens/`. Template-style targets use `newVs`: only rules for classes the host widget does not already have are copied, scoped under the host widget plus `.abm-tpl` (or `.ob-tpl` for the Impact tabs).
+- Content-map widgets (approach, partners, faq, cta) render the variant from the same edited copy: `nexora_ph_ob_mapped_html()` applies the saved content, small layout swaps run on that markup, and `nexora_ph_ob_render_variant()` prints it inside `.abm-tpl`.
+- Every ABM template reproduces its golden slice when left on defaults (Impact Template 3 prints 11px check icons like the ABM design via `$ob_check_size`).
+
+## 42. Content Marketing design
+
+Header and footer excluded. Defaults of existing widgets are unchanged; new looks are opt-in.
+
+| CM section | Where it lives |
+| --- | --- |
+| CM1 HERO + CM2 LOGOS | `ele-ph-ob-hero`, Template style **Content engine orbit** (`hero_template = cm-orbit`, controls `cm_*`), shared logo strip. |
+| CM3 PROBLEM | `ele-ph-ce-problem`, Template style **Problem list + collage** (`problem_template = cm-collage`, controls `cmp_*`). |
+| CM4 SOLUTION | New `ele-ph-cm-solution`: scrolling steps drive a sticky tabbed panel (`.cs-sec` handled by `nexora-ph-ob.js`). Scene texts are generated controls (`scene-fields.php` + `scenes.php`, one control per text node, `sN_i`). |
+| CM5 SERVICES | `ele-ph-ce-services` card layouts. |
+| CM6 GTM ALIGNMENT | New `ele-ph-cm-gtm`. |
+| CM7 PROCESS | `ele-ph-ce-process` step visuals + highlight line break. |
+| CM8 RESULTS | New `ele-ph-cm-results`. |
+| CM9 PERSONAL BRAND | New `ele-ph-cm-brand`. |
+| CM10 TECH | `ele-ph-abm-tech`, Template style **Layered stack** (`tech_template = cm-layers`, controls `cmt_*`). Tool chips are text lines `Name | image` (plugin file name or Media Library URL, see `nexora_ph_ob_line_src()`). |
+| CM11 COMPARISON | New `ele-ph-cm-compare` (rows `Label | cells… | your cell`, codes y / n / p; any column count). |
+| CM12 WHY | `ele-ph-ce-why` + highlight line break. |
+| CM13 REVIEWS | `ele-ph-stories`. |
+| CM15 FAQ / CM16 CTA | `ele-ph-faq` / `ele-ph-cta` ABM template styles. |
+
+CSS: `node bin/ob-css-diff.mjs cm` (goldens in `dist/Content Marketing/goldens/`). A target can carry `extra` CSS; CM10 uses it to set `--ph-lead` / `--ph-link` on its dark section because `nexora-ph-shared.css` forces `.lead` and `.tag` colors with `!important` through those variables.
+
 ---
 
 ## Document history

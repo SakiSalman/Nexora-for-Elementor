@@ -80,7 +80,7 @@ if ( ! class_exists( 'Nexora_PH_Industries_Widget', false ) ) {
 		 * Elementor compatibility.
 		 */
 		public function has_widget_inner_wrapper(): bool {
-			return false;
+			return ! \Elementor\Plugin::$instance->experiments->is_feature_active( 'e_optimized_markup' );
 		}
 
 		/**

@@ -24,6 +24,8 @@ if ( ! function_exists( 'nexora_ph_ce_pipeline_register_content_controls' ) ) {
 			return;
 		}
 
+		require_once NEXORA_ELE_PATH . 'widgets/ph-ob-lib/lib.php';
+
 		// Pulled in here so the defaults function is available in this scope.
 		require_once __DIR__ . '/defaults.php';
 
@@ -162,7 +164,7 @@ if ( ! function_exists( 'nexora_ph_ce_pipeline_register_content_controls' ) ) {
 					'd4db34a0d0' => esc_html__( 'Relevance', 'nexora-elementor' ),
 					'2e54581cff' => esc_html__( 'Qualification', 'nexora-elementor' ),
 					'e7153d2b23' => esc_html__( 'Scale', 'nexora-elementor' ),
-				],
+				] + nexora_ph_ob_shared_icon_options(),
 				'default' => $ce_d['stages'][0]['pipeline_stage_icon'],
 			]
 		);

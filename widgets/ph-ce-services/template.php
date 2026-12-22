@@ -24,6 +24,7 @@ $highlight    = nexora_ph_ce_text( $settings, 'services_highlight', $ce_d['highl
 $description  = nexora_ph_ce_text( $settings, 'services_description', $ce_d['description'] );
 $heading_tag  = nexora_ph_ce_heading_tag( $settings, 'services_heading_tag', $ce_d['heading_tag'] );
 $cards        = nexora_ph_ce_rows( $settings, 'services_cards', $ce_d['cards'] );
+$h2_break     = 'yes' === nexora_ph_ce_setting( $settings, 'services_highlight_break', '' ) ? '<br class="h2br">' : '';
 
 // Icon tint select value → the design's baked stroke color. When the chosen tint
 // differs from the color baked into the icon body, the stroke attribute value is
@@ -39,13 +40,13 @@ $ce_tints = array(
 <div class="wrap" style="display: flex; flex-direction: column; gap: 56px">
 <div class="head center reveal" style="max-width: 900px">
 <span class="tag"><?php echo $eyebrow; ?></span>
-<<?php echo $heading_tag; ?> class="h2"><?php echo $heading; ?> <span class="grad-text"><?php echo $highlight; ?></span></<?php echo $heading_tag; ?>>
+<<?php echo $heading_tag; ?> class="h2"><?php echo $heading; ?> <?php echo $h2_break; ?><span class="grad-text"><?php echo $highlight; ?></span></<?php echo $heading_tag; ?>>
 <p class="lead"><?php echo $description; ?></p>
 </div>
 <div class="g4 hv-grid">
 <?php
 foreach ( $cards as $card ) {
-	$svg        = nexora_ph_ce_svg( $card['services_icon'] );
+	$svg        = nexora_ph_ce_svg( $card['services_icon'], 'de0ce30a25' );
 	$icon_tint  = (string) $card['services_icon_tint'];
 	$icon_color = isset( $ce_tints[ $icon_tint ] ) ? $ce_tints[ $icon_tint ] : '';
 	// Swap the baked stroke only when the chosen tint differs (default rows pass through untouched).
@@ -69,7 +70,23 @@ foreach ( $cards as $card ) {
 <?php	} elseif ( 'standard' === $layout ) {
 		?>
 <article class="hv-card card reveal" style="padding: 32px; display: flex; flex-direction: column; gap: 14px"><div class="<?php echo esc_attr( $icon_class ); ?>"><?php echo $svg; ?></div><<?php echo $title_tag; ?> style="font-size: 21px; font-weight: 600"><?php echo $title; ?></<?php echo $title_tag; ?>><p class="muted" style="font-size: 15.5px; line-height: 1.6"><?php echo $desc; ?></p></article>
-<?php	} else {
+<?php	} elseif ( 'wide_chips' === $layout ) {
+		// Wide card without the highlighted state; the badge row only prints when a badge is set.
+		$icon_html = '<div class="' . esc_attr( $icon_class ) . '">' . $svg . '</div>';
+		if ( '' !== $badge ) {
+			$icon_html = '<div style="display: flex; justify-content: space-between; align-items: flex-start">' . $icon_html . '<span class="chip">' . $badge . '</span></div>';
+		}
+		echo '<article class="hv-card card span2 reveal" style="padding: 36px; display: flex; flex-direction: column; gap: 16px">' . $icon_html . '<' . $title_tag . ' style="font-size: 26px; line-height: 1.2; font-weight: 600">' . $title . '</' . $title_tag . '><p class="muted" style="font-size: 16px; line-height: 1.65; max-width: 560px">' . $desc . '</p>';
+		if ( $chips ) {
+			echo '<div style="display: flex; flex-wrap: wrap; gap: 8px">';
+			foreach ( $chips as $chip ) {
+				echo '<span class="chip">' . esc_html( $chip ) . '</span>';
+			}
+			echo '</div>';
+		}
+		echo "</article>
+";
+	} else {
 		?>
 <article class="hv-card card span2 reveal hv-on" style="padding: 36px; display: flex; flex-direction: column; gap: 16px">
 <div style="display: flex; justify-content: space-between; align-items: flex-start"><div class="<?php echo esc_attr( $icon_class ); ?>"><?php echo $svg; ?></div><span class="chip"><?php echo $badge; ?></span></div>

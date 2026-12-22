@@ -24,6 +24,8 @@ if ( ! function_exists( 'nexora_ph_ce_services_register_content_controls' ) ) {
 			return;
 		}
 
+		require_once NEXORA_ELE_PATH . 'widgets/ph-ob-lib/lib.php';
+
 		// Pulled in here so the defaults function is available in this scope.
 		require_once __DIR__ . '/defaults.php';
 
@@ -48,10 +50,33 @@ if ( ! function_exists( 'nexora_ph_ce_services_register_content_controls' ) ) {
 		$widget->end_controls_section();
 
 		$widget->start_controls_section(
+			'section_ce_services_template',
+			[
+				'label' => esc_html__( 'Template style', 'nexora-elementor' ),
+				'tab'   => Controls_Manager::TAB_CONTENT,
+			]
+		);
+		$widget->add_control(
+			'services_template',
+			[
+				'label'       => esc_html__( 'Template style', 'nexora-elementor' ),
+				'type'        => Controls_Manager::SELECT,
+				'render_type' => 'template',
+				'default'     => 'default',
+				'options'     => [
+					'default' => esc_html__( 'Default', 'nexora-elementor' ),
+					'em' => esc_html__( 'Email Marketing', 'nexora-elementor' ),
+				],
+			]
+		);
+		$widget->end_controls_section();
+
+		$widget->start_controls_section(
 			'section_services_header',
 			[
 				'label' => esc_html__( 'Header', 'nexora-elementor' ),
 				'tab'   => Controls_Manager::TAB_CONTENT,
+				'condition' => [ 'services_template' => 'default' ],
 			]
 		);
 
@@ -108,6 +133,18 @@ if ( ! function_exists( 'nexora_ph_ce_services_register_content_controls' ) ) {
 		);
 
 		$widget->add_control(
+			'services_highlight_break',
+			[
+				'label'        => esc_html__( 'Highlight on a new line', 'nexora-elementor' ),
+				'type'         => Controls_Manager::SWITCHER,
+				'return_value' => 'yes',
+				'default'      => '',
+				'render_type'  => 'template',
+				'description'  => esc_html__( 'Desktop only; on tablet and phone the heading flows as one paragraph.', 'nexora-elementor' ),
+			]
+		);
+
+		$widget->add_control(
 			'services_description',
 			[
 				'label'   => esc_html__( 'Description', 'nexora-elementor' ),
@@ -124,6 +161,7 @@ if ( ! function_exists( 'nexora_ph_ce_services_register_content_controls' ) ) {
 			[
 				'label' => esc_html__( 'Service cards', 'nexora-elementor' ),
 				'tab'   => Controls_Manager::TAB_CONTENT,
+				'condition' => [ 'services_template' => 'default' ],
 			]
 		);
 
@@ -138,6 +176,7 @@ if ( ! function_exists( 'nexora_ph_ce_services_register_content_controls' ) ) {
 					'wide'      => esc_html__( 'Wide feature', 'nexora-elementor' ),
 					'standard'  => esc_html__( 'Standard', 'nexora-elementor' ),
 					'checklist' => esc_html__( 'Wide with checklist', 'nexora-elementor' ),
+					'wide_chips' => esc_html__( 'Wide with chips (no highlight)', 'nexora-elementor' ),
 				],
 				'default'     => 'wide',
 				'description' => esc_html__( 'Picks the shell, padding, and heading size the design uses for this card.', 'nexora-elementor' ),
@@ -157,7 +196,15 @@ if ( ! function_exists( 'nexora_ph_ce_services_register_content_controls' ) ) {
 					'7190abeb62' => esc_html__( 'Cold Email Sequences & Automation', 'nexora-elementor' ),
 					'eec0a62124' => esc_html__( 'Reply Qualification & Meeting Handoff', 'nexora-elementor' ),
 					'e322230590' => esc_html__( 'CRM & Pipeline Tracking', 'nexora-elementor' ),
-				],
+					'2bbc4787b4' => esc_html__( 'ICP & prospect research (OB)', 'nexora-elementor' ),
+					'00237233c8' => esc_html__( 'LinkedIn lead generation (OB)', 'nexora-elementor' ),
+					'ad8fbcb575' => esc_html__( 'Cold email campaigns (OB)', 'nexora-elementor' ),
+					'af488abc6d' => esc_html__( 'Thought leadership (OB)', 'nexora-elementor' ),
+					'a1e492d8e3' => esc_html__( 'Lead qualification (OB)', 'nexora-elementor' ),
+					'7b88f373fc' => esc_html__( 'CRM management (OB)', 'nexora-elementor' ),
+					'b6dae819a9' => esc_html__( 'Multichannel sequences (OB)', 'nexora-elementor' ),
+					'30ab559c1d' => esc_html__( 'Campaign optimization (OB)', 'nexora-elementor' ),
+				] + nexora_ph_ob_shared_icon_options(),
 				'default'     => 'de0ce30a25',
 				'description' => esc_html__( 'Design icon set for this section.', 'nexora-elementor' ),
 			]
@@ -185,7 +232,7 @@ if ( ! function_exists( 'nexora_ph_ce_services_register_content_controls' ) ) {
 				'type'      => Controls_Manager::TEXT,
 				'default'   => '',
 				'dynamic'   => array( 'active' => true ),
-				'condition' => [ 'services_card_layout' => 'wide' ],
+				'condition' => [ 'services_card_layout' => [ 'wide', 'wide_chips' ] ],
 			]
 		);
 
@@ -240,7 +287,7 @@ if ( ! function_exists( 'nexora_ph_ce_services_register_content_controls' ) ) {
 				'rows'        => 4,
 				'description' => esc_html__( 'One chip per line. Wide feature cards only.', 'nexora-elementor' ),
 				'dynamic'     => array( 'active' => true ),
-				'condition'   => [ 'services_card_layout' => 'wide' ],
+				'condition'   => [ 'services_card_layout' => [ 'wide', 'wide_chips' ] ],
 			]
 		);
 
@@ -270,5 +317,9 @@ if ( ! function_exists( 'nexora_ph_ce_services_register_content_controls' ) ) {
 		);
 
 		$widget->end_controls_section();
+		require_once NEXORA_ELE_PATH . 'includes/ph-tpl.php';
+		nexora_ph_tpl_register( $widget, 'ph-ce-services', 'em', [ 'services_template' => 'em' ] );
+		require_once NEXORA_ELE_PATH . 'includes/ph-tpl.php';
+		nexora_ph_tpl_setup( $widget, 'ph-ce-services', 'services_template', [ 'at' => esc_html__( 'Attio CRM Setup', 'nexora-elementor' ), 'hs' => esc_html__( 'HubSpot CRM Consulting', 'nexora-elementor' ) ], false );
 	}
 }

@@ -27,7 +27,7 @@ $nodes       = nexora_ph_ce_rows( $settings, 'nodes_rows', $d['nodes_rows'] );
 $core_src    = nexora_ph_ce_media( $settings, 'core_image', $d['core_image']['url'] );
 $core_alt    = nexora_ph_ce_attr( $settings, 'core_alt', $d['core_alt'] );
 $core_label  = nexora_ph_ce_text( $settings, 'core_label', $d['core_label'] );
-$out_icon    = nexora_ph_ce_svg( nexora_ph_ce_setting( $settings, 'outcome_icon', $d['outcome_icon'] ) );
+$out_icon    = nexora_ph_ce_svg( nexora_ph_ce_setting( $settings, 'outcome_icon', $d['outcome_icon'] ), '2dba82e8b3' );
 $out_title   = nexora_ph_ce_text( $settings, 'outcome_title', $d['outcome_title'] );
 $out_body    = nexora_ph_ce_text( $settings, 'outcome_body', $d['outcome_body'] );
 
@@ -81,7 +81,7 @@ foreach ( $nodes as $row ) {
 	$angle = preg_replace( '/[^0-9.\-]/', '', (string) nexora_ph_ce_setting( $row, 'node_angle', '0' ) );
 	$delay = preg_replace( '/[^0-9.\-]/', '', (string) nexora_ph_ce_setting( $row, 'node_delay', '0' ) );
 	$label = nexora_ph_ce_text( $row, 'node_label', '' );
-	$icon  = nexora_ph_ce_svg( nexora_ph_ce_setting( $row, 'node_icon', '' ) );
+	$icon  = nexora_ph_ce_svg( nexora_ph_ce_setting( $row, 'node_icon', '' ), '5f8e77c078' );
 	echo '<div class="sc-node" data-g="' . esc_attr( $gkey ) . '" style="--a: ' . esc_attr( $angle ) . 'deg; --k: ' . esc_attr( $delay ) . '"><span class="sc-dot">' . $icon . '</span><b>' . $label . '</b></div>';
 }
 ?></div>

@@ -3,6 +3,10 @@
  * Content controls for CE Process. Phase 2: every visible string is editable; defaults
  * are the design copy from defaults.php.
  *
+ * Template style "Content Marketing" registers the same controls a second time with a cm_ prefix and the
+ * CM design copy (defaults-cm.php) as defaults, so picking the style shows its content already filled in.
+ * The Cold Email controls keep their ids and defaults.
+ *
  * @param \Elementor\Widget_Base $widget Widget instance.
  */
 
@@ -18,17 +22,29 @@ if ( ! function_exists( 'nexora_ph_ce_process_register_content_controls' ) ) {
 	 * Register content controls.
 	 *
 	 * @param \Elementor\Widget_Base $widget Widget.
+	 * @param string                 $p      Control id prefix ('' = Cold Email set, 'cm_' = Content Marketing set).
+	 * @param array<string, mixed>   $ce_d   Defaults for this set (null = Cold Email defaults).
 	 */
-	function nexora_ph_ce_process_register_content_controls( $widget ): void {
+	function nexora_ph_ce_process_register_content_controls( $widget, string $p = '', ?array $ce_d = null ): void {
 		if ( ! $widget instanceof \Elementor\Widget_Base ) {
 			return;
 		}
 
+		require_once NEXORA_ELE_PATH . 'widgets/ph-ob-lib/lib.php';
+
 		// Pulled in here so the defaults function is available in this scope.
 		require_once __DIR__ . '/defaults.php';
 
-		$ce_d = nexora_ph_ce_process_defaults();
+		if ( null === $ce_d ) {
+			$ce_d = nexora_ph_ce_process_defaults();
+		}
+		$ce_cond = '' === $p ? array( 'process_template!' => 'cm' ) : array( 'process_template' => 'cm' );
+		$ce_sec  = static function ( $id, $args ) use ( $widget, $p, $ce_cond ) {
+			$args['condition'] = $ce_cond;
+			$widget->start_controls_section( $p . $id, $args );
+		};
 
+		if ( '' === $p ) {
 		$widget->start_controls_section(
 			'section_schema',
 			[
@@ -48,6 +64,32 @@ if ( ! function_exists( 'nexora_ph_ce_process_register_content_controls' ) ) {
 		$widget->end_controls_section();
 
 		$widget->start_controls_section(
+			'section_process_template',
+			[
+				'label' => esc_html__( 'Template style', 'nexora-elementor' ),
+				'tab'   => Controls_Manager::TAB_CONTENT,
+			]
+		);
+
+		$widget->add_control(
+			'process_template',
+			[
+				'label'       => esc_html__( 'Template style', 'nexora-elementor' ),
+				'type'        => Controls_Manager::SELECT,
+				'render_type' => 'template',
+				'default'     => 'default',
+				'options'     => array(
+					'default' => esc_html__( 'Default (Cold Email)', 'nexora-elementor' ),
+					'cm'      => esc_html__( 'B2B Content Marketing', 'nexora-elementor' ),
+				),
+				'description' => esc_html__( 'Each style keeps its own content, pre-filled with its design copy. Switching back and forth never loses edits.', 'nexora-elementor' ),
+			]
+		);
+
+		$widget->end_controls_section();
+		}
+
+		$ce_sec(
 			'section_process_header',
 			[
 				'label' => esc_html__( 'Header', 'nexora-elementor' ),
@@ -56,7 +98,7 @@ if ( ! function_exists( 'nexora_ph_ce_process_register_content_controls' ) ) {
 		);
 
 		$widget->add_control(
-			'process_heading_tag',
+			$p . 'process_heading_tag',
 			[
 				'label'   => esc_html__( 'HTML Tag', 'nexora-elementor' ),
 				'type'    => Controls_Manager::SELECT,
@@ -76,7 +118,7 @@ if ( ! function_exists( 'nexora_ph_ce_process_register_content_controls' ) ) {
 		);
 
 		$widget->add_control(
-			'process_eyebrow',
+			$p . 'process_eyebrow',
 			[
 				'label'   => esc_html__( 'Eyebrow', 'nexora-elementor' ),
 				'type'    => Controls_Manager::TEXT,
@@ -86,7 +128,7 @@ if ( ! function_exists( 'nexora_ph_ce_process_register_content_controls' ) ) {
 		);
 
 		$widget->add_control(
-			'process_heading',
+			$p . 'process_heading',
 			[
 				'label'       => esc_html__( 'Heading', 'nexora-elementor' ),
 				'type'        => Controls_Manager::TEXT,
@@ -97,7 +139,7 @@ if ( ! function_exists( 'nexora_ph_ce_process_register_content_controls' ) ) {
 		);
 
 		$widget->add_control(
-			'process_highlight',
+			$p . 'process_highlight',
 			[
 				'label'       => esc_html__( 'Highlighted words', 'nexora-elementor' ),
 				'type'        => Controls_Manager::TEXT,
@@ -108,7 +150,19 @@ if ( ! function_exists( 'nexora_ph_ce_process_register_content_controls' ) ) {
 		);
 
 		$widget->add_control(
-			'process_description',
+			$p . 'process_highlight_break',
+			[
+				'label'        => esc_html__( 'Highlight on a new line', 'nexora-elementor' ),
+				'type'         => Controls_Manager::SWITCHER,
+				'return_value' => 'yes',
+				'default'      => isset( $ce_d['highlight_break'] ) ? $ce_d['highlight_break'] : '',
+				'render_type'  => 'template',
+				'description'  => esc_html__( 'Desktop only; on tablet and phone the heading flows as one paragraph.', 'nexora-elementor' ),
+			]
+		);
+
+		$widget->add_control(
+			$p . 'process_description',
 			[
 				'label'   => esc_html__( 'Description', 'nexora-elementor' ),
 				'type'    => Controls_Manager::TEXTAREA,
@@ -119,7 +173,7 @@ if ( ! function_exists( 'nexora_ph_ce_process_register_content_controls' ) ) {
 
 		$widget->end_controls_section();
 
-		$widget->start_controls_section(
+		$ce_sec(
 			'section_process_steps',
 			[
 				'label' => esc_html__( 'Process steps', 'nexora-elementor' ),
@@ -179,10 +233,30 @@ if ( ! function_exists( 'nexora_ph_ce_process_register_content_controls' ) ) {
 		);
 
 		$steps->add_control(
+			'process_step_meta1_label',
+			[
+				'label'   => esc_html__( 'First detail label', 'nexora-elementor' ),
+				'type'    => Controls_Manager::TEXT,
+				'default' => isset( $ce_d['steps'][0]['process_step_meta1_label'] ) ? $ce_d['steps'][0]['process_step_meta1_label'] : 'Tools',
+				'dynamic' => array( 'active' => true ),
+			]
+		);
+
+		$steps->add_control(
 			'process_step_tools',
 			[
-				'label'   => esc_html__( 'Tools', 'nexora-elementor' ),
+				'label'   => esc_html__( 'First detail (Tools)', 'nexora-elementor' ),
 				'type'    => Controls_Manager::TEXT,
+				'dynamic' => array( 'active' => true ),
+			]
+		);
+
+		$steps->add_control(
+			'process_step_meta2_label',
+			[
+				'label'   => esc_html__( 'Second detail label', 'nexora-elementor' ),
+				'type'    => Controls_Manager::TEXT,
+				'default' => isset( $ce_d['steps'][0]['process_step_meta2_label'] ) ? $ce_d['steps'][0]['process_step_meta2_label'] : 'Timeline',
 				'dynamic' => array( 'active' => true ),
 			]
 		);
@@ -190,7 +264,7 @@ if ( ! function_exists( 'nexora_ph_ce_process_register_content_controls' ) ) {
 		$steps->add_control(
 			'process_step_timeline',
 			[
-				'label'   => esc_html__( 'Timeline', 'nexora-elementor' ),
+				'label'   => esc_html__( 'Second detail (Timeline)', 'nexora-elementor' ),
 				'type'    => Controls_Manager::TEXT,
 				'dynamic' => array( 'active' => true ),
 			]
@@ -232,7 +306,7 @@ if ( ! function_exists( 'nexora_ph_ce_process_register_content_controls' ) ) {
 				'type'        => Controls_Manager::SELECT,
 				'options'     => [
 					'802fbc7be4' => esc_html__( 'Check circle', 'nexora-elementor' ),
-				],
+				] + nexora_ph_ob_shared_icon_options(),
 				'default'     => '802fbc7be4',
 				'description' => esc_html__( 'Design icon set for the outcome badge.', 'nexora-elementor' ),
 			]
@@ -373,6 +447,17 @@ if ( ! function_exists( 'nexora_ph_ce_process_register_content_controls' ) ) {
 		);
 
 		$steps->add_control(
+			'process_v3_subject_label',
+			[
+				'label'     => esc_html__( 'Subject label', 'nexora-elementor' ),
+				'type'      => Controls_Manager::TEXT,
+				'default'   => isset( $ce_d['visual_defaults']['v3']['process_v3_subject_label'] ) ? $ce_d['visual_defaults']['v3']['process_v3_subject_label'] : 'Subject:',
+				'dynamic'   => array( 'active' => true ),
+				'condition' => [ 'process_visual' => 'v3' ],
+			]
+		);
+
+		$steps->add_control(
 			'process_v3_subject',
 			[
 				'label'     => esc_html__( 'Email subject', 'nexora-elementor' ),
@@ -416,7 +501,7 @@ if ( ! function_exists( 'nexora_ph_ce_process_register_content_controls' ) ) {
 				'type'        => Controls_Manager::TEXTAREA,
 				'rows'        => 4,
 				'default'     => $ce_d['visual_defaults']['v3']['process_v3_steps'],
-				'description' => esc_html__( 'One step per line as "Day | label". The first step is highlighted.', 'nexora-elementor' ),
+				'description' => esc_html__( 'One step per line as "Day | label". The first step is highlighted; add " | on" to highlight another one.', 'nexora-elementor' ),
 				'dynamic'     => array( 'active' => true ),
 				'condition'   => [ 'process_visual' => 'v3' ],
 			]
@@ -539,7 +624,7 @@ if ( ! function_exists( 'nexora_ph_ce_process_register_content_controls' ) ) {
 				[
 					'label'   => esc_html__( 'Feature ' . $ce_f . ' icon', 'nexora-elementor' ),
 					'type'    => Controls_Manager::SELECT,
-					'options' => $ce_feature_icons,
+					'options' => $ce_feature_icons + nexora_ph_ob_shared_icon_options(),
 					'default' => $ce_d['steps'][0]['process_f' . $ce_f . '_icon'],
 				]
 			);
@@ -586,7 +671,7 @@ if ( ! function_exists( 'nexora_ph_ce_process_register_content_controls' ) ) {
 		}
 
 		$widget->add_control(
-			'process_steps',
+			$p . 'process_steps',
 			[
 				'label'         => esc_html__( 'Process steps', 'nexora-elementor' ),
 				'type'          => Controls_Manager::REPEATER,
@@ -599,5 +684,12 @@ if ( ! function_exists( 'nexora_ph_ce_process_register_content_controls' ) ) {
 		);
 
 		$widget->end_controls_section();
+
+		if ( '' === $p ) {
+			require_once __DIR__ . '/defaults-cm.php';
+			nexora_ph_ce_process_register_content_controls( $widget, 'cm_', nexora_ph_ce_process_defaults_cm() );
+		}
+		require_once NEXORA_ELE_PATH . 'includes/ph-tpl.php';
+		nexora_ph_tpl_setup( $widget, 'ph-ce-process', 'process_template', [ 'em' => esc_html__( 'Email Marketing', 'nexora-elementor' ), 'at' => esc_html__( 'Attio CRM Setup', 'nexora-elementor' ), 'hs' => esc_html__( 'HubSpot CRM Consulting', 'nexora-elementor' ) ] );
 	}
 }

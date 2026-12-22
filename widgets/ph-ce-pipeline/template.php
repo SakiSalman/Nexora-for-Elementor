@@ -61,7 +61,7 @@ if ( 5 !== $stage_count ) {
 </div>
 <div class="{{ plTrack }}" role="tablist" aria-label="<?php echo $tablist_label; ?>"<?php echo $track_extra; ?>>
 <div class="pl-line" aria-hidden="true"><span></span></div>
-<?php foreach ( $rows as $i => $row ) { ?><button type="button" class="{{ pl<?php echo (int) $i; ?>.cls }}" aria-selected="{{ pl<?php echo (int) $i; ?>.sel }}" onClick="{{ pl<?php echo (int) $i; ?>.pick }}"><span class="pl-ic"><?php echo nexora_ph_ce_svg( nexora_ph_ce_setting( $row, 'pipeline_stage_icon', '' ) ); ?></span><span class="pl-lab"><?php echo nexora_ph_ce_text( $row, 'pipeline_stage_label', '' ); ?></span><span class="pl-sub"><?php echo nexora_ph_ce_text( $row, 'pipeline_stage_sub', '' ); ?></span></button><?php } ?>
+<?php foreach ( $rows as $i => $row ) { ?><button type="button" class="{{ pl<?php echo (int) $i; ?>.cls }}" aria-selected="{{ pl<?php echo (int) $i; ?>.sel }}" onClick="{{ pl<?php echo (int) $i; ?>.pick }}"><span class="pl-ic"><?php echo nexora_ph_ce_svg( nexora_ph_ce_setting( $row, 'pipeline_stage_icon', '' ), '4c823d4f7b' ); ?></span><span class="pl-lab"><?php echo nexora_ph_ce_text( $row, 'pipeline_stage_label', '' ); ?></span><span class="pl-sub"><?php echo nexora_ph_ce_text( $row, 'pipeline_stage_sub', '' ); ?></span></button><?php } ?>
 
 </div>
 <div class="pl-card glass" role="tabpanel">

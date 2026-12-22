@@ -36,4 +36,22 @@ if ( isset( $settings['partners_template'] ) && 'b2b-cards' === $settings['partn
 	return;
 }
 
+// ABM style: the default layout with floating badges (alternating float / float2) and a lighter heading.
+if ( isset( $settings['partners_template'] ) && 'abm-float' === $settings['partners_template'] ) {
+	require_once NEXORA_ELE_PATH . 'widgets/ph-ob-lib/lib.php';
+	$html = nexora_ph_ob_mapped_html( 'partners', $settings );
+	$html = str_replace( 'font-weight: 700; letter-spacing: -0.03em">', 'font-weight: 600; letter-spacing: -0.03em">', $html );
+	$html = str_replace( '<ul class="g5 partner-grid"', '<ul class="g4 partner-grid"', $html );
+	$n    = 0;
+	$html = preg_replace_callback(
+		'/(<span style="height: 100px; display: flex; align-items: center; justify-content: center">)<img /',
+		static function ( $m ) use ( &$n ) {
+			return $m[1] . '<img class="' . ( 0 === $n++ % 2 ? 'float' : 'float2' ) . '" ';
+		},
+		$html
+	);
+	nexora_ph_ob_render_variant( 'partners', $uid, (string) $html );
+	return;
+}
+
 nexora_ph_render_section( 'partners', $uid, false, $settings );

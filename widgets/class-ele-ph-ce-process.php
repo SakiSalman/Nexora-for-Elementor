@@ -62,7 +62,11 @@ if ( ! class_exists( 'Nexora_PH_CE_Process_Widget', false ) ) {
 				return [];
 			}
 
-			return [ 'nexora-ph-fonts', 'nexora-ph-shared', 'nexora-ph-ce-process' ];
+			if ( ! function_exists( 'nexora_ph_tpl_style_depends' ) ) {
+				require_once NEXORA_ELE_PATH . 'includes/ph-tpl.php';
+			}
+
+			return nexora_ph_tpl_style_depends( $this, 'process_template', [ 'nexora-ph-fonts', 'nexora-ph-shared', 'nexora-ph-ce-process', 'nexora-ph-abm-process', 'nexora-ph-cm-process', 'nexora-ph-svc' ] );
 		}
 
 		/**
@@ -77,10 +81,11 @@ if ( ! class_exists( 'Nexora_PH_CE_Process_Widget', false ) ) {
 		}
 
 		/**
-		 * Elementor compatibility.
+		 * Elementor compatibility: keep the inner wrapper when optimized markup is off,
+		 * so Advanced > Layout margin/padding (and background/border) have a target.
 		 */
 		public function has_widget_inner_wrapper(): bool {
-			return false;
+			return ! \Elementor\Plugin::$instance->experiments->is_feature_active( 'e_optimized_markup' );
 		}
 
 		/**

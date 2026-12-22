@@ -40,6 +40,80 @@ if ( ! function_exists( 'nexora_ph_stories_register_content_controls' ) ) {
 
 		$widget->end_controls_section();
 
+		$widget->start_controls_section(
+			'section_stories_template',
+			[
+				'label' => esc_html__( 'Template style', 'nexora-elementor' ),
+				'tab'   => Controls_Manager::TAB_CONTENT,
+			]
+		);
+		$widget->add_control(
+			'stories_template',
+			[
+				'label'       => esc_html__( 'Template style', 'nexora-elementor' ),
+				'type'        => Controls_Manager::SELECT,
+				'render_type' => 'template',
+				'default'     => 'default',
+				'options'     => [
+					'default' => esc_html__( 'Default', 'nexora-elementor' ),
+					'crm'     => esc_html__( 'Results that earn trust (Email Marketing, Attio, HubSpot)', 'nexora-elementor' ),
+				],
+			]
+		);
+		$widget->add_control(
+			'stories_crm_design',
+			[
+				'label'       => esc_html__( 'Page design', 'nexora-elementor' ),
+				'type'        => Controls_Manager::SELECT,
+				'render_type' => 'template',
+				'default'     => 'em',
+				'options'     => [
+					'em' => esc_html__( 'Email Marketing', 'nexora-elementor' ),
+					'at' => esc_html__( 'Attio CRM Setup', 'nexora-elementor' ),
+					'hs' => esc_html__( 'HubSpot CRM Consulting', 'nexora-elementor' ),
+				],
+				'condition'   => [ 'stories_template' => 'crm' ],
+			]
+		);
+		$widget->add_control(
+			'stories_crm_f1',
+			[
+				'label'     => esc_html__( 'Eyebrow', 'nexora-elementor' ),
+				'type'      => Controls_Manager::TEXT,
+				'default'   => 'Review',
+				'condition' => [ 'stories_template' => 'crm' ],
+			]
+		);
+		$widget->add_control(
+			'stories_crm_f2',
+			[
+				'label'     => esc_html__( 'Heading', 'nexora-elementor' ),
+				'type'      => Controls_Manager::TEXT,
+				'default'   => 'Results that ',
+				'condition' => [ 'stories_template' => 'crm' ],
+			]
+		);
+		$widget->add_control(
+			'stories_crm_f3',
+			[
+				'label'     => esc_html__( 'Highlight', 'nexora-elementor' ),
+				'type'      => Controls_Manager::TEXT,
+				'default'   => 'earn trust',
+				'condition' => [ 'stories_template' => 'crm' ],
+			]
+		);
+		$widget->add_control(
+			'stories_crm_f4',
+			[
+				'label'       => esc_html__( 'Description', 'nexora-elementor' ),
+				'type'        => Controls_Manager::TEXTAREA,
+				'default'     => 'See what clients value most about working with Prospects Hive, from clear strategy to dependable execution and ongoing support.',
+				'label_block' => true,
+				'condition'   => [ 'stories_template' => 'crm' ],
+			]
+		);
+		$widget->end_controls_section();
+
 		if ( ! function_exists( 'nexora_ph_register_mapped_controls' ) ) {
 			require_once NEXORA_ELE_PATH . 'includes/ph-content.php';
 		}

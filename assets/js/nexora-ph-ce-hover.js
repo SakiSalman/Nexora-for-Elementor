@@ -53,7 +53,8 @@
 				var c = e.target && e.target.closest ? e.target.closest('.hv-grid .hv-card') : null;
 				if (!c) return;
 				var g = c.closest('.hv-grid');
-				if (!c.classList.contains('hv-on')) {
+				// Service page designs only darken a card on real hover; a sticky hv-on would leave its text white on a light card.
+				if (!c.closest('.nx-svc') && !c.classList.contains('hv-on')) {
 					Array.prototype.forEach.call(g.querySelectorAll('.hv-card.hv-on'), function (x) {
 						x.classList.remove('hv-on');
 					});

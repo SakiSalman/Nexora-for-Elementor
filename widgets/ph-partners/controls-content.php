@@ -58,6 +58,7 @@ if ( ! function_exists( 'nexora_ph_partners_register_content_controls' ) ) {
 				'options'     => [
 					'default'   => esc_html__( 'Default (side heading + badge list)', 'nexora-elementor' ),
 					'b2b-cards' => esc_html__( 'B2B badge cards (centered heading + 5 cards)', 'nexora-elementor' ),
+					'abm-float' => esc_html__( 'Side heading with floating badges (ABM)', 'nexora-elementor' ),
 				],
 			]
 		);

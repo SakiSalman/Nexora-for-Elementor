@@ -216,15 +216,30 @@ if ( ! function_exists( 'nexora_ph_ce_heading_tag' ) ) {
 
 if ( ! function_exists( 'nexora_ph_ce_svg' ) ) {
 	/**
-	 * Design icon by key (see icons.php).
+	 * Design icon by key (see icons.php). A shared-library key ("ob:name", see widgets/ph-ob-lib) is drawn
+	 * with the width, stroke color and stroke width of the slot's own design icon ($frame), so it sits in
+	 * the slot exactly like the original. Cold Email keys print their stored SVG unchanged.
 	 *
-	 * @param mixed $key Icon key.
+	 * @param mixed  $key   Icon key.
+	 * @param string $frame Key of the slot's design icon (size / stroke reference for shared icons).
 	 */
-	function nexora_ph_ce_svg( $key ): string {
+	function nexora_ph_ce_svg( $key, $frame = '' ): string {
 		if ( ! function_exists( 'nexora_ph_ce_icon' ) ) {
 			require_once NEXORA_ELE_PATH . 'widgets/ph-ce-lib/icons.php';
 		}
+		$key = (string) $key;
+		if ( 0 === strpos( $key, 'ob:' ) ) {
+			if ( ! function_exists( 'nexora_ph_ob_svg' ) ) {
+				require_once NEXORA_ELE_PATH . 'widgets/ph-ob-lib/lib.php';
+			}
+			$ref    = nexora_ph_ce_icon( (string) $frame );
+			$size   = preg_match( '/\swidth="(\d+)"/', $ref, $m ) ? (int) $m[1] : 24;
+			$stroke = preg_match( '/\sstroke="([^"]+)"/', $ref, $m ) ? $m[1] : 'currentColor';
+			$width  = preg_match( '/\sstroke-width="([^"]+)"/', $ref, $m ) ? $m[1] : '2';
 
-		return nexora_ph_ce_icon( (string) $key );
+			return nexora_ph_ob_svg( substr( $key, 3 ), $size, $stroke, $width );
+		}
+
+		return nexora_ph_ce_icon( $key );
 	}
 }

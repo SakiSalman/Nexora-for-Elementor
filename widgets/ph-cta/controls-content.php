@@ -40,9 +40,38 @@ if ( ! function_exists( 'nexora_ph_cta_register_content_controls' ) ) {
 
 		$widget->end_controls_section();
 
+		$widget->start_controls_section(
+			'section_cta_template',
+			[
+				'label' => esc_html__( 'Template style', 'nexora-elementor' ),
+				'tab'   => Controls_Manager::TAB_CONTENT,
+			]
+		);
+		$widget->add_control(
+			'cta_template',
+			[
+				'label'       => esc_html__( 'Template style', 'nexora-elementor' ),
+				'type'        => Controls_Manager::SELECT,
+				'render_type' => 'template',
+				'default'     => 'default',
+				'options'     => [
+					'default' => esc_html__( 'Default', 'nexora-elementor' ),
+					'abm'     => esc_html__( 'Grid lines background (Outbound / ABM)', 'nexora-elementor' ),
+					'em' => esc_html__( 'Email Marketing', 'nexora-elementor' ),
+					'at' => esc_html__( 'Attio CRM Setup', 'nexora-elementor' ),
+					'hs' => esc_html__( 'HubSpot CRM Consulting', 'nexora-elementor' ),
+				],
+			]
+		);
+		$widget->end_controls_section();
+
 		if ( ! function_exists( 'nexora_ph_register_mapped_controls' ) ) {
 			require_once NEXORA_ELE_PATH . 'includes/ph-content.php';
 		}
 		nexora_ph_register_mapped_controls( $widget, 'cta' );
+		require_once NEXORA_ELE_PATH . 'includes/ph-tpl.php';
+		nexora_ph_tpl_register( $widget, 'ph-cta', 'em', [ 'cta_template' => 'em' ] );
+		nexora_ph_tpl_register( $widget, 'ph-cta', 'at', [ 'cta_template' => 'at' ] );
+		nexora_ph_tpl_register( $widget, 'ph-cta', 'hs', [ 'cta_template' => 'hs' ] );
 	}
 }

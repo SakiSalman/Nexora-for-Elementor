@@ -1,0 +1,48 @@
+{
+ "btn": [
+  "font-weight"
+ ],
+ "btn-primary": [
+  "box-shadow"
+ ],
+ "btn-white": [
+  "box-shadow",
+  "color",
+  "background-color",
+  "background-image"
+ ],
+ "h2": [
+  "letter-spacing",
+  "font-size",
+  "line-height",
+  "font-weight",
+  "margin-top",
+  "margin-bottom"
+ ],
+ "hero-title": [
+  "letter-spacing",
+  "font-size",
+  "line-height",
+  "font-weight"
+ ],
+ "lead": [
+  "color",
+  "margin-left",
+  "margin-right",
+  "font-size",
+  "line-height"
+ ],
+ "muted": [
+  "color"
+ ],
+ "tag": [
+  "color"
+ ],
+ "hl": [
+  "color"
+ ],
+ "center": [
+  "margin-left",
+  "margin-right"
+ ]
+}

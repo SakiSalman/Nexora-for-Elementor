@@ -104,3 +104,6 @@
 @keyframes ce-shine{to{background-position:220% center}}
 @keyframes ce-rise{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:none}}
 @keyframes ce-shine2{from{background-position:0% 50%}to{background-position:200% 50%}}
+
+/* Optional "Highlight on a new line" break: desktop only, like the Outbound design. */
+@media (max-width:1024px){.nexora-ph-ce-services .h2br{display:none}}

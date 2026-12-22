@@ -1,0 +1,17 @@
+/* Generated from the design CSS: classes the tpl presets use that the widget stylesheet lacked. */
+.nexora-ph-tech .crm-tpl .at-tt{display:flex;align-items:center;justify-content:center;gap:14px;min-height:104px;padding:18px 20px}
+.nexora-ph-tech .crm-tpl .at-tt img{width:56px!important;height:56px!important;max-width:none!important;object-fit:contain;border-radius:14px;box-shadow:0 4px 0 rgba(11,22,32,.08)}
+.nexora-ph-tech .crm-tpl .at-tt b{font-size:28px;font-weight:700;letter-spacing:-.02em;color:#0B1620}
+@media (max-width:640px){.nexora-ph-tech .crm-tpl .at-tt img{width:40px!important;height:40px!important}}
+@media (max-width:640px){.nexora-ph-tech .crm-tpl .at-tt b{font-size:20px}}
+.nexora-ph-tech .crm-tpl .tool-tile.at-tt{background:linear-gradient(180deg,#FFF7F2,#FCEDE5)!important}
+.nexora-ph-tech .crm-tpl .tool-tile.at-tt img{mix-blend-mode:normal}
+.nexora-ph-tech .crm-tpl .tech-grid .tool-tile:not(.at-tt) img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.nexora-ph-tech .crm-tpl .tech-grid .tool-tile:not(.at-tt) img{position:static!important;width:auto!important;height:auto!important;max-width:78%!important;max-height:54px!important;object-fit:contain!important;mix-blend-mode:multiply}
+.nexora-ph-tech .crm-tpl .tech-grid .tool-tile.at-tt img{width:48px!important;height:48px!important}
+.nexora-ph-tech .crm-tpl .tech-grid .tool-tile.at-tt b{font-size:24px!important}
+@media (max-width:640px){.nexora-ph-tech .crm-tpl .tech-grid .tool-tile:not(.at-tt) img{max-height:38px!important}}
+@media (max-width:640px){.nexora-ph-tech .crm-tpl .tech-grid .tool-tile.at-tt img{width:34px!important;height:34px!important}}
+@media (max-width:640px){.nexora-ph-tech .crm-tpl .tech-grid .tool-tile.at-tt b{font-size:17px!important}}
+.nexora-ph-tech .crm-tpl .tech-grid .tool-tile:not(.at-tt) img{width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:cover!important;transform:scale(1.06);mix-blend-mode:normal!important}
+.nexora-ph-tech .crm-tpl .tech-grid .tool-tile:not(.at-tt) img{width:100%!important;height:100%!important;object-fit:contain!important;transform:scale(.8)!important}

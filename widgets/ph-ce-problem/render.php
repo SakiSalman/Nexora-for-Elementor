@@ -28,8 +28,28 @@ if ( ! is_array( $settings ) ) {
 	$settings = [];
 }
 
+// Template style: the Outbound health audit design is wrapped in .ob-tpl, the scope of its own stylesheet.
+$ce_ob = isset( $settings['problem_template'] ) && 'ob-audit' === $settings['problem_template'];
+
+// Template presets: design copy of a service page, compiled from its design (see includes/ph-tpl.php).
+if ( isset( $settings['problem_template'] ) && in_array( $settings['problem_template'], [ 'em', 'at', 'hs' ], true ) ) {
+	require_once NEXORA_ELE_PATH . 'includes/ph-tpl.php';
+	nexora_ph_tpl_render( 'ce-problem', 'ph-ce-problem', (string) $settings['problem_template'], $uid, $settings );
+	return;
+}
+
 ob_start();
-include NEXORA_ELE_PATH . 'widgets/ph-ce-problem/template.php';
+if ( isset( $settings['problem_template'] ) && 'cm-collage' === $settings['problem_template'] ) {
+	echo '<div class="cm-tpl">';
+	include NEXORA_ELE_PATH . 'widgets/ph-ce-problem/template-cm.php';
+	echo '</div>';
+} elseif ( $ce_ob ) {
+	echo '<div class="ob-tpl">';
+	include NEXORA_ELE_PATH . 'widgets/ph-ce-problem/template-ob.php';
+	echo '</div>';
+} else {
+	include NEXORA_ELE_PATH . 'widgets/ph-ce-problem/template.php';
+}
 $html = (string) ob_get_clean();
 
 nexora_ph_render_section( 'ce-problem', $uid, false, [], $html );

@@ -48,7 +48,7 @@ $ce_bgs = array( 'var(--ph-ce-solution-card-bg, #FFFFFF)', 'var(--ph-ce-solution
 </div>
 <div class="ss-stack">
 <?php foreach ( $ce_cards as $ce_i => $ce_card ) { $ce_row_tag = nexora_ph_ce_heading_tag( $ce_card, 'solution_card_title_tag', $ce_title_tag_dflt ); ?><article class="ss-card" style="--i: <?php echo $ce_i; ?>; --bg: <?php echo esc_attr( $ce_bgs[ $ce_i % count( $ce_bgs ) ] ); ?>">
-<div class="ss-top"><span class="ss-num"><?php echo sprintf( '%02d', $ce_i + 1 ); ?></span><span class="icon" style="width: 52px; height: 52px; border-radius: 16px"><?php echo nexora_ph_ce_svg( $ce_card['solution_card_icon'] ); ?></span></div>
+<div class="ss-top"><span class="ss-num"><?php echo sprintf( '%02d', $ce_i + 1 ); ?></span><span class="icon" style="width: 52px; height: 52px; border-radius: 16px"><?php echo nexora_ph_ce_svg( $ce_card['solution_card_icon'], '5c15cf1a97' ); ?></span></div>
 <<?php echo $ce_row_tag; ?>><?php echo esc_html( $ce_card['solution_card_title'] ); ?></<?php echo $ce_row_tag; ?>>
 <p><?php echo esc_html( $ce_card['solution_card_description'] ); ?></p>
 <span class="sb-res"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"></path></svg><?php echo esc_html( $ce_card['solution_card_result'] ); ?></span>

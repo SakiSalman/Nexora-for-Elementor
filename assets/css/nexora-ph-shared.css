@@ -1565,6 +1565,10 @@
 .ph-off *::after {
   animation-play-state: paused !important;
 }
+/* A paused scroll-driven reveal stays frozen after it resumes, so headings and cards can stay hidden or half faded. */
+.ph-off .reveal {
+  animation-play-state: running !important;
+}
 .nexora-ph section.sec,
 .nexora-ph footer {
   contain: layout paint;
