@@ -1,0 +1,582 @@
+{
+ "key": "gt",
+ "wrap": "gtp",
+ "design": "gt",
+ "sections": [
+  {
+   "label": "Content",
+   "fields": [
+    {
+     "id": "f1",
+     "label": "Eyebrow",
+     "type": "text",
+     "default": "Tech Stack"
+    },
+    {
+     "id": "f2",
+     "label": "Heading",
+     "type": "text",
+     "default": "The GTM tech stack"
+    },
+    {
+     "id": "f3",
+     "label": "Highlight",
+     "type": "text",
+     "default": "behind every workflow"
+    },
+    {
+     "id": "f4",
+     "label": "Description",
+     "type": "textarea",
+     "default": "We pick tools for the job, not the other way around. AI does the research and writing, orchestration tools move the data, outreach, ads, and inbound tools run the plays, and your CRM stays the single source of truth."
+    }
+   ]
+  },
+  {
+   "label": "AI models and agents",
+   "fields": [
+    {
+     "id": "f5",
+     "label": "Icon (f5)",
+     "type": "icon",
+     "default": "chip"
+    },
+    {
+     "id": "f6",
+     "label": "Text · Layer 01",
+     "type": "text",
+     "default": "Layer 01"
+    },
+    {
+     "id": "f7",
+     "label": "Label · AI models and agents",
+     "type": "text",
+     "default": "AI models and agents"
+    },
+    {
+     "id": "f8",
+     "label": "Text 2 · Reasoning, research, scori…",
+     "type": "text",
+     "default": "Reasoning, research, scoring, and writing"
+    }
+   ]
+  },
+  {
+   "label": "AI models and agents · items",
+   "repeater": {
+    "id": "r1",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Image",
+      "type": "image"
+     },
+     {
+      "id": "f2",
+      "label": "Image alt",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Label",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "assets/tool-cm-claude.png",
+      "f2": "Claude",
+      "f3": "Claude"
+     },
+     {
+      "f1": "assets/tool-cm-chatgpt.png",
+      "f2": "ChatGPT",
+      "f3": "ChatGPT"
+     },
+     {
+      "f1": "assets/07c82affecd0278ecf9f7e997acfd62f.png",
+      "f2": "Gemini",
+      "f3": "Gemini"
+     },
+     {
+      "f1": "assets/bd27ed63039bb27ee5c00cb0bad376db.png",
+      "f2": "Grok",
+      "f3": "Grok"
+     },
+     {
+      "f1": "assets/tool-cm-perplexity.png",
+      "f2": "Perplexity",
+      "f3": "Perplexity"
+     },
+     {
+      "f1": "assets/ac633d85ba2e8bc84d166adae038977c.png",
+      "f2": "Hermes Agent",
+      "f3": "Hermes Agent"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Orchestration",
+   "fields": [
+    {
+     "id": "f9",
+     "label": "Icon (f9)",
+     "type": "icon",
+     "default": "connect"
+    },
+    {
+     "id": "f10",
+     "label": "Text 3 · Layer 02",
+     "type": "text",
+     "default": "Layer 02"
+    },
+    {
+     "id": "f11",
+     "label": "Label 2 · Orchestration",
+     "type": "text",
+     "default": "Orchestration"
+    },
+    {
+     "id": "f12",
+     "label": "Text 4 · Triggers, logic, branching…",
+     "type": "text",
+     "default": "Triggers, logic, branching, and scheduling"
+    }
+   ]
+  },
+  {
+   "label": "Orchestration · items",
+   "repeater": {
+    "id": "r2",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Image",
+      "type": "image"
+     },
+     {
+      "id": "f2",
+      "label": "Image alt",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Label",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "assets/a2e32b800cfca433e2e2771834002bc0.png",
+      "f2": "Make",
+      "f3": "Make"
+     },
+     {
+      "f1": "assets/b029f6f465f5eca65892f78b6fd6cbeb.png",
+      "f2": "n8n",
+      "f3": "n8n"
+     },
+     {
+      "f1": "assets/6dcd3c3946dba517f2d4c9e004b20300.png",
+      "f2": "Zapier",
+      "f3": "Zapier"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Data, scraping, and APIs",
+   "fields": [
+    {
+     "id": "f13",
+     "label": "Icon (f13)",
+     "type": "icon",
+     "default": "database"
+    },
+    {
+     "id": "f14",
+     "label": "Text 5 · Layer 03",
+     "type": "text",
+     "default": "Layer 03"
+    },
+    {
+     "id": "f15",
+     "label": "Label 3 · Data, scraping, and APIs",
+     "type": "text",
+     "default": "Data, scraping, and APIs"
+    },
+    {
+     "id": "f16",
+     "label": "Text 6 · Enrichment, verification, …",
+     "type": "text",
+     "default": "Enrichment, verification, and web data"
+    }
+   ]
+  },
+  {
+   "label": "Data, scraping, and APIs · items",
+   "repeater": {
+    "id": "r3",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Image",
+      "type": "image"
+     },
+     {
+      "id": "f2",
+      "label": "Image alt",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Label",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "assets/tool-icon-ob-02.png",
+      "f2": "Clay",
+      "f3": "Clay"
+     },
+     {
+      "f1": "assets/tool-abm-apify.png",
+      "f2": "Apify",
+      "f3": "Apify"
+     },
+     {
+      "f1": "assets/24c17dde4b7a90282ae948f1152c1f55.png",
+      "f2": "RapidAPI",
+      "f3": "RapidAPI"
+     },
+     {
+      "f1": "assets/e8e7bf99855c26223543ba3094d74714.png",
+      "f2": "Firecrawl",
+      "f3": "Firecrawl"
+     },
+     {
+      "f1": "assets/tool-abm-apollo.png",
+      "f2": "Apollo",
+      "f3": "Apollo"
+     },
+     {
+      "f1": "assets/tool-abm-prospeo.png",
+      "f2": "Prospeo",
+      "f3": "Prospeo"
+     },
+     {
+      "f1": "assets/tool-abm-icypeas.png",
+      "f2": "Icypeas",
+      "f3": "Icypeas"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Outreach channels",
+   "fields": [
+    {
+     "id": "f17",
+     "label": "Icon (f17)",
+     "type": "icon",
+     "default": "send"
+    },
+    {
+     "id": "f18",
+     "label": "Text 7 · Layer 04",
+     "type": "text",
+     "default": "Layer 04"
+    },
+    {
+     "id": "f19",
+     "label": "Label 4 · Outreach channels",
+     "type": "text",
+     "default": "Outreach channels"
+    },
+    {
+     "id": "f20",
+     "label": "Text 8 · Email, LinkedIn, SMS, What…",
+     "type": "text",
+     "default": "Email, LinkedIn, SMS, WhatsApp, and calls"
+    }
+   ]
+  },
+  {
+   "label": "Outreach channels · items",
+   "repeater": {
+    "id": "r4",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Image",
+      "type": "image"
+     },
+     {
+      "id": "f2",
+      "label": "Image alt",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Label",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "assets/tool-abm-lemlist.png",
+      "f2": "lemlist",
+      "f3": "lemlist"
+     },
+     {
+      "f1": "assets/tool-icon-ob-01.png",
+      "f2": "Instantly",
+      "f3": "Instantly"
+     },
+     {
+      "f1": "assets/tool-abm-heyreach.png",
+      "f2": "HeyReach",
+      "f3": "HeyReach"
+     },
+     {
+      "f1": "assets/tool-abm-salesnav.png",
+      "f2": "LinkedIn",
+      "f3": "LinkedIn"
+     },
+     {
+      "f1": "assets/9a7bec969b620c391ca7751b2cfe5976.png",
+      "f2": "WhatsApp",
+      "f3": "WhatsApp"
+     },
+     {
+      "f1": "assets/af96fcf18e16c1a0250f22b02705fe94.png",
+      "f2": "Twilio",
+      "f3": "Twilio"
+     },
+     {
+      "f1": "assets/55ef48ec6eb79848efe41c8607bcad61.png",
+      "f2": "Aircall",
+      "f3": "Aircall"
+     },
+     {
+      "f1": "assets/7300ffb7c8457d8cb7d9b22546f43193.png",
+      "f2": "Vapi",
+      "f3": "Vapi"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Paid ads and inbound",
+   "fields": [
+    {
+     "id": "f21",
+     "label": "Icon (f21)",
+     "type": "icon",
+     "default": "search"
+    },
+    {
+     "id": "f22",
+     "label": "Text 9 · Layer 05",
+     "type": "text",
+     "default": "Layer 05"
+    },
+    {
+     "id": "f23",
+     "label": "Label 5 · Paid ads and inbound",
+     "type": "text",
+     "default": "Paid ads and inbound"
+    },
+    {
+     "id": "f24",
+     "label": "Text 10 · Google Ads, LinkedIn Ads, …",
+     "type": "text",
+     "default": "Google Ads, LinkedIn Ads, site visitors, and organic search"
+    },
+    {
+     "id": "f25",
+     "label": "Label 6 · Google Ads",
+     "type": "text",
+     "default": "Google Ads"
+    },
+    {
+     "id": "f26",
+     "label": "Image",
+     "type": "image",
+     "default": "assets/tool-abm-salesnav.png"
+    },
+    {
+     "id": "f27",
+     "label": "Image alt",
+     "type": "text",
+     "default": "LinkedIn Ads"
+    },
+    {
+     "id": "f28",
+     "label": "Label 7 · LinkedIn Ads",
+     "type": "text",
+     "default": "LinkedIn Ads"
+    },
+    {
+     "id": "f29",
+     "label": "Text 11 · RB",
+     "type": "text",
+     "default": "RB"
+    },
+    {
+     "id": "f30",
+     "label": "Label 8 · RB2B",
+     "type": "text",
+     "default": "RB2B"
+    }
+   ]
+  },
+  {
+   "label": "Paid ads and inbound · items",
+   "repeater": {
+    "id": "r5",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Image",
+      "type": "image"
+     },
+     {
+      "id": "f2",
+      "label": "Image alt",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Label",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "assets/tool-cm-search-console.png",
+      "f2": "Search Console",
+      "f3": "Search Console"
+     },
+     {
+      "f1": "assets/tool-cm-google-analytics.png",
+      "f2": "Google Analytics",
+      "f3": "Google Analytics"
+     },
+     {
+      "f1": "assets/tool-cm-semrush.png",
+      "f2": "Semrush",
+      "f3": "Semrush"
+     },
+     {
+      "f1": "assets/1b67fe2589f01a44daf0a04986d9e53e.png",
+      "f2": "Ahrefs",
+      "f3": "Ahrefs"
+     },
+     {
+      "f1": "assets/tool-cm-wordpress.png",
+      "f2": "WordPress",
+      "f3": "WordPress"
+     },
+     {
+      "f1": "assets/tool-cm-webflow.png",
+      "f2": "Webflow",
+      "f3": "Webflow"
+     }
+    ]
+   }
+  },
+  {
+   "label": "CRM and workspace",
+   "fields": [
+    {
+     "id": "f31",
+     "label": "Icon (f31)",
+     "type": "icon",
+     "default": "card"
+    },
+    {
+     "id": "f32",
+     "label": "Text 12 · Layer 06",
+     "type": "text",
+     "default": "Layer 06"
+    },
+    {
+     "id": "f33",
+     "label": "Label 9 · CRM and workspace",
+     "type": "text",
+     "default": "CRM and workspace"
+    },
+    {
+     "id": "f34",
+     "label": "Text 13 · Records, alerts, and repor…",
+     "type": "text",
+     "default": "Records, alerts, and reporting"
+    }
+   ]
+  },
+  {
+   "label": "CRM and workspace · items",
+   "repeater": {
+    "id": "r6",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Image",
+      "type": "image"
+     },
+     {
+      "id": "f2",
+      "label": "Image alt",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Label",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "assets/tool-abm-hubspot.png",
+      "f2": "HubSpot",
+      "f3": "HubSpot"
+     },
+     {
+      "f1": "assets/tool-abm-attio.png",
+      "f2": "Attio",
+      "f3": "Attio"
+     },
+     {
+      "f1": "assets/tool-cm-slack.png",
+      "f2": "Slack",
+      "f3": "Slack"
+     },
+     {
+      "f1": "assets/tool-cm-notion.png",
+      "f2": "Notion",
+      "f3": "Notion"
+     },
+     {
+      "f1": "assets/6c9a741d8730f433544fda4eada67713.png",
+      "f2": "Airtable",
+      "f3": "Airtable"
+     },
+     {
+      "f1": "assets/tool-cm-google-sheets.png",
+      "f2": "Google Sheets",
+      "f3": "Google Sheets"
+     }
+    ]
+   }
+  }
+ ]
+}

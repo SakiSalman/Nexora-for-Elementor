@@ -1,0 +1,119 @@
+{
+ "key": "gt",
+ "wrap": "gtp",
+ "design": "gt",
+ "sections": [
+  {
+   "label": "Content",
+   "fields": [
+    {
+     "id": "f1",
+     "label": "Eyebrow",
+     "type": "text",
+     "default": "FAQ"
+    },
+    {
+     "id": "f2",
+     "label": "Heading",
+     "type": "text",
+     "default": "Go-to-market questions,"
+    },
+    {
+     "id": "f3",
+     "label": "Highlight",
+     "type": "text",
+     "default": "answered"
+    },
+    {
+     "id": "f4",
+     "label": "Description",
+     "type": "textarea",
+     "default": "Clear answers on GTM services, when to get help, what to expect, and how to know if your strategy is working."
+    },
+    {
+     "id": "f5",
+     "label": "Image",
+     "type": "image",
+     "default": "assets/24db096df25d3eafe5b1285698d1f28d.webp"
+    },
+    {
+     "id": "f6",
+     "label": "Image alt",
+     "type": "text",
+     "default": "Go-to-market services FAQ illustration"
+    }
+   ]
+  },
+  {
+   "label": "List · What are go-to-market serv…",
+   "repeater": {
+    "id": "r1",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Title",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Text",
+      "type": "textarea"
+     },
+     {
+      "id": "v1",
+      "label": "Attribute 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "What are go-to-market services?",
+      "f2": "Go-to-market services help a B2B company plan and run how it reaches its market and creates sales. They cover market research, ICP and segmentation, positioning, pricing, channel strategy, sales enablement, launch planning, and the systems and campaigns that turn the plan into pipeline.",
+      "v1": "open=\"\""
+     },
+     {
+      "f1": "What does a go-to-market agency do?",
+      "f2": "A go-to-market agency builds and runs your GTM motion. At Prospects Hive, we review your market, ICP, positioning, channels, and sales process, then set up the CRM, data, and outreach that put the strategy into action and report on the pipeline it creates.",
+      "v1": ""
+     },
+     {
+      "f1": "How is a GTM agency different from GTM consulting?",
+      "f2": "GTM consulting usually ends with a strategy and recommendations. A GTM agency like Prospects Hive also does the work: account research, outbound campaigns, CRM workflows, automation, and ongoing optimization.",
+      "v1": ""
+     },
+     {
+      "f1": "When should you get help with your go-to-market strategy?",
+      "f2": "Get help when your team lacks clear direction: entering a new market, launching a new offer, changing your ICP, or struggling to build a steady pipeline. Fixing the gaps early saves time and budget.",
+      "v1": ""
+     },
+     {
+      "f1": "How do you tailor a GTM strategy to our business?",
+      "f2": "We do not start with a fixed template. We review your market, offer, customers, sales cycle, current pipeline, and growth goals, then build the GTM plan around how your business actually sells.",
+      "v1": ""
+     },
+     {
+      "f1": "How do you keep sales and marketing aligned during GTM?",
+      "f2": "We give both teams the same targeting rules, messaging, qualification criteria, and channel plan, and define how leads move between teams, so both sides work toward the same pipeline goals.",
+      "v1": ""
+     },
+     {
+      "f1": "How often should a GTM strategy be reviewed?",
+      "f2": "Review your GTM strategy when the market, offer, target segment, or sales results change. Do not wait for an annual review if pipeline quality drops.",
+      "v1": ""
+     },
+     {
+      "f1": "How do you measure whether a GTM strategy is working?",
+      "f2": "We look at qualified conversations, meetings, opportunities, conversion rates, and pipeline quality. These matter more than clicks or reply volume alone.",
+      "v1": ""
+     },
+     {
+      "f1": "Do your go-to-market services include paid ads and inbound?",
+      "f2": "Yes. We run Google Ads to capture buyers who are already searching and LinkedIn Ads to reach target accounts by role and company. Our content and search pages bring in inbound leads from Google and AI answers. Everything feeds the same CRM as your outbound, so every lead is routed, tracked, and counted in pipeline.",
+      "v1": ""
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "key": "fn",
+ "wrap": "gtp",
+ "design": "gt",
+ "sections": [
+  {
+   "label": "Content",
+   "fields": [
+    {
+     "id": "f1",
+     "label": "Eyebrow",
+     "type": "text",
+     "default": "Fintech Markets"
+    },
+    {
+     "id": "f2",
+     "label": "Heading",
+     "type": "text",
+     "default": "Lead generation for"
+    },
+    {
+     "id": "f3",
+     "label": "Highlight",
+     "type": "text",
+     "default": "high-value fintech markets"
+    },
+    {
+     "id": "f4",
+     "label": "Description",
+     "type": "textarea",
+     "default": "We shape targeting and messaging around the fintech market you sell into, so outreach reaches the teams that evaluate, approve, and roll out your product."
+    }
+   ]
+  },
+  {
+   "label": "List · Payments & Digital Banking…",
+   "repeater": {
+    "id": "r1",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Title",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text 2",
+      "type": "textarea"
+     },
+     {
+      "id": "f4",
+      "label": "Text 3",
+      "type": "text"
+     },
+     {
+      "id": "v18",
+      "label": "Icon markup 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "01",
+      "f2": "Payments & Digital Banking Tech",
+      "f3": "Reach banks and credit unions that need payment infrastructure or digital banking technology. Focus outreach on roles tied to adoption.",
+      "f4": "Banks, credit unions",
+      "v18": "<path d=\"M3 7h18v10H3zM3 11h18M7 15h3\"></path>"
+     },
+     {
+      "f1": "02",
+      "f2": "Lending & Credit Tech Companies",
+      "f3": "Target lenders and finance teams that need modern credit technology. Outreach focuses on the people responsible for evaluation and rollout.",
+      "f4": "Lenders, finance teams",
+      "v18": "<path d=\"M4 20V10M10 20V4M16 20v-7M22 20H2\"></path>"
+     },
+     {
+      "f1": "03",
+      "f2": "Regtech & Financial Data Firms",
+      "f3": "Reach compliance and risk teams that need regtech or financial data tools. Campaigns focus on clear use cases that support evaluation.",
+      "f4": "Compliance, risk teams",
+      "v18": "<path d=\"M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6zM9 12l2 2 4-4\"></path>"
+     },
+     {
+      "f1": "04",
+      "f2": "Wealthtech & Embedded Finance Firms",
+      "f3": "Connect with investment firms and product teams exploring wealthtech or embedded finance. Focus outreach on the use case behind the project.",
+      "f4": "Investment, product teams",
+      "v18": "<path d=\"M12 2v20M17 6H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6\"></path>"
+     }
+    ]
+   }
+  }
+ ]
+}

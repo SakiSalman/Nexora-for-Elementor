@@ -1,0 +1,159 @@
+{
+ "key": "lggt",
+ "wrap": "",
+ "design": "gt",
+ "sections": [
+  {
+   "label": "Content",
+   "fields": [
+    {
+     "id": "f1",
+     "label": "Highlight",
+     "type": "text",
+     "default": "200+"
+    },
+    {
+     "id": "f2",
+     "label": "Text · startups supported",
+     "type": "text",
+     "default": "startups supported"
+    },
+    {
+     "id": "f3",
+     "label": "Text 2 · B2B teams from around the …",
+     "type": "text",
+     "default": "B2B teams from around the world trust us to build their pipeline."
+    },
+    {
+     "id": "f4",
+     "label": "Text 3 · Certified partner of",
+     "type": "text",
+     "default": "Certified partner of"
+    },
+    {
+     "id": "f5",
+     "label": "Label · Instantly, HeyReach, GetSa…",
+     "type": "text",
+     "default": "Instantly, HeyReach, GetSales, lemlist & Apollo"
+    }
+   ]
+  },
+  {
+   "label": "List · Createful Spaces",
+   "repeater": {
+    "id": "r1",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Image",
+      "type": "image"
+     },
+     {
+      "id": "f2",
+      "label": "Image alt",
+      "type": "text"
+     },
+     {
+      "id": "v2",
+      "label": "Attribute 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "assets/logoc1.png",
+      "f2": "Createful Spaces",
+      "v2": ""
+     },
+     {
+      "f1": "assets/logoc2.png",
+      "f2": "Aerodei",
+      "v2": ""
+     },
+     {
+      "f1": "assets/logoc3.png",
+      "f2": "Simply Downsized",
+      "v2": ""
+     },
+     {
+      "f1": "assets/logoc4.png",
+      "f2": "Earnworthy",
+      "v2": ""
+     },
+     {
+      "f1": "assets/logoc5.png",
+      "f2": "Relativity",
+      "v2": ""
+     },
+     {
+      "f1": "assets/logoc1.png",
+      "f2": "",
+      "v2": "aria-hidden=\"true\""
+     },
+     {
+      "f1": "assets/logoc2.png",
+      "f2": "",
+      "v2": "aria-hidden=\"true\""
+     },
+     {
+      "f1": "assets/logoc3.png",
+      "f2": "",
+      "v2": "aria-hidden=\"true\""
+     },
+     {
+      "f1": "assets/logoc4.png",
+      "f2": "",
+      "v2": "aria-hidden=\"true\""
+     },
+     {
+      "f1": "assets/logoc5.png",
+      "f2": "",
+      "v2": "aria-hidden=\"true\""
+     }
+    ]
+   }
+  },
+  {
+   "label": "List · Instantly certified partne…",
+   "repeater": {
+    "id": "r2",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Image",
+      "type": "image"
+     },
+     {
+      "id": "f2",
+      "label": "Image alt",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "assets/badge-instantly.webp",
+      "f2": "Instantly certified partner"
+     },
+     {
+      "f1": "assets/badge-getsales.webp",
+      "f2": "GetSales certified partner"
+     },
+     {
+      "f1": "assets/badge-heyreach.webp",
+      "f2": "HeyReach certified partner"
+     },
+     {
+      "f1": "assets/badge-lemlist.webp",
+      "f2": "lemlist certified partner"
+     },
+     {
+      "f1": "assets/badge-apollo.webp",
+      "f2": "Apollo.io certified partner"
+     }
+    ]
+   }
+  }
+ ]
+}

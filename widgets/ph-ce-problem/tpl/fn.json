@@ -1,0 +1,226 @@
+{
+ "key": "fn",
+ "wrap": "gtp",
+ "design": "gt",
+ "sections": [
+  {
+   "label": "Content",
+   "fields": [
+    {
+     "id": "f1",
+     "label": "Eyebrow",
+     "type": "text",
+     "default": "The Problem"
+    },
+    {
+     "id": "f2",
+     "label": "Heading",
+     "type": "text",
+     "default": "Long sales cycles make"
+    },
+    {
+     "id": "f3",
+     "label": "Highlight",
+     "type": "text",
+     "default": "fintech lead generation expensive"
+    },
+    {
+     "id": "f4",
+     "label": "Description",
+     "type": "textarea",
+     "default": "Fintech deals drag when targeting, trust, and qualification are weak. Sales teams spend more time on accounts that are unlikely to move forward."
+    },
+    {
+     "id": "f5",
+     "label": "Text · !",
+     "type": "text",
+     "default": "!"
+    },
+    {
+     "id": "f6",
+     "label": "Label · Your fintech pipeline",
+     "type": "text",
+     "default": "Your fintech pipeline"
+    },
+    {
+     "id": "f7",
+     "label": "Text 2 · Example account review",
+     "type": "text",
+     "default": "Example account review"
+    },
+    {
+     "id": "f8",
+     "label": "Text 3 · Stalled",
+     "type": "text",
+     "default": "Stalled"
+    },
+    {
+     "id": "f9",
+     "label": "Text 4 · Activity",
+     "type": "text",
+     "default": "Activity"
+    },
+    {
+     "id": "f10",
+     "label": "Icon (f10)",
+     "type": "icon",
+     "default": "alert"
+    },
+    {
+     "id": "f11",
+     "label": "Text 5 · Deals wait on stakeholders…",
+     "type": "text",
+     "default": "Deals wait on stakeholders no one reached"
+    },
+    {
+     "id": "f12",
+     "label": "Icon (f12)",
+     "type": "icon",
+     "default": "mail"
+    },
+    {
+     "id": "f13",
+     "label": "Text 6 · So deals stall before sale…",
+     "type": "text",
+     "default": "So deals stall before sales can move them"
+    }
+   ]
+  },
+  {
+   "label": "List · Accounts",
+   "repeater": {
+    "id": "r1",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Label",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Accounts",
+      "f2": "Too broad"
+     },
+     {
+      "f1": "Stakeholders",
+      "f2": "1 of 5 reached"
+     },
+     {
+      "f1": "Trust",
+      "f2": "Generic pitch"
+     },
+     {
+      "f1": "Qualification",
+      "f2": "Unclear"
+     },
+     {
+      "f1": "Sales cycle",
+      "f2": "9+ months"
+     }
+    ]
+   }
+  },
+  {
+   "label": "List · document",
+   "repeater": {
+    "id": "r2",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Icon",
+      "type": "icon"
+     },
+     {
+      "id": "f2",
+      "label": "Label",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "v0",
+      "label": "Style 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "document",
+      "f2": "Targeting",
+      "f3": "Weak-fit accounts",
+      "v0": "dz-card dpa-tool t1"
+     },
+     {
+      "f1": "globe",
+      "f2": "Outreach",
+      "f3": "One contact per account",
+      "v0": "dz-card dpa-tool t2"
+     },
+     {
+      "f1": "card",
+      "f2": "Pipeline",
+      "f3": "Stuck at review",
+      "v0": "dz-card dpa-tool t3"
+     }
+    ]
+   }
+  },
+  {
+   "label": "List · Wrong Accounts Cost Sales …",
+   "repeater": {
+    "id": "r3",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Title",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text 2",
+      "type": "textarea"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "01",
+      "f2": "Wrong Accounts Cost Sales Time",
+      "f3": "Broad prospect lists pull sales into accounts with weak fit or needs. More time goes into outreach that has little chance of moving forward."
+     },
+     {
+      "f1": "02",
+      "f2": "Too Many Stakeholders to Reach",
+      "f3": "Fintech deals often involve finance, tech, risk, and ops. Missing a key stakeholder can slow replies, reviews, approvals, and deal progress."
+     },
+     {
+      "f1": "03",
+      "f2": "Trust Takes Longer to Build Up",
+      "f3": "Prospects need confidence in your product, security, and claims before they engage. Generic outreach makes that trust harder to build early."
+     },
+     {
+      "f1": "04",
+      "f2": "Weak Qualification Slows Deals",
+      "f3": "A booked call is not enough. If fit, need, authority, or timing is unclear, weak opportunities can sit in the pipeline and waste sales time."
+     }
+    ]
+   }
+  }
+ ]
+}

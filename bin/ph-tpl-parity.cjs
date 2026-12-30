@@ -18,9 +18,10 @@ const f=process.env.TEMP+'/tplpar.php';fs.writeFileSync(f,php);
 const out=cp.execFileSync(PHP,['-d','extension_dir='+path.dirname(PHP)+'/ext','-d','extension=mbstring',f],{encoding:'utf8',maxBuffer:1e8});
 const dec=s=>s.replace(/&nbsp;/g,'\u00a0').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&#0?39;|&#x27;/g,"'").replace(/&amp;/g,'&');
 const norm=h=>dec(h.replace(/<!--[\s\S]*?-->/g,'').replace(/^\s*<div class="[^"]*">(?=\s*<(section|footer))/,'').replace(/<\/div>\s*$/,m=>m)).replace(/(?:\.\/)?assets\/[^"')\s]+/g,'assets/X').replace(/\s*(style|class)="([^"]*)"/g,(m,k,v)=>' '+k+'="'+v.replace(/\s+/g,' ').replace(/\s*([:;,])\s*/g,'$1').trim()+'"').replace(/\s+/g,' ').replace(/<([a-zA-Z][\w-]*)((?: [\w:@.-]+(?:="[^"]*")?)+)>/g,(m,t,a)=>'<'+t+' '+(a.match(/[\w:@.-]+(?:="[^"]*")?/g)||[]).sort().join(' ')+'>').replace(/> </g,'><').replace(/ \/>/g,'>').replace(/\s+>/g,'>').replace(/<(\w+)([^>]*?) ?\/>/g,'<$1$2>').trim();
-let a=norm(out),b=norm(sec);
-// tpl output may carry a wrapper div (schema.wrap)
 const wrap=JSON.parse(fs.readFileSync(path.join(ROOT,'widgets',dir,'tpl',key+'.json'),'utf8')).wrap;
-if(wrap){a=a.replace(new RegExp('^<div class="'+wrap+'">'),'').replace(/<\/div>$/,'')}
+// the design scope wrapper (nx-svc) and schema.wrap are not part of the design section
+const inner=(h,open)=>{h=h.trim();return h.startsWith(open)?h.slice(h.indexOf('>')+1).replace(/<\/div>\s*$/,''):h;};
+let body=inner(out,'<div class="nx-svc');if(wrap)body=inner(body,'<div class="'+wrap+'">');
+let a=norm(body.replace(/ !important/g,'')),b=norm(sec);
 if(a===b){console.log('TPL PARITY OK '+dir+'/'+key+' ('+a.length+' chars)');process.exit(0)}
 let i=0;while(a[i]===b[i])i++;console.log('DIFF '+dir+'/'+key+' @'+i+' (out '+a.length+' / design '+b.length+')\nOUT  '+a.slice(Math.max(0,i-140),i+160)+'\nDSGN '+b.slice(Math.max(0,i-140),i+160));process.exit(1);

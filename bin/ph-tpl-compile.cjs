@@ -22,6 +22,13 @@ const ROOT = path.resolve(__dirname, '..');
 const VOID = new Set(['img', 'br', 'hr', 'input', 'meta', 'link', 'source', 'area', 'base', 'col', 'embed', 'param', 'track', 'wbr']);
 const RAW_TEXT = new Set(['svg', 'style', 'script', 'textarea']);
 
+// --group <regex>: every element whose class matches becomes its own panel section. --norepeat <regex>: its children are never a repeater.
+// --loop <class>: the children are printed twice in the design (endless ticker): only the first half is editable, the copy follows it.
+const GROUP = args.group ? new RegExp(args.group) : null;
+// --ignore <regex>: classes that may differ between repeated siblings.
+const IGN = args.ignore ? new RegExp(args.ignore) : null;
+const NOREP = args.norepeat ? new RegExp(args.norepeat) : null;
+
 /* ---------------- parser ---------------- */
 function parse(html) {
 	const re = /<!--[\s\S]*?-->|<\/[a-zA-Z][^>]*>|<[a-zA-Z][^\s>\/]*(?:\s+[^\s=>\/]+(?:\s*=\s*(?:"[^"]*"|'[^']*'|[^\s>]+))?)*\s*\/?>|[^<]+|</g;
@@ -64,7 +71,7 @@ const IGNORE_CLASS = /^(float\d?|on|active|open|o|b|y|n|g|r|p\d|t\d|o\d|d\d|i\d|
 function sig(n) {
 	if (n.t === 'text') return n.v.trim() ? 'T' : '';
 	if (n.t === 'comment') return '';
-	const cls = classes(n).filter((c) => !IGNORE_CLASS.test(c)).sort().join('.');
+	const cls = classes(n).filter((c) => !IGNORE_CLASS.test(c) && !(IGN && IGN.test(c))).sort().join('.');
 	let kids = '';
 	if (!RAW_TEXT.has(n.name)) kids = n.children.map(sig).filter(Boolean).join(',');
 	else kids = n.name === 'svg' ? 'svg' : '';
@@ -143,7 +150,7 @@ function addField(scope, type, def, label) {
 	const id = 'f' + ++scope.ids;
 	scope.labels[label] = (scope.labels[label] || 0) + 1;
 	const n = scope.labels[label];
-	scope.fields.push({ id, label: n > 1 ? label + ' ' + n : label, type, default: def });
+	scope.fields.push({ id, label: n > 1 ? label + ' ' + n : label, type, default: def, group: scope.group });
 	return id;
 }
 
@@ -218,10 +225,36 @@ function emitNode(n, scope, ctx, parent) {
 		return o + n.children.map(ser).join('') + '</svg>';
 	}
 	const raw = ctx.raw || RAW_TEXT.has(n.name);
+	const prevGroup = scope.group;
+	const cl = classes(n).join(' ');
+	if (GROUP && !ctx.item && GROUP.test(cl)) {
+		// same key (last class: n3, p1) = same panel section, so a step and its caption are edited together
+		const gc = cl.replace(/\bspan\d\b/g, '');
+		const key = /\b[a-z]+\d+\b/.test(gc) ? /\b[a-z]+\d+\b/.exec(gc)[0] : 'g' + scope.groups.size;
+		if (!scope.groups.has(key)) scope.groups.set(key, groupName(n));
+		else if (args.grouplast) scope.groups.set(key, groupName(n));
+		scope.group = key;
+	}
 	let out = openTag(n, scope, ctx);
-	if (VOID.has(n.name) || n.selfClose) return out;
+	if (VOID.has(n.name) || n.selfClose) { scope.group = prevGroup; return out; }
+	if (args.loop && cl.split(' ').includes(args.loop)) {
+		const els = n.children.filter((c) => c.t === 'el');
+		if (els.length % 2 || ser(els[0]) !== ser(els[els.length / 2])) throw new Error('loop halves differ');
+		n = Object.assign({}, n, { children: n.children.slice(0, n.children.indexOf(els[els.length / 2])) });
+		const half = emitChildren(n, scope, Object.assign({}, ctx, { raw, grand: parent }));
+		scope.group = prevGroup;
+		return out + half + half + '</' + n.tag + '>';
+	}
 	out += emitChildren(n, scope, Object.assign({}, ctx, { raw, grand: parent }));
+	scope.group = prevGroup;
 	return out + '</' + n.tag + '>';
+}
+
+function groupName(n) {
+	const find = (e, t) => { for (const c of e.children || []) { if (c.t !== 'el') continue; if (t(c)) return c; const r = RAW_TEXT.has(c.name) ? null : find(c, t); if (r) return r; } return null; };
+	const txt = (e) => (e.t === 'text' ? e.v : e.t === 'el' && !RAW_TEXT.has(e.name) ? e.children.map(txt).join(' ') : '');
+	const el = find(n, (c) => classes(c).some((x) => /^(sb-k|cq-l)$/.test(x))) || find(n, (c) => /^h[3-4]$/.test(c.name)) || find(n, (c) => c.name === 'b') || n;
+	return decode(txt(el)).replace(/\s+/g, ' ').trim().slice(0, 40);
 }
 
 function emitChildren(node, scope, ctx) {
@@ -230,7 +263,7 @@ function emitChildren(node, scope, ctx) {
 	let i = 0;
 	while (i < kids.length) {
 		const k = kids[i];
-		if (!ctx.raw && !ctx.noRepeat && k.t === 'el' && sig(k) && hasSlot(k)) {
+		if (!ctx.raw && !ctx.noRepeat && !(NOREP && NOREP.test(classes(node).join(' '))) && k.t === 'el' && sig(k) && hasSlot(k)) {
 			// consecutive sibling elements with the same signature (whitespace between is allowed)
 			let j = i, last = i;
 			const s0 = sig(k);
@@ -257,6 +290,8 @@ function emitChildren(node, scope, ctx) {
 				const savedN = ctx.rep.n;
 				build(false);
 				const sameShape = () => items.every((it) => it.fields.length === items[0].fields.length && it.fields.every((f, i) => f.type === items[0].fields[i].type) && it.markers.length === items[0].markers.length);
+				// A short and a long copy of the same field: one textarea, not a different shape.
+				if (items.every((it) => it.fields.length === items[0].fields.length)) items[0].fields.forEach((f, i) => { const t = items.map((it) => it.fields[i].type); if (t.includes('text') && t.includes('textarea') && t.every((x) => /^text/.test(x))) items.forEach((it) => { it.fields[i].type = 'textarea'; }); });
 				if (!sameShape()) build(true);
 				// variable attributes (class/style/open) that differ between rows become hidden row fields
 				let tpl = strs[0];
@@ -289,8 +324,8 @@ function emitChildren(node, scope, ctx) {
 					for (const vf of vfields) r[vf.id] = vf.defaults[ri];
 					return r;
 				});
-				ctx.rep.list.push({ id: rid, fields: fields.concat(vfields.map((v) => ({ id: v.id, label: v.label, type: 'hidden' }))), rows, sep: seps[0] || '' });
-				out += '{{#' + rid + '}}' + tpl + '{{/' + rid + '}}';
+				ctx.rep.list.push({ id: rid, fields: fields.concat(vfields.map((v) => ({ id: v.id, label: v.label, type: 'hidden' }))), rows, sep: seps[0] || '', group: scope.group });
+				out += '{{#' + rid + '}}' + tpl + (seps.some((x) => x) ? ' ' : '') + '{{/' + rid + '}}';
 				i = run[run.length - 1] + 1;
 				continue;
 			}
@@ -317,6 +352,7 @@ function main() {
 	const root = parse(sec);
 	const el = root.children.find((c) => c.t === 'el');
 	const scope = Scope();
+	scope.groups = new Map();
 	const rep = { n: 0, list: [] };
 	const html = emitNode(el, scope, { rep }, null);
 
@@ -329,12 +365,20 @@ function main() {
 	// schema
 	const sectionNames = (args.sections || '').split(',').map((s) => s.trim()).filter(Boolean);
 	const sections = [];
-	if (scope.fields.length) sections.push({ label: sectionNames.shift() || 'Content', fields: scope.fields.map((f) => ({ id: f.id, label: f.label, type: f.type, default: f.default })) });
-	for (const r of rep.list) {
-		sections.push({ label: sectionNames.shift() || 'List · ' + hint((r.rows[0] && Object.values(r.rows[0]).find((v) => typeof v === 'string' && v.length > 3 && !/^(\w+=|assets\/)/.test(v) && !/[:;{}]/.test(v))) || r.id), repeater: { id: r.id, label: 'Items', fields: r.fields, rows: r.rows } });
+	const own = scope.fields.filter((f) => !f.group);
+	if (own.length) sections.push({ label: sectionNames.shift() || 'Content', fields: own.map((f) => ({ id: f.id, label: f.label, type: f.type, default: f.default })) });
+	const byGroup = (g) => rep.list.filter((r) => r.group === g);
+	const pushRep = (r, name) => {
+		sections.push({ label: name || sectionNames.shift() || 'List · ' + hint((r.rows[0] && Object.values(r.rows[0]).find((v) => typeof v === 'string' && v.length > 3 && !/^(\w+=|(\.\/)?assets\/)/.test(v) && !/[:;{}]/.test(v))) || r.id), repeater: { id: r.id, label: 'Items', fields: r.fields, rows: r.rows } });
+	};
+	byGroup(undefined).forEach((r) => pushRep(r));
+	for (const [g, name] of scope.groups) {
+		const gf = scope.fields.filter((f) => f.group === g);
+		if (gf.length) sections.push({ label: name, fields: gf.map((f) => ({ id: f.id, label: f.label, type: f.type, default: f.default })) });
+		byGroup(g).forEach((r, i, a) => pushRep(r, name + ' · items' + (a.length > 1 ? ' ' + (i + 1) : '')));
 	}
-	const design = /^(em|lgem)$/.test(args.key) ? 'em' : /^(at|atc|lgat)$/.test(args.key) ? 'at' : /^(hs|hsc|lghs)$/.test(args.key) ? 'hs' : '';
-	const out = { key: args.key, wrap: args.wrap || '', design, sections };
+	const design = /^(em|lgem)$/.test(args.key) ? 'em' : /^(at|atc|lgat)$/.test(args.key) ? 'at' : /^(hs|hsc|lghs)$/.test(args.key) ? 'hs' : /^(gt|fn|lggt|lgfn)$/.test(args.key) ? 'gt' : /^(aw|lgaw)$/.test(args.key) ? 'aw' : '';
+	const out = Object.assign({ key: args.key, wrap: args.wrap || '', design }, args.append ? { append: args.append.split(',') } : {}, { sections });
 	const dir = path.resolve(ROOT, args.out);
 	fs.mkdirSync(dir, { recursive: true });
 	fs.writeFileSync(path.join(dir, args.key + '.html'), html + '\n');

@@ -66,7 +66,7 @@ if ( ! class_exists( 'Nexora_PH_Impact_Widget', false ) ) {
 				require_once NEXORA_ELE_PATH . 'includes/ph-tpl.php';
 			}
 
-			return nexora_ph_tpl_style_depends( $this, 'impact_template', [ 'nexora-ph-fonts', 'nexora-ph-shared', 'nexora-ph-impact', 'nexora-ph-ob-brand', 'nexora-ph-abm-expertise', 'nexora-ph-svc' ] );
+			return nexora_ph_tpl_style_depends( $this, 'impact_template', [ 'nexora-ph-fonts', 'nexora-ph-shared', 'nexora-ph-impact', 'nexora-ph-ob-brand', 'nexora-ph-abm-expertise', 'nexora-ph-svc', 'nexora-ph-svc-gt' ] );
 		}
 
 		/**

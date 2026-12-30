@@ -1,0 +1,172 @@
+{
+ "key": "gt",
+ "wrap": "gtp",
+ "design": "gt",
+ "sections": [
+  {
+   "label": "Content",
+   "fields": [
+    {
+     "id": "f1",
+     "label": "Eyebrow",
+     "type": "text",
+     "default": "The Solution"
+    },
+    {
+     "id": "f2",
+     "label": "Heading",
+     "type": "text",
+     "default": "Fix the GTM gaps that"
+    },
+    {
+     "id": "f3",
+     "label": "Highlight",
+     "type": "text",
+     "default": "hold back your sales team"
+    },
+    {
+     "id": "f4",
+     "label": "Description",
+     "type": "textarea",
+     "default": "A clearer ICP, stronger positioning, the right channel strategy, and connected GTM systems give your team more focus on who to target and how to execute."
+    },
+    {
+     "id": "f5",
+     "label": "Link",
+     "type": "url",
+     "default": "https://tidycal.com/prospectshive/discovery-call"
+    },
+    {
+     "id": "f6",
+     "label": "Button label · Book A Call",
+     "type": "text",
+     "default": "Book A Call"
+    },
+    {
+     "id": "f7",
+     "label": "Label · 01 Connect",
+     "type": "text",
+     "default": "01 Connect"
+    },
+    {
+     "id": "f8",
+     "label": "Text · Data and CRM",
+     "type": "text",
+     "default": "Data and CRM"
+    },
+    {
+     "id": "f9",
+     "label": "Icon (f9)",
+     "type": "icon",
+     "default": "pen"
+    },
+    {
+     "id": "f10",
+     "label": "Label 2 · 02 Offer",
+     "type": "text",
+     "default": "02 Offer"
+    },
+    {
+     "id": "f11",
+     "label": "Text 2 · Clear message",
+     "type": "text",
+     "default": "Clear message"
+    },
+    {
+     "id": "f12",
+     "label": "Label 3 · 03 Reach",
+     "type": "text",
+     "default": "03 Reach"
+    },
+    {
+     "id": "f13",
+     "label": "Text 3 · Outbound, ads, inbound",
+     "type": "text",
+     "default": "Outbound, ads, inbound"
+    },
+    {
+     "id": "f14",
+     "label": "Label 4 · 04 ICP",
+     "type": "text",
+     "default": "04 ICP"
+    },
+    {
+     "id": "f15",
+     "label": "Text 4 · Right accounts",
+     "type": "text",
+     "default": "Right accounts"
+    },
+    {
+     "id": "f16",
+     "label": "Label 5 · Tue",
+     "type": "text",
+     "default": "Tue"
+    },
+    {
+     "id": "f17",
+     "label": "Label 6 · 14",
+     "type": "text",
+     "default": "14"
+    },
+    {
+     "id": "f18",
+     "label": "Text 5 · Every step builds",
+     "type": "text",
+     "default": "Every step builds"
+    },
+    {
+     "id": "f19",
+     "label": "Label 7 · Pipeline",
+     "type": "text",
+     "default": "Pipeline"
+    }
+   ]
+  },
+  {
+   "label": "List · Sharpen your ICP for highe…",
+   "repeater": {
+    "id": "r1",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Title",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text 2",
+      "type": "textarea"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "ICP",
+      "f2": "Sharpen your ICP for higher conversion",
+      "f3": "We sharpen your ICP and segmentation, so you focus on better-fit accounts, spend less time prospecting, and improve lead quality for sales."
+     },
+     {
+      "f1": "Offer",
+      "f2": "Fix positioning before selling",
+      "f3": "We sharpen your positioning and value proposition, so prospects understand the offer fast and your sales team works from one clear message."
+     },
+     {
+      "f1": "Reach",
+      "f2": "Reach buyers where they engage",
+      "f3": "We define your channel strategy around prospect behavior, so outbound, LinkedIn, paid ads, and inbound work together as one focused GTM strategy."
+     },
+     {
+      "f1": "Connect",
+      "f2": "Connect GTM tools across sales",
+      "f3": "We align prospecting, outreach, ads, CRM, and reporting so data moves well, inbound leads are routed fast, follow-ups stay on track, and your team can see what works."
+     }
+    ]
+   }
+  }
+ ]
+}

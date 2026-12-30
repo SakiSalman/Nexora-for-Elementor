@@ -221,4 +221,24 @@ return array(
 		'label' => 'Route check',
 		'paths' => '<path d="M8 13l3 3 5-5M3 12l4-4 4 2 4-3 6 5-8 7z"></path>',
 	),
+	'whatsapp' => array(
+		'label' => 'WhatsApp',
+		'paths' => '<path d="M3.5 20.5l1.3-4A8.5 8.5 0 1 1 8 19.3z"></path><path d="M9 9.2c.3 2.6 2.9 5.2 5.6 5.6l1-1.3-2-1-1 .8c-.9-.4-1.8-1.3-2.2-2.2l.8-1-1-2z"></path>',
+	),
+	'hashtag' => array(
+		'label' => 'Hashtag',
+		'paths' => '<path d="M9 3L7 21M17 3l-2 18M4 8.5h17M3 15.5h17"></path>',
+	),
+	'table' => array(
+		'label' => 'Table',
+		'paths' => '<rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M3 9h18M3 15h18M9 3v18"></path>',
+	),
+	'x-mark' => array(
+		'label' => 'X mark',
+		'paths' => '<path d="M6 6l12 12M18 6L6 18"></path>',
+	),
+	'lock-outline' => array(
+		'label' => 'Lock (outline)',
+		'paths' => '<rect x="3" y="11" width="18" height="11" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path>',
+	),
 );

@@ -1,0 +1,949 @@
+{
+ "key": "gt",
+ "wrap": "gtp",
+ "design": "gt",
+ "sections": [
+  {
+   "label": "Content",
+   "fields": [
+    {
+     "id": "f1",
+     "label": "Eyebrow",
+     "type": "text",
+     "default": "The GTM Playbook"
+    },
+    {
+     "id": "f2",
+     "label": "Heading",
+     "type": "text",
+     "default": "The whole GTM motion,"
+    },
+    {
+     "id": "f3",
+     "label": "Highlight",
+     "type": "text",
+     "default": "signal to meeting"
+    },
+    {
+     "id": "f4",
+     "label": "Description",
+     "type": "textarea",
+     "default": "Signals and inbound demand come in, one account record, warm before outreach, then the handoff. Tap any step to see what happens. The tools named are the ones we run."
+    }
+   ]
+  },
+  {
+   "label": "List · Full workflow",
+   "repeater": {
+    "id": "r1",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "v0",
+      "label": "Style 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Full workflow",
+      "v0": "gwv1"
+     },
+     {
+      "f1": "At a glance",
+      "v0": "gwv2"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Job changes",
+   "fields": [
+    {
+     "id": "f5",
+     "label": "Text · Signal",
+     "type": "text",
+     "default": "Signal"
+    },
+    {
+     "id": "f6",
+     "label": "Label · Job changes",
+     "type": "text",
+     "default": "Job changes"
+    },
+    {
+     "id": "f7",
+     "label": "Image",
+     "type": "image",
+     "default": "assets/tool-icon-ob-02.png"
+    },
+    {
+     "id": "f8",
+     "label": "Image alt",
+     "type": "text",
+     "default": "Clay"
+    },
+    {
+     "id": "f9",
+     "label": "Text 2 · Clay",
+     "type": "text",
+     "default": "Clay"
+    },
+    {
+     "id": "f80",
+     "label": "Text 37 · Step · Signal",
+     "type": "text",
+     "default": "Step · Signal"
+    },
+    {
+     "id": "f81",
+     "label": "Text 38 · A champion or buyer moves …",
+     "type": "textarea",
+     "default": "A champion or buyer moves to a new ICP company, so the account gets a fresh reason to talk."
+    }
+   ]
+  },
+  {
+   "label": "Funding news",
+   "fields": [
+    {
+     "id": "f10",
+     "label": "Text 3 · Signal",
+     "type": "text",
+     "default": "Signal"
+    },
+    {
+     "id": "f11",
+     "label": "Label 2 · Funding news",
+     "type": "text",
+     "default": "Funding news"
+    },
+    {
+     "id": "f12",
+     "label": "Image 2",
+     "type": "image",
+     "default": "assets/tool-icon-ob-02.png"
+    },
+    {
+     "id": "f13",
+     "label": "Image alt 2",
+     "type": "text",
+     "default": "Clay"
+    },
+    {
+     "id": "f14",
+     "label": "Text 4 · Clay",
+     "type": "text",
+     "default": "Clay"
+    },
+    {
+     "id": "f82",
+     "label": "Text 39 · Step · Signal",
+     "type": "text",
+     "default": "Step · Signal"
+    },
+    {
+     "id": "f83",
+     "label": "Text 40 · A target account raises a …",
+     "type": "text",
+     "default": "A target account raises a round. Budget and hiring usually follow within weeks."
+    }
+   ]
+  },
+  {
+   "label": "Hiring sales reps",
+   "fields": [
+    {
+     "id": "f15",
+     "label": "Text 5 · Signal",
+     "type": "text",
+     "default": "Signal"
+    },
+    {
+     "id": "f16",
+     "label": "Label 3 · Hiring sales reps",
+     "type": "text",
+     "default": "Hiring sales reps"
+    },
+    {
+     "id": "f17",
+     "label": "Image 3",
+     "type": "image",
+     "default": "assets/tool-abm-salesnav.png"
+    },
+    {
+     "id": "f18",
+     "label": "Image alt 3",
+     "type": "text",
+     "default": "LinkedIn"
+    },
+    {
+     "id": "f19",
+     "label": "Text 6 · LinkedIn",
+     "type": "text",
+     "default": "LinkedIn"
+    },
+    {
+     "id": "f84",
+     "label": "Text 41 · Step · Signal",
+     "type": "text",
+     "default": "Step · Signal"
+    },
+    {
+     "id": "f85",
+     "label": "Text 42 · Open SDR and AE roles show…",
+     "type": "text",
+     "default": "Open SDR and AE roles show the account is investing in pipeline right now."
+    }
+   ]
+  },
+  {
+   "label": "Site visits",
+   "fields": [
+    {
+     "id": "f20",
+     "label": "Text 7 · Signal",
+     "type": "text",
+     "default": "Signal"
+    },
+    {
+     "id": "f21",
+     "label": "Label 4 · Site visits",
+     "type": "text",
+     "default": "Site visits"
+    },
+    {
+     "id": "f22",
+     "label": "Text 8 · RB",
+     "type": "text",
+     "default": "RB"
+    },
+    {
+     "id": "f23",
+     "label": "Text 9 · RB2B",
+     "type": "text",
+     "default": "RB2B"
+    },
+    {
+     "id": "f86",
+     "label": "Text 43 · Step · Signal",
+     "type": "text",
+     "default": "Step · Signal"
+    },
+    {
+     "id": "f87",
+     "label": "Text 44 · RB2B identifies the people…",
+     "type": "textarea",
+     "default": "RB2B identifies the people and companies visiting your site, so a best-fit account viewing pricing or case studies becomes a named lead."
+    }
+   ]
+  },
+  {
+   "label": "Google Ads search",
+   "fields": [
+    {
+     "id": "f24",
+     "label": "Text 10 · Paid inbound",
+     "type": "text",
+     "default": "Paid inbound"
+    },
+    {
+     "id": "f25",
+     "label": "Label 5 · Google Ads search",
+     "type": "text",
+     "default": "Google Ads search"
+    },
+    {
+     "id": "f26",
+     "label": "Text 11 · Google Ads",
+     "type": "text",
+     "default": "Google Ads"
+    },
+    {
+     "id": "f76",
+     "label": "Text 33 · Step · Paid inbound",
+     "type": "text",
+     "default": "Step · Paid inbound"
+    },
+    {
+     "id": "f77",
+     "label": "Text 34 · A buyer searches for the p…",
+     "type": "textarea",
+     "default": "A buyer searches for the problem you solve. Search ads catch high-intent demand and send it to a page built to convert."
+    }
+   ]
+  },
+  {
+   "label": "Organic search and AI",
+   "fields": [
+    {
+     "id": "f27",
+     "label": "Text 12 · Organic inbound",
+     "type": "text",
+     "default": "Organic inbound"
+    },
+    {
+     "id": "f28",
+     "label": "Label 6 · Organic search and AI",
+     "type": "text",
+     "default": "Organic search and AI"
+    },
+    {
+     "id": "f78",
+     "label": "Text 35 · Step · Inbound",
+     "type": "text",
+     "default": "Step · Inbound"
+    },
+    {
+     "id": "f79",
+     "label": "Text 36 · Pages written around buyer…",
+     "type": "textarea",
+     "default": "Pages written around buyer questions rank on Google and get cited in AI answers, so buyers find you before you reach out."
+    }
+   ]
+  },
+  {
+   "label": "Organic search and AI · items",
+   "repeater": {
+    "id": "r2",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Image",
+      "type": "image"
+     },
+     {
+      "id": "f2",
+      "label": "Image alt",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "assets/tool-cm-search-console.png",
+      "f2": "Search Console",
+      "f3": "Search Console"
+     },
+     {
+      "f1": "assets/tool-cm-semrush.png",
+      "f2": "Semrush",
+      "f3": "Semrush"
+     }
+    ]
+   }
+  },
+  {
+   "label": "One account record",
+   "fields": [
+    {
+     "id": "f29",
+     "label": "Text 13 · Store",
+     "type": "text",
+     "default": "Store"
+    },
+    {
+     "id": "f30",
+     "label": "Label 7 · One account record",
+     "type": "text",
+     "default": "One account record"
+    },
+    {
+     "id": "f88",
+     "label": "Text 45 · Step · Store",
+     "type": "text",
+     "default": "Step · Store"
+    },
+    {
+     "id": "f89",
+     "label": "Text 46 · Every signal, contact, and…",
+     "type": "textarea",
+     "default": "Every signal, contact, and touch lands on one account record in your CRM, so nothing is lost."
+    }
+   ]
+  },
+  {
+   "label": "One account record · items",
+   "repeater": {
+    "id": "r3",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Image",
+      "type": "image"
+     },
+     {
+      "id": "f2",
+      "label": "Image alt",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "assets/tool-abm-attio.png",
+      "f2": "Attio",
+      "f3": "Attio"
+     },
+     {
+      "f1": "assets/tool-abm-hubspot.png",
+      "f2": "HubSpot",
+      "f3": "HubSpot"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Score and tier",
+   "fields": [
+    {
+     "id": "f31",
+     "label": "Text 14 · Decide",
+     "type": "text",
+     "default": "Decide"
+    },
+    {
+     "id": "f32",
+     "label": "Label 8 · Score and tier",
+     "type": "text",
+     "default": "Score and tier"
+    },
+    {
+     "id": "f90",
+     "label": "Text 47 · Step · Decide",
+     "type": "text",
+     "default": "Step · Decide"
+    },
+    {
+     "id": "f91",
+     "label": "Text 48 · Each account is scored on …",
+     "type": "text",
+     "default": "Each account is scored on fit and timing, then tiered so the team knows who to work first."
+    }
+   ]
+  },
+  {
+   "label": "Score and tier · items",
+   "repeater": {
+    "id": "r4",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Image",
+      "type": "image"
+     },
+     {
+      "id": "f2",
+      "label": "Image alt",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "assets/tool-cm-claude.png",
+      "f2": "Claude",
+      "f3": "Claude"
+     },
+     {
+      "f1": "assets/tool-icon-ob-02.png",
+      "f2": "Clay",
+      "f3": "Clay"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Founder posts",
+   "fields": [
+    {
+     "id": "f33",
+     "label": "Text 15 · Warm",
+     "type": "text",
+     "default": "Warm"
+    },
+    {
+     "id": "f34",
+     "label": "Label 9 · Founder posts",
+     "type": "text",
+     "default": "Founder posts"
+    },
+    {
+     "id": "f35",
+     "label": "Image 4",
+     "type": "image",
+     "default": "assets/tool-abm-salesnav.png"
+    },
+    {
+     "id": "f36",
+     "label": "Image alt 4",
+     "type": "text",
+     "default": "LinkedIn"
+    },
+    {
+     "id": "f37",
+     "label": "Text 16 · LinkedIn",
+     "type": "text",
+     "default": "LinkedIn"
+    },
+    {
+     "id": "f92",
+     "label": "Text 49 · Step · Warm",
+     "type": "text",
+     "default": "Step · Warm"
+    },
+    {
+     "id": "f93",
+     "label": "Text 50 · Target buyers see useful f…",
+     "type": "text",
+     "default": "Target buyers see useful founder content before any outreach starts."
+    }
+   ]
+  },
+  {
+   "label": "ABM ads",
+   "fields": [
+    {
+     "id": "f38",
+     "label": "Text 17 · Warm",
+     "type": "text",
+     "default": "Warm"
+    },
+    {
+     "id": "f39",
+     "label": "Label 10 · ABM ads",
+     "type": "text",
+     "default": "ABM ads"
+    },
+    {
+     "id": "f40",
+     "label": "Image 5",
+     "type": "image",
+     "default": "assets/tool-abm-salesnav.png"
+    },
+    {
+     "id": "f41",
+     "label": "Image alt 5",
+     "type": "text",
+     "default": "LinkedIn"
+    },
+    {
+     "id": "f42",
+     "label": "Text 18 · LinkedIn Ads",
+     "type": "text",
+     "default": "LinkedIn Ads"
+    },
+    {
+     "id": "f94",
+     "label": "Text 51 · Step · Warm",
+     "type": "text",
+     "default": "Step · Warm"
+    },
+    {
+     "id": "f95",
+     "label": "Text 52 · Tier 1 accounts see Linked…",
+     "type": "textarea",
+     "default": "Tier 1 accounts see LinkedIn Ads that match the message your team will send, so outreach lands with a buyer who already knows you."
+    }
+   ]
+  },
+  {
+   "label": "Webinar invite",
+   "fields": [
+    {
+     "id": "f43",
+     "label": "Text 19 · Warm",
+     "type": "text",
+     "default": "Warm"
+    },
+    {
+     "id": "f44",
+     "label": "Label 11 · Webinar invite",
+     "type": "text",
+     "default": "Webinar invite"
+    },
+    {
+     "id": "f45",
+     "label": "Image 6",
+     "type": "image",
+     "default": "assets/f0d6c60dfa3afcf81a36c423b93b9415.png"
+    },
+    {
+     "id": "f46",
+     "label": "Image alt 6",
+     "type": "text",
+     "default": "Gmail"
+    },
+    {
+     "id": "f47",
+     "label": "Text 20 · Email",
+     "type": "text",
+     "default": "Email"
+    },
+    {
+     "id": "f96",
+     "label": "Text 53 · Step · Warm",
+     "type": "text",
+     "default": "Step · Warm"
+    },
+    {
+     "id": "f97",
+     "label": "Text 54 · Warm accounts get an invit…",
+     "type": "text",
+     "default": "Warm accounts get an invite to a short, useful session that builds trust."
+    }
+   ]
+  },
+  {
+   "label": "Email sequence",
+   "fields": [
+    {
+     "id": "f48",
+     "label": "Text 21 · Reach",
+     "type": "text",
+     "default": "Reach"
+    },
+    {
+     "id": "f49",
+     "label": "Label 12 · Email sequence",
+     "type": "text",
+     "default": "Email sequence"
+    },
+    {
+     "id": "f50",
+     "label": "Image 7",
+     "type": "image",
+     "default": "assets/tool-icon-ob-01.png"
+    },
+    {
+     "id": "f51",
+     "label": "Image alt 7",
+     "type": "text",
+     "default": "Instantly"
+    },
+    {
+     "id": "f52",
+     "label": "Text 22 · Instantly",
+     "type": "text",
+     "default": "Instantly"
+    },
+    {
+     "id": "f98",
+     "label": "Text 55 · Step · Reach",
+     "type": "text",
+     "default": "Step · Reach"
+    },
+    {
+     "id": "f99",
+     "label": "Text 56 · A short, signal-based emai…",
+     "type": "text",
+     "default": "A short, signal-based email sequence that references why you are reaching out now."
+    }
+   ]
+  },
+  {
+   "label": "LinkedIn message",
+   "fields": [
+    {
+     "id": "f53",
+     "label": "Text 23 · Reach",
+     "type": "text",
+     "default": "Reach"
+    },
+    {
+     "id": "f54",
+     "label": "Label 13 · LinkedIn message",
+     "type": "text",
+     "default": "LinkedIn message"
+    },
+    {
+     "id": "f55",
+     "label": "Image 8",
+     "type": "image",
+     "default": "assets/tool-abm-heyreach.png"
+    },
+    {
+     "id": "f56",
+     "label": "Image alt 8",
+     "type": "text",
+     "default": "HeyReach"
+    },
+    {
+     "id": "f57",
+     "label": "Text 24 · HeyReach",
+     "type": "text",
+     "default": "HeyReach"
+    },
+    {
+     "id": "f100",
+     "label": "Text 57 · Step · Reach",
+     "type": "text",
+     "default": "Step · Reach"
+    },
+    {
+     "id": "f101",
+     "label": "Text 58 · A connection and message f…",
+     "type": "text",
+     "default": "A connection and message from the right profile, timed with the email touch."
+    }
+   ]
+  },
+  {
+   "label": "Reply triaged",
+   "fields": [
+    {
+     "id": "f58",
+     "label": "Text 25 · Same day",
+     "type": "text",
+     "default": "Same day"
+    },
+    {
+     "id": "f59",
+     "label": "Label 14 · Reply triaged",
+     "type": "text",
+     "default": "Reply triaged"
+    },
+    {
+     "id": "f60",
+     "label": "Image 9",
+     "type": "image",
+     "default": "assets/tool-abm-attio.png"
+    },
+    {
+     "id": "f61",
+     "label": "Image alt 9",
+     "type": "text",
+     "default": "Attio"
+    },
+    {
+     "id": "f62",
+     "label": "Text 26 · CRM",
+     "type": "text",
+     "default": "CRM"
+    },
+    {
+     "id": "f102",
+     "label": "Text 59 · Step · Same day",
+     "type": "text",
+     "default": "Step · Same day"
+    },
+    {
+     "id": "f103",
+     "label": "Text 60 · Replies are sorted by inte…",
+     "type": "text",
+     "default": "Replies are sorted by intent the same day, and hot ones go straight to the owner."
+    }
+   ]
+  },
+  {
+   "label": "Meeting in the calendar",
+   "fields": [
+    {
+     "id": "f63",
+     "label": "Text 27 · Hand off",
+     "type": "text",
+     "default": "Hand off"
+    },
+    {
+     "id": "f64",
+     "label": "Label 15 · Meeting in the calendar",
+     "type": "text",
+     "default": "Meeting in the calendar"
+    },
+    {
+     "id": "f65",
+     "label": "Image 10",
+     "type": "image",
+     "default": "assets/tool-abm-attio.png"
+    },
+    {
+     "id": "f66",
+     "label": "Image alt 10",
+     "type": "text",
+     "default": "Attio"
+    },
+    {
+     "id": "f67",
+     "label": "Text 28 · CRM",
+     "type": "text",
+     "default": "CRM"
+    },
+    {
+     "id": "f104",
+     "label": "Text 61 · Step · Hand off",
+     "type": "text",
+     "default": "Step · Hand off"
+    },
+    {
+     "id": "f105",
+     "label": "Text 62 · The meeting is booked with…",
+     "type": "text",
+     "default": "The meeting is booked with full account context, so the first call starts warm."
+    }
+   ]
+  },
+  {
+   "label": "Review and adjust",
+   "fields": [
+    {
+     "id": "f68",
+     "label": "Text 29 · Weekly",
+     "type": "text",
+     "default": "Weekly"
+    },
+    {
+     "id": "f69",
+     "label": "Label 16 · Review and adjust",
+     "type": "text",
+     "default": "Review and adjust"
+    },
+    {
+     "id": "f70",
+     "label": "Image 11",
+     "type": "image",
+     "default": "assets/tool-cm-google-sheets.png"
+    },
+    {
+     "id": "f71",
+     "label": "Image alt 11",
+     "type": "text",
+     "default": "Google Sheets"
+    },
+    {
+     "id": "f72",
+     "label": "Text 30 · Reporting",
+     "type": "text",
+     "default": "Reporting"
+    },
+    {
+     "id": "f106",
+     "label": "Text 63 · Step · Weekly",
+     "type": "text",
+     "default": "Step · Weekly"
+    },
+    {
+     "id": "f107",
+     "label": "Text 64 · Every week we review which…",
+     "type": "text",
+     "default": "Every week we review which accounts moved, which plays worked, and what to change."
+    }
+   ]
+  },
+  {
+   "label": "Signals and inbound",
+   "fields": [
+    {
+     "id": "f73",
+     "label": "Text 31 · Store",
+     "type": "text",
+     "default": "Store"
+    },
+    {
+     "id": "f74",
+     "label": "Label 17 · One account record",
+     "type": "text",
+     "default": "One account record"
+    },
+    {
+     "id": "f75",
+     "label": "Text 32 · Signals, ads, and search l…",
+     "type": "text",
+     "default": "Signals, ads, and search leads land in your CRM, enriched"
+    }
+   ]
+  },
+  {
+   "label": "Signals and inbound · items",
+   "repeater": {
+    "id": "r5",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Label",
+      "type": "text"
+     },
+     {
+      "id": "v1",
+      "label": "Style 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "01",
+      "f2": "Signals and inbound",
+      "v1": "left:50.0%;top:10.0%;--d:0.0s"
+     },
+     {
+      "f1": "02",
+      "f2": "Store",
+      "v1": "left:84.6%;top:30.0%;--d:1.2s"
+     },
+     {
+      "f1": "03",
+      "f2": "Score",
+      "v1": "left:84.6%;top:70.0%;--d:2.4s"
+     },
+     {
+      "f1": "04",
+      "f2": "Warm",
+      "v1": "left:50.0%;top:90.0%;--d:3.6s"
+     },
+     {
+      "f1": "05",
+      "f2": "Reach",
+      "v1": "left:15.4%;top:70.0%;--d:4.8s"
+     },
+     {
+      "f1": "06",
+      "f2": "Hand off",
+      "v1": "left:15.4%;top:30.0%;--d:6.0s"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Tap a step Each step shows the tools we ",
+   "fields": [
+    {
+     "id": "f108",
+     "label": "Text 65 · Tap a step",
+     "type": "text",
+     "default": "Tap a step"
+    },
+    {
+     "id": "f109",
+     "label": "Text 66 · Each step shows the tools …",
+     "type": "textarea",
+     "default": "Each step shows the tools we run. The highlight follows one account from signal to meeting."
+    }
+   ]
+  }
+ ]
+}

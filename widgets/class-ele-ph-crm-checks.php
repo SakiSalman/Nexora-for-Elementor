@@ -64,6 +64,17 @@ if ( ! class_exists( 'Nexora_PH_CRM_Checks_Widget', false ) ) {
 		}
 
 		/**
+		 * Script dependencies.
+		 */
+		public function get_script_depends(): array {
+			if ( ! $this->is_nexora_widget_enabled() ) {
+				return [];
+			}
+
+			return [ 'nexora-ph-crm-tabs' ];
+		}
+
+		/**
 		 * Elementor compatibility: keep the inner wrapper when optimized markup is off,
 		 * so Advanced > Layout margin/padding (and background/border) have a target.
 		 */

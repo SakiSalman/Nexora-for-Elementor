@@ -233,5 +233,6 @@ if ( ! function_exists( 'nexora_ph_ce_why_register_content_controls' ) ) {
 		nexora_ph_tpl_register( $widget, 'ph-ce-why', 'em', [ 'why_template' => 'em' ] );
 		nexora_ph_tpl_register( $widget, 'ph-ce-why', 'at', [ 'why_template' => 'at' ] );
 		nexora_ph_tpl_register( $widget, 'ph-ce-why', 'hs', [ 'why_template' => 'hs' ] );
+		nexora_ph_tpl_setup( $widget, 'ph-ce-why', 'why_template', [ 'gt' => esc_html__( 'Go-To-Market Services', 'nexora-elementor' ), 'fn' => esc_html__( 'Fintech Lead Generation', 'nexora-elementor' ), 'aw' => esc_html__( 'AI Workflow Automation', 'nexora-elementor' ) ] );
 	}
 }

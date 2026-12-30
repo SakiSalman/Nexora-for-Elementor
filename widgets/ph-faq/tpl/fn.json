@@ -1,0 +1,114 @@
+{
+ "key": "fn",
+ "wrap": "gtp",
+ "design": "gt",
+ "sections": [
+  {
+   "label": "Content",
+   "fields": [
+    {
+     "id": "f1",
+     "label": "Eyebrow",
+     "type": "text",
+     "default": "FAQ"
+    },
+    {
+     "id": "f2",
+     "label": "Heading",
+     "type": "text",
+     "default": "Get answers before starting"
+    },
+    {
+     "id": "f3",
+     "label": "Highlight",
+     "type": "text",
+     "default": "fintech lead generation"
+    },
+    {
+     "id": "f4",
+     "label": "Description",
+     "type": "textarea",
+     "default": "Get clear answers about fintech lead generation before hiring, covering service scope plus campaign timing and compliance."
+    },
+    {
+     "id": "f5",
+     "label": "Image",
+     "type": "image",
+     "default": "assets/24db096df25d3eafe5b1285698d1f28d.webp"
+    },
+    {
+     "id": "f6",
+     "label": "Image alt",
+     "type": "text",
+     "default": "Fintech lead generation FAQ illustration"
+    }
+   ]
+  },
+  {
+   "label": "List · What are fintech lead gene…",
+   "repeater": {
+    "id": "r1",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Title",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Text",
+      "type": "textarea"
+     },
+     {
+      "id": "v1",
+      "label": "Attribute 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "What are fintech lead generation services?",
+      "f2": "Fintech lead generation services help financial technology companies find relevant accounts and start sales conversations with the right contacts. We support this with prospect research, verified data, targeted outreach, qualification, and sales handoff.",
+      "v1": "open=\"\""
+     },
+     {
+      "f1": "Is fintech lead generation different from financial services lead generation?",
+      "f2": "Fintech lead generation usually focuses on technology products used in finance, while financial services lead generation can cover banks, lenders, investment firms, and advisory businesses. We adjust targeting and messaging based on your exact market.",
+      "v1": ""
+     },
+     {
+      "f1": "Which fintech companies can use lead generation services?",
+      "f2": "Lead generation can support payment platforms, lending technology, regtech, wealthtech, banking software, and other B2B fintech companies. We build the campaign around your product, sales model, and target account type.",
+      "v1": ""
+     },
+     {
+      "f1": "Can you target banks, credit unions, and enterprise companies?",
+      "f2": "Yes. We can target banks, credit unions, and enterprise accounts when they match your ICP. We also map the right stakeholders inside each account so outreach reaches people involved in the decision.",
+      "v1": ""
+     },
+     {
+      "f1": "How long does fintech lead generation take to produce results?",
+      "f2": "There is no fixed timeline because fintech sales cycles vary by product and account type. We launch in clear stages, review early campaign signals, and refine targeting or messaging when response quality is weak.",
+      "v1": ""
+     },
+     {
+      "f1": "Does fintech lead generation include inbound and outbound campaigns?",
+      "f2": "It can include both, but Prospects Hive mainly supports outbound through cold email and LinkedIn outreach. We can also use inbound engagement or account activity as signals to help prioritize follow-up.",
+      "v1": ""
+     },
+     {
+      "f1": "How should compliance be handled in fintech outreach?",
+      "f2": "Fintech outreach should follow the rules that apply to your market and channel. We use approved client claims and agreed messaging, while your legal or compliance team remains responsible for regulatory decisions.",
+      "v1": ""
+     },
+     {
+      "f1": "Can fintech lead generation work with our existing CRM?",
+      "f2": "Yes. We can connect qualified prospect data with your existing CRM so replies, lead context, and ownership stay organized. We can also support routing and workflow automation for smoother sales handoff.",
+      "v1": ""
+     }
+    ]
+   }
+  }
+ ]
+}

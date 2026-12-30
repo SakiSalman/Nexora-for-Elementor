@@ -230,6 +230,60 @@ if ( ! function_exists( 'nexora_ph_nav_default_others' ) ) {
 	}
 }
 
+if ( ! function_exists( 'nexora_ph_nav_default_links' ) ) {
+	/**
+	 * Bar links of the AI Workflow Automation template.
+	 *
+	 * @return array<int, array<string, string>>
+	 */
+	function nexora_ph_nav_default_links(): array {
+		$rows = [];
+		foreach ( [
+			[ 'Home', 'link', '#' ],
+			[ 'Services', 'mega', '' ],
+			[ 'Case Studies', 'link', '#cases' ],
+			[ 'Resources', 'arrow', '#insights' ],
+			[ 'Contact', 'link', '#contact' ],
+		] as $link ) {
+			$rows[] = [
+				'link_label' => $link[0],
+				'link_type'  => $link[1],
+				'link_url'   => $link[2],
+			];
+		}
+		return $rows;
+	}
+}
+
+if ( ! function_exists( 'nexora_ph_nav_link_items' ) ) {
+	/**
+	 * Template links in the same shape as WordPress menu items.
+	 *
+	 * @param mixed $settings Widget settings.
+	 * @return array<int, array<string, mixed>>
+	 */
+	function nexora_ph_nav_link_items( $settings ): array {
+		$rows  = ( is_array( $settings ) && isset( $settings['aw_links'] ) && is_array( $settings['aw_links'] ) ) ? $settings['aw_links'] : nexora_ph_nav_default_links();
+		$items = [];
+		foreach ( array_values( $rows ) as $index => $row ) {
+			$label = trim( nexora_ph_nav_text( $row, 'link_label' ) );
+			if ( '' === $label ) {
+				continue;
+			}
+			$type    = nexora_ph_nav_text( $row, 'link_type', 'link' );
+			$items[] = [
+				'id'      => $index + 1,
+				'parent'  => 0,
+				'title'   => $label,
+				'url'     => nexora_ph_nav_text( $row, 'link_url' ),
+				'mega'    => 'mega' === $type,
+				'chevron' => 'arrow' === $type,
+			];
+		}
+		return $items;
+	}
+}
+
 if ( ! function_exists( 'nexora_ph_nav_item_value' ) ) {
 	/**
 	 * Read one field from a menu item array or object.
@@ -444,6 +498,7 @@ if ( ! function_exists( 'nexora_ph_nav_groups_from_items' ) ) {
 				'type'         => $type,
 				'url'          => (string) nexora_ph_nav_item_value( $item, 'url', '' ),
 				'current'      => nexora_ph_nav_item_current( $item ),
+				'chevron'      => is_array( $item ) && ! empty( $item['chevron'] ),
 				'view_text'    => $is_mega ? $mega['view_text'] : '',
 				'view_url'     => $is_mega ? $mega['view_url'] : '',
 				'others_label' => $is_mega ? $mega['others_label'] : '',

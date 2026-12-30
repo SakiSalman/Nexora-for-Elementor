@@ -1,16 +1,16 @@
-/* CRM Solution Tabs: the radio tabs advance every 6s, in step with the tab progress bar (design bindAt).
+/* CRM Solution Tabs and CRM Setup Checks: the radio tabs advance every 6s, in step with the progress bar (design bindAt).
    Choosing a tab restarts the count. One timer per widget root; a re-render stops the previous one. */
 (() => {
 	'use strict'
 
-	const SELECTOR = '[data-nexora-ph-crm-tabs]'
+	const SELECTOR = '[data-nexora-ph-crm-tabs], [data-nexora-ph-crm-checks]'
 	const STEP_SECONDS = 6
 
 	const mount = (root) => {
 		if (!root || root.nodeType !== 1) return
 		if (typeof root._nexoraCrmTabsStop === 'function') root._nexoraCrmTabsStop()
 
-		const box = root.querySelector('.at-tabs')
+		const box = root.querySelector('.at-tabs, .at-vtabs')
 		if (!box) return
 		const radios = Array.prototype.filter.call(box.children, (el) => el.matches('input.at-rad'))
 		if (radios.length < 2) return
@@ -55,7 +55,9 @@
 
 	const addHooks = () => {
 		if (typeof elementorFrontend === 'undefined' || !elementorFrontend.hooks) return false
-		elementorFrontend.hooks.addAction('frontend/element_ready/ele-ph-crm-tabs.default', handleElementReady)
+		;['ele-ph-crm-tabs', 'ele-ph-crm-checks'].forEach((name) => {
+			elementorFrontend.hooks.addAction(`frontend/element_ready/${name}.default`, handleElementReady)
+		})
 		return true
 	}
 

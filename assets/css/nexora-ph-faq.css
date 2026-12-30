@@ -12,3 +12,5 @@
 .faq .pm{width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;background:var(--ph-faq-pm-bg,#EEF1F4);color:var(--ph-ink,#0B1620);font-size:0;transition:transform .3s ease,background .3s ease,color .3s ease}
 .faq[open] .pm{transform:rotate(180deg);background:linear-gradient(var(--ph-faq-pm-open-angle,145deg),var(--ph-faq-pm-open,#FF8350) var(--ph-faq-pm-open-start-stop,0%),var(--ph-faq-pm-open-end,#F15E22) var(--ph-faq-pm-open-end-stop,100%));color:var(--ph-on-accent,#FFFFFF);box-shadow:0 8px 18px -8px color-mix(in srgb,var(--ph-accent,#F15E22) 70%,transparent)}
 @keyframes faqIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+/* The heading + image block is sticky beside the questions on desktop. Once the layout is one column it sat on top of the first question. */
+@media (max-width:760px){.nexora-ph-faq .stack-sm>.head{position:static !important;top:auto !important}}

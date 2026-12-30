@@ -45,6 +45,28 @@ if ( ! function_exists( 'nexora_ph_cases_register_content_controls' ) ) {
 
 		$widget->end_controls_section();
 
+		$widget->start_controls_section(
+			'section_cases_template',
+			[
+				'label' => esc_html__( 'Template style', 'nexora-elementor' ),
+				'tab'   => Controls_Manager::TAB_CONTENT,
+			]
+		);
+		$widget->add_control(
+			'cases_template',
+			[
+				'label'       => esc_html__( 'Template style', 'nexora-elementor' ),
+				'type'        => Controls_Manager::SELECT,
+				'render_type' => 'template',
+				'default'     => 'default',
+				'options'     => [
+					'default' => esc_html__( 'Default', 'nexora-elementor' ),
+					'gt'      => esc_html__( 'Go-To-Market Services', 'nexora-elementor' ),
+				],
+			]
+		);
+		$widget->end_controls_section();
+
 		if ( ! function_exists( 'nexora_ph_register_mapped_controls' ) ) {
 			require_once NEXORA_ELE_PATH . 'includes/ph-content.php';
 		}

@@ -56,7 +56,7 @@ if ( ! function_exists( 'nexora_ph_stories_register_content_controls' ) ) {
 				'default'     => 'default',
 				'options'     => [
 					'default' => esc_html__( 'Default', 'nexora-elementor' ),
-					'crm'     => esc_html__( 'Results that earn trust (Email Marketing, Attio, HubSpot)', 'nexora-elementor' ),
+					'crm'     => esc_html__( 'Results that earn trust (service pages)', 'nexora-elementor' ),
 				],
 			]
 		);
@@ -71,6 +71,9 @@ if ( ! function_exists( 'nexora_ph_stories_register_content_controls' ) ) {
 					'em' => esc_html__( 'Email Marketing', 'nexora-elementor' ),
 					'at' => esc_html__( 'Attio CRM Setup', 'nexora-elementor' ),
 					'hs' => esc_html__( 'HubSpot CRM Consulting', 'nexora-elementor' ),
+					'gt' => esc_html__( 'Go-To-Market Services', 'nexora-elementor' ),
+					'fn' => esc_html__( 'Fintech Lead Generation', 'nexora-elementor' ),
+					'aw' => esc_html__( 'AI Workflow Automation', 'nexora-elementor' ),
 				],
 				'condition'   => [ 'stories_template' => 'crm' ],
 			]

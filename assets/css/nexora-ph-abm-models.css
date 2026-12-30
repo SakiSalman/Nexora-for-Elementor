@@ -70,3 +70,5 @@
 @keyframes abm-shine{to{background-position:220% center}}
 @keyframes abm-rise{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:none}}
 @keyframes abm-shine2{from{background-position:0% 50%}to{background-position:200% 50%}}
+/* Single column (tablet and phone): heading first, then the dashboard, then the model list. */
+@media (max-width:1024px){.nexora-ph-abm-models .ab-mod{gap:28px}.nexora-ph-abm-models .ab-mod-r{display:contents}.nexora-ph-abm-models .ab-mod-r>.head{order:-1}.nexora-ph-abm-models .ab-pilot>svg{flex:none}}

@@ -1,0 +1,86 @@
+{
+ "key": "aw",
+ "wrap": "",
+ "design": "aw",
+ "sections": [
+  {
+   "label": "Header",
+   "fields": [
+    {
+     "id": "f1",
+     "label": "Eyebrow",
+     "type": "text",
+     "default": "Why Choose Us"
+    },
+    {
+     "id": "f2",
+     "label": "Heading",
+     "type": "text",
+     "default": "Why B2B teams choose"
+    },
+    {
+     "id": "f3",
+     "label": "Highlight",
+     "type": "text",
+     "default": "Prospects Hive for AI automation"
+    }
+   ]
+  },
+  {
+   "label": "Reason cards",
+   "repeater": {
+    "id": "r1",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Icon",
+      "type": "icon"
+     },
+     {
+      "id": "f2",
+      "label": "Title",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text",
+      "type": "textarea"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "connect",
+      "f2": "Automation beyond tools",
+      "f3": "You do not get disconnected automations. We build workflows that connect your data, systems, and processes, so your team runs operations with less manual effort."
+     },
+     {
+      "f1": "compass",
+      "f2": "Strategy before automation",
+      "f3": "You do not need more tools without direction. We first understand your process, find workflow gaps, and automate the areas that create real impact."
+     },
+     {
+      "f1": "users",
+      "f2": "Built for B2B operations",
+      "f3": "Your automation is designed around real sales work, including prospect research, outreach, CRM updates, follow-ups, and revenue operations."
+     },
+     {
+      "f1": "database",
+      "f2": "Connected data workflows",
+      "f3": "Your systems work better when information moves correctly. We connect your tools and data so teams get better visibility and fewer manual updates."
+     },
+     {
+      "f1": "chip",
+      "f2": "20+ tools, one system",
+      "f3": "We work with Claude, ChatGPT, Make.com, n8n, Clay, Apollo, Apify, and Attio to bring AI, data, and automation into one connected system."
+     },
+     {
+      "f1": "loop",
+      "f2": "Improvement after launch",
+      "f3": "Automation is not finished after setup. We review workflow performance, refine processes, and improve the system as your operations change."
+     }
+    ]
+   }
+  }
+ ]
+}

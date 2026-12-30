@@ -1,0 +1,1487 @@
+{
+ "key": "fn",
+ "wrap": "gtp",
+ "design": "gt",
+ "sections": [
+  {
+   "label": "Content",
+   "fields": [
+    {
+     "id": "f1",
+     "label": "Eyebrow",
+     "type": "text",
+     "default": "Services"
+    },
+    {
+     "id": "f2",
+     "label": "Heading",
+     "type": "text",
+     "default": "Fintech lead generation services"
+    },
+    {
+     "id": "f3",
+     "label": "Highlight",
+     "type": "text",
+     "default": "that move prospects to sales"
+    },
+    {
+     "id": "f4",
+     "label": "Description",
+     "type": "textarea",
+     "default": "Weak account selection creates weak pipeline. We combine ICP research, verified data, stakeholder mapping, cold email, LinkedIn outreach, qualification, and CRM workflows to reach stronger fintech prospects."
+    }
+   ]
+  },
+  {
+   "label": "List · ICP & Targeting",
+   "repeater": {
+    "id": "r1",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "v0",
+      "label": "Style 1",
+      "type": "hidden"
+     },
+     {
+      "id": "v1",
+      "label": "Style 2",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "ICP & Targeting",
+      "v0": "sbt0",
+      "v1": "sb-tb t0"
+     },
+     {
+      "f1": "Data & Signals",
+      "v0": "sbt1",
+      "v1": "sb-tb t1"
+     },
+     {
+      "f1": "Buying Committee",
+      "v0": "sbt2",
+      "v1": "sb-tb t2"
+     },
+     {
+      "f1": "Email & LinkedIn",
+      "v0": "sbt3",
+      "v1": "sb-tb t3"
+     },
+     {
+      "f1": "Fintech ABM",
+      "v0": "sbt4",
+      "v1": "sb-tb t4"
+     },
+     {
+      "f1": "Qualification & CRM",
+      "v0": "sbt5",
+      "v1": "sb-tb t5"
+     }
+    ]
+   }
+  },
+  {
+   "label": "ICP and Targeting",
+   "fields": [
+    {
+     "id": "f5",
+     "label": "Text · ICP and Targeting",
+     "type": "text",
+     "default": "ICP and Targeting"
+    },
+    {
+     "id": "f6",
+     "label": "Title · Fintech ICP & account targ…",
+     "type": "text",
+     "default": "Fintech ICP & account targeting"
+    },
+    {
+     "id": "f7",
+     "label": "Text 2 · Broad lists waste sales ti…",
+     "type": "textarea",
+     "default": "Broad lists waste sales time. We define your ICP, segment the market, and prioritize fintech accounts that match your offer, use case, market, and growth focus and goals."
+    },
+    {
+     "id": "f8",
+     "label": "Link",
+     "type": "url",
+     "default": "https://tidycal.com/prospectshive/discovery-call"
+    },
+    {
+     "id": "f9",
+     "label": "Button label · Book a call",
+     "type": "text",
+     "default": "Book a call"
+    },
+    {
+     "id": "f10",
+     "label": "Label · Northpay",
+     "type": "text",
+     "default": "Northpay"
+    },
+    {
+     "id": "f11",
+     "label": "Text 3 · Account record",
+     "type": "text",
+     "default": "Account record"
+    },
+    {
+     "id": "f12",
+     "label": "Text 4 · Tier 1",
+     "type": "text",
+     "default": "Tier 1"
+    },
+    {
+     "id": "f13",
+     "label": "Text 5 · TARGET LIST",
+     "type": "text",
+     "default": "TARGET LIST"
+    },
+    {
+     "id": "f14",
+     "label": "Label 2 · 1,180 accounts",
+     "type": "text",
+     "default": "1,180 accounts"
+    },
+    {
+     "id": "f15",
+     "label": "Text 6 · Ranked by fit and deal val…",
+     "type": "text",
+     "default": "Ranked by fit and deal value"
+    },
+    {
+     "id": "f16",
+     "label": "Text 7 · Poor-fit removed",
+     "type": "text",
+     "default": "Poor-fit removed"
+    },
+    {
+     "id": "f17",
+     "label": "Label 3 · ✓",
+     "type": "text",
+     "default": "✓"
+    },
+    {
+     "id": "f18",
+     "label": "Text 8 · Illustrative workflow",
+     "type": "text",
+     "default": "Illustrative workflow"
+    }
+   ]
+  },
+  {
+   "label": "ICP and Targeting · items 1",
+   "repeater": {
+    "id": "r2",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Item",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "01",
+      "f2": "ICP Development"
+     },
+     {
+      "f1": "02",
+      "f2": "Fintech Market Segmentation"
+     },
+     {
+      "f1": "03",
+      "f2": "Target Account Prioritization"
+     }
+    ]
+   }
+  },
+  {
+   "label": "ICP and Targeting · items 2",
+   "repeater": {
+    "id": "r3",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Image",
+      "type": "image"
+     },
+     {
+      "id": "f2",
+      "label": "Image alt",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "v1",
+      "label": "Style 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "assets/tool-abm-apollo.png",
+      "f2": "Apollo",
+      "f3": "Payments, 200 to 2,000 staff",
+      "v1": "--d:0.00s"
+     },
+     {
+      "f1": "assets/tool-icon-ob-02.png",
+      "f2": "Clay",
+      "f3": "Use case: card issuing",
+      "v1": "--d:0.15s"
+     },
+     {
+      "f1": "assets/tool-abm-salesnav.png",
+      "f2": "LinkedIn",
+      "f3": "Expanding to new markets",
+      "v1": "--d:0.30s"
+     }
+    ]
+   }
+  },
+  {
+   "label": "ICP and Targeting · items 3",
+   "repeater": {
+    "id": "r4",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Label",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "v0",
+      "label": "Style 1",
+      "type": "hidden"
+     },
+     {
+      "id": "v19",
+      "label": "Style 2",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "ICP fit",
+      "f2": "94",
+      "v0": "--d:0.55s",
+      "v19": "g"
+     },
+     {
+      "f1": "Segment",
+      "f2": "Payments",
+      "v0": "--d:0.67s",
+      "v19": "o"
+     },
+     {
+      "f1": "Use case",
+      "f2": "Card issuing",
+      "v0": "--d:0.79s",
+      "v19": "b"
+     },
+     {
+      "f1": "Priority",
+      "f2": "Tier 1",
+      "v0": "--d:0.91s",
+      "v19": "g"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Data and Signals",
+   "fields": [
+    {
+     "id": "f19",
+     "label": "Text 9 · Data and Signals",
+     "type": "text",
+     "default": "Data and Signals"
+    },
+    {
+     "id": "f20",
+     "label": "Title 2 · Verified data & buying sig…",
+     "type": "text",
+     "default": "Verified data & buying signals"
+    },
+    {
+     "id": "f21",
+     "label": "Text 10 · Bad data weakens outreach.…",
+     "type": "textarea",
+     "default": "Bad data weakens outreach. We verify contacts, enrich account records, and use buying signals to prioritize fintech prospects with stronger timing and relevance at scale."
+    },
+    {
+     "id": "f22",
+     "label": "Link 2",
+     "type": "url",
+     "default": "https://tidycal.com/prospectshive/discovery-call"
+    },
+    {
+     "id": "f23",
+     "label": "Button label 2 · Book a call",
+     "type": "text",
+     "default": "Book a call"
+    },
+    {
+     "id": "f24",
+     "label": "Label 4 · Contact check",
+     "type": "text",
+     "default": "Contact check"
+    },
+    {
+     "id": "f25",
+     "label": "Text 11 · Before any sequence",
+     "type": "text",
+     "default": "Before any sequence"
+    },
+    {
+     "id": "f26",
+     "label": "Text 12 · Verified",
+     "type": "text",
+     "default": "Verified"
+    },
+    {
+     "id": "f27",
+     "label": "Text 13 · DATA QUALITY",
+     "type": "text",
+     "default": "DATA QUALITY"
+    },
+    {
+     "id": "f28",
+     "label": "Label 5 · 97% verified",
+     "type": "text",
+     "default": "97% verified"
+    },
+    {
+     "id": "f29",
+     "label": "Text 14 · Bounces kept low",
+     "type": "text",
+     "default": "Bounces kept low"
+    },
+    {
+     "id": "f30",
+     "label": "Text 15 · Illustrative workflow",
+     "type": "text",
+     "default": "Illustrative workflow"
+    }
+   ]
+  },
+  {
+   "label": "Data and Signals · items 1",
+   "repeater": {
+    "id": "r5",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Item",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "01",
+      "f2": "Contact Data Verification"
+     },
+     {
+      "f1": "02",
+      "f2": "Firmographic Data Enrichment"
+     },
+     {
+      "f1": "03",
+      "f2": "Buying Signal Tracking"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Data and Signals · items 2",
+   "repeater": {
+    "id": "r6",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Image",
+      "type": "image"
+     },
+     {
+      "id": "f2",
+      "label": "Image alt",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "v1",
+      "label": "Style 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "assets/tool-icon-ob-02.png",
+      "f2": "Clay",
+      "f3": "Records enriched",
+      "v1": "--d:0.00s"
+     },
+     {
+      "f1": "assets/tool-abm-prospeo.png",
+      "f2": "Prospeo",
+      "f3": "Emails verified",
+      "v1": "--d:0.15s"
+     },
+     {
+      "f1": "assets/tool-abm-salesnav.png",
+      "f2": "LinkedIn",
+      "f3": "New Head of Payments",
+      "v1": "--d:0.30s"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Data and Signals · items 3",
+   "repeater": {
+    "id": "r7",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Label",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "v0",
+      "label": "Style 1",
+      "type": "hidden"
+     },
+     {
+      "id": "v19",
+      "label": "Style 2",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Email",
+      "f2": "Valid",
+      "v0": "--d:0.55s",
+      "v19": "g"
+     },
+     {
+      "f1": "Role",
+      "f2": "Still current",
+      "v0": "--d:0.67s",
+      "v19": "g"
+     },
+     {
+      "f1": "Company data",
+      "f2": "Enriched",
+      "v0": "--d:0.79s",
+      "v19": "b"
+     },
+     {
+      "f1": "Signal",
+      "f2": "New funding",
+      "v0": "--d:0.91s",
+      "v19": "o"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Data and Signals · items 4",
+   "repeater": {
+    "id": "r8",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Label",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Duplicates removed",
+      "f2": "✓"
+     },
+     {
+      "f1": "Clients excluded",
+      "f2": "✓"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Buying Committee",
+   "fields": [
+    {
+     "id": "f31",
+     "label": "Text 16 · Buying Committee",
+     "type": "text",
+     "default": "Buying Committee"
+    },
+    {
+     "id": "f32",
+     "label": "Title 3 · Fintech buying committee m…",
+     "type": "text",
+     "default": "Fintech buying committee mapping"
+    },
+    {
+     "id": "f33",
+     "label": "Text 17 · One contact rarely moves a…",
+     "type": "textarea",
+     "default": "One contact rarely moves a fintech deal. We map finance, tech, risk, compliance, and ops stakeholders so outreach reaches the right people in each account from the start."
+    },
+    {
+     "id": "f34",
+     "label": "Link 3",
+     "type": "url",
+     "default": "https://tidycal.com/prospectshive/discovery-call"
+    },
+    {
+     "id": "f35",
+     "label": "Button label 3 · Book a call",
+     "type": "text",
+     "default": "Book a call"
+    },
+    {
+     "id": "f36",
+     "label": "Label 6 · Northpay buying group",
+     "type": "text",
+     "default": "Northpay buying group"
+    },
+    {
+     "id": "f37",
+     "label": "Text 18 · 5 roles mapped",
+     "type": "text",
+     "default": "5 roles mapped"
+    },
+    {
+     "id": "f38",
+     "label": "Text 19 · Mapped",
+     "type": "text",
+     "default": "Mapped"
+    },
+    {
+     "id": "f39",
+     "label": "Label 7 · Compliance",
+     "type": "text",
+     "default": "Compliance"
+    },
+    {
+     "id": "f40",
+     "label": "Text 20 · Compliance lead",
+     "type": "text",
+     "default": "Compliance lead"
+    },
+    {
+     "id": "f41",
+     "label": "Text 21 · BUYING GROUP",
+     "type": "text",
+     "default": "BUYING GROUP"
+    },
+    {
+     "id": "f42",
+     "label": "Label 8 · 5 of 5 mapped",
+     "type": "text",
+     "default": "5 of 5 mapped"
+    },
+    {
+     "id": "f43",
+     "label": "Text 22 · One story for every role",
+     "type": "text",
+     "default": "One story for every role"
+    },
+    {
+     "id": "f44",
+     "label": "Text 23 · Next role",
+     "type": "text",
+     "default": "Next role"
+    },
+    {
+     "id": "f45",
+     "label": "Label 9 · Compliance",
+     "type": "text",
+     "default": "Compliance"
+    },
+    {
+     "id": "f46",
+     "label": "Text 24 · Illustrative workflow",
+     "type": "text",
+     "default": "Illustrative workflow"
+    }
+   ]
+  },
+  {
+   "label": "Buying Committee · items 1",
+   "repeater": {
+    "id": "r9",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Item",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "01",
+      "f2": "Stakeholder Research"
+     },
+     {
+      "f1": "02",
+      "f2": "Decision-Maker Mapping"
+     },
+     {
+      "f1": "03",
+      "f2": "Multi-Contact Targeting"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Buying Committee · items 2",
+   "repeater": {
+    "id": "r10",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Image",
+      "type": "image"
+     },
+     {
+      "id": "f2",
+      "label": "Image alt",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "v1",
+      "label": "Style 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "assets/tool-abm-salesnav.png",
+      "f2": "LinkedIn",
+      "f3": "CFO found",
+      "v1": "--d:0.00s"
+     },
+     {
+      "f1": "assets/tool-abm-apollo.png",
+      "f2": "Apollo",
+      "f3": "CTO and Head of Risk",
+      "v1": "--d:0.15s"
+     },
+     {
+      "f1": "assets/tool-icon-ob-02.png",
+      "f2": "Clay",
+      "f3": "Compliance lead added",
+      "v1": "--d:0.30s"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Buying Committee · items 3",
+   "repeater": {
+    "id": "r11",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Label",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "v0",
+      "label": "Style 1",
+      "type": "hidden"
+     },
+     {
+      "id": "v19",
+      "label": "Style 2",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Finance",
+      "f2": "CFO",
+      "v0": "--d:0.55s",
+      "v19": "o"
+     },
+     {
+      "f1": "Technology",
+      "f2": "CTO",
+      "v0": "--d:0.67s",
+      "v19": "b"
+     },
+     {
+      "f1": "Risk",
+      "f2": "Head of Risk",
+      "v0": "--d:0.79s",
+      "v19": "o"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Outreach",
+   "fields": [
+    {
+     "id": "f47",
+     "label": "Text 25 · Outreach",
+     "type": "text",
+     "default": "Outreach"
+    },
+    {
+     "id": "f48",
+     "label": "Title 4 · Cold email & LinkedIn outr…",
+     "type": "text",
+     "default": "Cold email & LinkedIn outreach"
+    },
+    {
+     "id": "f49",
+     "label": "Text 26 · Strong messaging fails if …",
+     "type": "textarea",
+     "default": "Strong messaging fails if emails never reach the inbox. We set up deliverability, then run cold email and LinkedIn campaigns with role-specific sequences."
+    },
+    {
+     "id": "f50",
+     "label": "Link 4",
+     "type": "url",
+     "default": "https://tidycal.com/prospectshive/discovery-call"
+    },
+    {
+     "id": "f51",
+     "label": "Button label 4 · Book a call",
+     "type": "text",
+     "default": "Book a call"
+    },
+    {
+     "id": "f52",
+     "label": "Label 10 · To Head of Risk, Northpay",
+     "type": "text",
+     "default": "To Head of Risk, Northpay"
+    },
+    {
+     "id": "f53",
+     "label": "Text 27 · Audit trails for card appr…",
+     "type": "text",
+     "default": "Audit trails for card approvals"
+    },
+    {
+     "id": "f54",
+     "label": "Text 28 · For Risk",
+     "type": "text",
+     "default": "For Risk"
+    },
+    {
+     "id": "f55",
+     "label": "Text 29 · Saw Northpay is expanding …",
+     "type": "text",
+     "default": "Saw Northpay is expanding card issuing to the EU. Risk teams usually want"
+    },
+    {
+     "id": "f56",
+     "label": "Text 30 · approval data and audit tr…",
+     "type": "text",
+     "default": "approval data and audit trails"
+    },
+    {
+     "id": "f57",
+     "label": "Text 31 · before a call, so I put bo…",
+     "type": "text",
+     "default": "before a call, so I put both on one page."
+    },
+    {
+     "id": "f58",
+     "label": "Text 32 · Worth sending over?",
+     "type": "text",
+     "default": "Worth sending over?"
+    },
+    {
+     "id": "f59",
+     "label": "Text 33 · J",
+     "type": "text",
+     "default": "J"
+    },
+    {
+     "id": "f60",
+     "label": "Text 34 · Jordan K.",
+     "type": "text",
+     "default": "Jordan K."
+    },
+    {
+     "id": "f61",
+     "label": "Text 35 · Claims checked",
+     "type": "text",
+     "default": "Claims checked"
+    },
+    {
+     "id": "f62",
+     "label": "Label 11 · Approved ✓",
+     "type": "text",
+     "default": "Approved ✓"
+    },
+    {
+     "id": "f63",
+     "label": "Text 36 · IN YOUR SEQUENCER",
+     "type": "text",
+     "default": "IN YOUR SEQUENCER"
+    },
+    {
+     "id": "f64",
+     "label": "Label 12 · Sends Tue, 9:10",
+     "type": "text",
+     "default": "Sends Tue, 9:10"
+    },
+    {
+     "id": "f65",
+     "label": "Text 37 · Email + LinkedIn",
+     "type": "text",
+     "default": "Email + LinkedIn"
+    },
+    {
+     "id": "f66",
+     "label": "Text 38 · SPF, DKIM, DMARC",
+     "type": "text",
+     "default": "SPF, DKIM, DMARC"
+    },
+    {
+     "id": "f67",
+     "label": "Label 13 · ✓",
+     "type": "text",
+     "default": "✓"
+    },
+    {
+     "id": "f68",
+     "label": "Text 39 · Illustrative workflow",
+     "type": "text",
+     "default": "Illustrative workflow"
+    }
+   ]
+  },
+  {
+   "label": "Outreach · items 1",
+   "repeater": {
+    "id": "r12",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Item",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "01",
+      "f2": "SPF, DKIM, DMARC & Inbox Health"
+     },
+     {
+      "f1": "02",
+      "f2": "Cold Email & LinkedIn Campaigns"
+     },
+     {
+      "f1": "03",
+      "f2": "Role-Specific Follow-Up Sequences"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Outreach · items 2",
+   "repeater": {
+    "id": "r13",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Image",
+      "type": "image"
+     },
+     {
+      "id": "f2",
+      "label": "Image alt",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "v1",
+      "label": "Style 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "assets/tool-icon-ob-01.png",
+      "f2": "Instantly",
+      "f3": "Email step 1",
+      "v1": "--d:0.00s"
+     },
+     {
+      "f1": "assets/tool-abm-heyreach.png",
+      "f2": "HeyReach",
+      "f3": "LinkedIn connect",
+      "v1": "--d:0.15s"
+     },
+     {
+      "f1": "assets/f0d6c60dfa3afcf81a36c423b93b9415.png",
+      "f2": "Gmail",
+      "f3": "Inbox health: good",
+      "v1": "--d:0.30s"
+     }
+    ]
+   }
+  },
+  {
+   "label": "ABM",
+   "fields": [
+    {
+     "id": "f69",
+     "label": "Text 40 · ABM",
+     "type": "text",
+     "default": "ABM"
+    },
+    {
+     "id": "f70",
+     "label": "Title 5 · Account-based fintech camp…",
+     "type": "text",
+     "default": "Account-based fintech campaigns"
+    },
+    {
+     "id": "f71",
+     "label": "Text 41 · High-value fintech account…",
+     "type": "textarea",
+     "default": "High-value fintech accounts need deeper coverage. We combine account research, stakeholder mapping, and signal-based outreach for coordinated ABM campaigns for key roles."
+    },
+    {
+     "id": "f72",
+     "label": "Link 5",
+     "type": "url",
+     "default": "https://tidycal.com/prospectshive/discovery-call"
+    },
+    {
+     "id": "f73",
+     "label": "Button label 5 · Book a call",
+     "type": "text",
+     "default": "Book a call"
+    },
+    {
+     "id": "f74",
+     "label": "Label 14 · Shared account plan",
+     "type": "text",
+     "default": "Shared account plan"
+    },
+    {
+     "id": "f75",
+     "label": "Text 42 · Northpay, Tier 1",
+     "type": "text",
+     "default": "Northpay, Tier 1"
+    },
+    {
+     "id": "f76",
+     "label": "Text 43 · Tier 1",
+     "type": "text",
+     "default": "Tier 1"
+    },
+    {
+     "id": "f77",
+     "label": "Label 15 · Next action",
+     "type": "text",
+     "default": "Next action"
+    },
+    {
+     "id": "f78",
+     "label": "Text 44 · Exec intro",
+     "type": "text",
+     "default": "Exec intro"
+    },
+    {
+     "id": "f79",
+     "label": "Text 45 · BUYING GROUP",
+     "type": "text",
+     "default": "BUYING GROUP"
+    },
+    {
+     "id": "f80",
+     "label": "Label 16 · 3 of 5 engaged",
+     "type": "text",
+     "default": "3 of 5 engaged"
+    },
+    {
+     "id": "f81",
+     "label": "Text 46 · This week",
+     "type": "text",
+     "default": "This week"
+    },
+    {
+     "id": "f82",
+     "label": "Text 47 · Next play",
+     "type": "text",
+     "default": "Next play"
+    },
+    {
+     "id": "f83",
+     "label": "Label 17 · Exec intro",
+     "type": "text",
+     "default": "Exec intro"
+    },
+    {
+     "id": "f84",
+     "label": "Text 48 · Illustrative workflow",
+     "type": "text",
+     "default": "Illustrative workflow"
+    }
+   ]
+  },
+  {
+   "label": "ABM · items 1",
+   "repeater": {
+    "id": "r14",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Item",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "01",
+      "f2": "High-Value Account Research"
+     },
+     {
+      "f1": "02",
+      "f2": "Signal-Based Prioritization"
+     },
+     {
+      "f1": "03",
+      "f2": "Multi-Stakeholder ABM"
+     }
+    ]
+   }
+  },
+  {
+   "label": "ABM · items 2",
+   "repeater": {
+    "id": "r15",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Image",
+      "type": "image"
+     },
+     {
+      "id": "f2",
+      "label": "Image alt",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "v1",
+      "label": "Style 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "assets/tool-icon-ob-02.png",
+      "f2": "Clay",
+      "f3": "Account research",
+      "v1": "--d:0.00s"
+     },
+     {
+      "f1": "assets/tool-abm-salesnav.png",
+      "f2": "LinkedIn",
+      "f3": "Signal: new markets",
+      "v1": "--d:0.15s"
+     },
+     {
+      "f1": "assets/tool-abm-heyreach.png",
+      "f2": "HeyReach",
+      "f3": "Multi-role outreach",
+      "v1": "--d:0.30s"
+     }
+    ]
+   }
+  },
+  {
+   "label": "ABM · items 3",
+   "repeater": {
+    "id": "r16",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Label",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "v0",
+      "label": "Style 1",
+      "type": "hidden"
+     },
+     {
+      "id": "v19",
+      "label": "Style 2",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Account research",
+      "f2": "Done",
+      "v0": "--d:0.55s",
+      "v19": "g"
+     },
+     {
+      "f1": "Signal",
+      "f2": "EU expansion",
+      "v0": "--d:0.67s",
+      "v19": "o"
+     },
+     {
+      "f1": "Roles in play",
+      "f2": "CFO, CTO, Risk",
+      "v0": "--d:0.79s",
+      "v19": "b"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Qualification and CRM",
+   "fields": [
+    {
+     "id": "f85",
+     "label": "Text 49 · Qualification and CRM",
+     "type": "text",
+     "default": "Qualification and CRM"
+    },
+    {
+     "id": "f86",
+     "label": "Title 6 · Lead qualification, CRM & …",
+     "type": "text",
+     "default": "Lead qualification, CRM & handoff"
+    },
+    {
+     "id": "f87",
+     "label": "Text 50 · Replies need context befor…",
+     "type": "textarea",
+     "default": "Replies need context before sales takes over. We qualify fit, need, and timing, update the CRM, and hand off qualified fintech opportunities with sales context and notes."
+    },
+    {
+     "id": "f88",
+     "label": "Link 6",
+     "type": "url",
+     "default": "https://tidycal.com/prospectshive/discovery-call"
+    },
+    {
+     "id": "f89",
+     "label": "Button label 6 · Book a call",
+     "type": "text",
+     "default": "Book a call"
+    },
+    {
+     "id": "f90",
+     "label": "Label 18 · Qualified opportunity",
+     "type": "text",
+     "default": "Qualified opportunity"
+    },
+    {
+     "id": "f91",
+     "label": "Text 51 · Northpay",
+     "type": "text",
+     "default": "Northpay"
+    },
+    {
+     "id": "f92",
+     "label": "Text 52 · Qualified",
+     "type": "text",
+     "default": "Qualified"
+    },
+    {
+     "id": "f93",
+     "label": "Text 53 · IN YOUR CRM",
+     "type": "text",
+     "default": "IN YOUR CRM"
+    },
+    {
+     "id": "f94",
+     "label": "Label 19 · Routed in 2 min",
+     "type": "text",
+     "default": "Routed in 2 min"
+    },
+    {
+     "id": "f95",
+     "label": "Text 54 · Owner Jordan K.",
+     "type": "text",
+     "default": "Owner Jordan K."
+    },
+    {
+     "id": "f96",
+     "label": "Text 55 · Illustrative workflow",
+     "type": "text",
+     "default": "Illustrative workflow"
+    }
+   ]
+  },
+  {
+   "label": "Qualification and CRM · items 1",
+   "repeater": {
+    "id": "r17",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Item",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "01",
+      "f2": "Lead Qualification"
+     },
+     {
+      "f1": "02",
+      "f2": "CRM Routing & Updates"
+     },
+     {
+      "f1": "03",
+      "f2": "Sales Handoff & Reporting"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Qualification and CRM · items 2",
+   "repeater": {
+    "id": "r18",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Image",
+      "type": "image"
+     },
+     {
+      "id": "f2",
+      "label": "Image alt",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "v1",
+      "label": "Style 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "assets/tool-abm-attio.png",
+      "f2": "Attio",
+      "f3": "Record updated",
+      "v1": "--d:0.00s"
+     },
+     {
+      "f1": "assets/a2e32b800cfca433e2e2771834002bc0.png",
+      "f2": "Make",
+      "f3": "Routed to AE",
+      "v1": "--d:0.15s"
+     },
+     {
+      "f1": "assets/tool-cm-slack.png",
+      "f2": "Slack",
+      "f3": "Handoff alert",
+      "v1": "--d:0.30s"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Qualification and CRM · items 3",
+   "repeater": {
+    "id": "r19",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Label",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "v0",
+      "label": "Style 1",
+      "type": "hidden"
+     },
+     {
+      "id": "v19",
+      "label": "Style 2",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Fit",
+      "f2": "Confirmed",
+      "v0": "--d:0.55s",
+      "v19": "g"
+     },
+     {
+      "f1": "Need",
+      "f2": "Card risk tooling",
+      "v0": "--d:0.67s",
+      "v19": "o"
+     },
+     {
+      "f1": "Authority",
+      "f2": "CFO + CTO",
+      "v0": "--d:0.79s",
+      "v19": "b"
+     },
+     {
+      "f1": "Timing",
+      "f2": "This quarter",
+      "v0": "--d:0.91s",
+      "v19": "g"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Qualification and CRM · items 4",
+   "repeater": {
+    "id": "r20",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Label",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Call notes",
+      "f2": "Attached"
+     },
+     {
+      "f1": "Slack alert",
+      "f2": "Sent"
+     }
+    ]
+   }
+  }
+ ]
+}

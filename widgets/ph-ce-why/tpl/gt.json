@@ -1,0 +1,82 @@
+{
+ "key": "gt",
+ "wrap": "gtp",
+ "design": "gt",
+ "sections": [
+  {
+   "label": "Content",
+   "fields": [
+    {
+     "id": "f1",
+     "label": "Eyebrow",
+     "type": "text",
+     "default": "Best Fit"
+    },
+    {
+     "id": "f2",
+     "label": "Heading",
+     "type": "text",
+     "default": "When B2B teams need a"
+    },
+    {
+     "id": "f3",
+     "label": "Highlight",
+     "type": "text",
+     "default": "go-to-market partner"
+    },
+    {
+     "id": "f4",
+     "label": "Description",
+     "type": "textarea",
+     "default": "Most teams come to us at a turning point: a new market, a new product, a growing sales team, or a pipeline that has stopped growing."
+    }
+   ]
+  },
+  {
+   "label": "List · Entering a new market",
+   "repeater": {
+    "id": "r1",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Title",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Text",
+      "type": "textarea"
+     },
+     {
+      "id": "v17",
+      "label": "Icon markup 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Entering a new market",
+      "f2": "Entering a new market without clear demand signals can waste budget. We validate the opportunity, ICP, message, and route to market first.",
+      "v17": "<circle cx=\"12\" cy=\"12\" r=\"9\"></circle><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"></path>"
+     },
+     {
+      "f1": "Scaling beyond founder-led sales",
+      "f2": "Founder-led sales can only stretch so far. We build a repeatable GTM motion your team can run without relying on one person.",
+      "v17": "<path d=\"M5 15c-1.5 1.5-2 5-2 5s3.5-.5 5-2\"></path><path d=\"M9 15l-3-3c1-4 4-8 10-9 0 6-5 9-9 10z\"></path><circle cx=\"15\" cy=\"9\" r=\"1.5\"></circle>"
+     },
+     {
+      "f1": "Aligning sales around one plan",
+      "f2": "Mixed ICP rules and changing messages slow execution. We align sales and marketing around one target, message, and channel plan.",
+      "v17": "<circle cx=\"9\" cy=\"8\" r=\"3.5\"></circle><path d=\"M2.5 20a6.5 6.5 0 0 1 13 0\"></path><path d=\"M16 4.5a3.5 3.5 0 0 1 0 7M21.5 20a6.5 6.5 0 0 0-4-6\"></path>"
+     },
+     {
+      "f1": "Preparing for a high-stakes launch",
+      "f2": "Launching a new product leaves little room for guesswork. We align research, positioning, sales readiness, and measurement first.",
+      "v17": "<path d=\"M4 22V4M4 4h13l-2 4 2 4H4\"></path>"
+     }
+    ]
+   }
+  }
+ ]
+}

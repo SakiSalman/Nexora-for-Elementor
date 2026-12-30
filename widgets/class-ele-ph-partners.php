@@ -62,7 +62,11 @@ if ( ! class_exists( 'Nexora_PH_Partners_Widget', false ) ) {
 				return [];
 			}
 
-			return [ 'nexora-ph-fonts', 'nexora-ph-shared', 'nexora-ph-partners', 'nexora-ph-abm-partners' ];
+			if ( ! function_exists( 'nexora_ph_tpl_style_depends' ) ) {
+				require_once NEXORA_ELE_PATH . 'includes/ph-tpl.php';
+			}
+
+			return nexora_ph_tpl_style_depends( $this, 'partners_template', [ 'nexora-ph-fonts', 'nexora-ph-shared', 'nexora-ph-partners', 'nexora-ph-abm-partners', 'nexora-ph-svc-gt', 'nexora-ph-svc-aw' ] );
 		}
 
 		/**

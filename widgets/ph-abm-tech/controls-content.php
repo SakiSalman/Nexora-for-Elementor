@@ -113,5 +113,6 @@ if ( ! function_exists( 'nexora_ph_abm_tech_register_content_controls' ) ) {
 		$widget->end_controls_section();
 		require_once NEXORA_ELE_PATH . 'includes/ph-tpl.php';
 		nexora_ph_tpl_register( $widget, 'ph-abm-tech', 'em', [ 'tech_template' => 'em' ] );
+		nexora_ph_tpl_setup( $widget, 'ph-abm-tech', 'tech_template', [ 'gt' => esc_html__( 'Go-To-Market Services', 'nexora-elementor' ), 'fn' => esc_html__( 'Fintech Lead Generation', 'nexora-elementor' ), 'aw' => esc_html__( 'AI Workflow Automation', 'nexora-elementor' ) ] );
 	}
 }

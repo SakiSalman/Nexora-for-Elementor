@@ -1,0 +1,226 @@
+{
+ "key": "gt",
+ "wrap": "gtp",
+ "design": "gt",
+ "sections": [
+  {
+   "label": "Content",
+   "fields": [
+    {
+     "id": "f1",
+     "label": "Eyebrow",
+     "type": "text",
+     "default": "The Problem"
+    },
+    {
+     "id": "f2",
+     "label": "Heading",
+     "type": "text",
+     "default": "Disconnected GTM systems are"
+    },
+    {
+     "id": "f3",
+     "label": "Highlight",
+     "type": "text",
+     "default": "killing your sales pipeline"
+    },
+    {
+     "id": "f4",
+     "label": "Description",
+     "type": "textarea",
+     "default": "Poor targeting, weak messaging, and disconnected channels waste sales time and make it harder to build a steady flow of qualified opportunities."
+    },
+    {
+     "id": "f5",
+     "label": "Text · !",
+     "type": "text",
+     "default": "!"
+    },
+    {
+     "id": "f6",
+     "label": "Label · Your GTM plan",
+     "type": "text",
+     "default": "Your GTM plan"
+    },
+    {
+     "id": "f7",
+     "label": "Text 2 · This quarter",
+     "type": "text",
+     "default": "This quarter"
+    },
+    {
+     "id": "f8",
+     "label": "Text 3 · Off track",
+     "type": "text",
+     "default": "Off track"
+    },
+    {
+     "id": "f9",
+     "label": "Text 4 · Activity",
+     "type": "text",
+     "default": "Activity"
+    },
+    {
+     "id": "f10",
+     "label": "Icon (f10)",
+     "type": "icon",
+     "default": "alert"
+    },
+    {
+     "id": "f11",
+     "label": "Text 5 · Outreach, ads, and CRM dat…",
+     "type": "text",
+     "default": "Outreach, ads, and CRM data live apart"
+    },
+    {
+     "id": "f12",
+     "label": "Icon (f12)",
+     "type": "icon",
+     "default": "mail"
+    },
+    {
+     "id": "f13",
+     "label": "Text 6 · So sales chases the wrong …",
+     "type": "text",
+     "default": "So sales chases the wrong accounts"
+    }
+   ]
+  },
+  {
+   "label": "List · Too broad",
+   "repeater": {
+    "id": "r1",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Label",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "ICP",
+      "f2": "Too broad"
+     },
+     {
+      "f1": "Positioning",
+      "f2": "Unclear"
+     },
+     {
+      "f1": "Channels",
+      "f2": "Email only"
+     },
+     {
+      "f1": "Systems",
+      "f2": "Disconnected"
+     },
+     {
+      "f1": "Pipeline",
+      "f2": "38% of target"
+     }
+    ]
+   }
+  },
+  {
+   "label": "List · document",
+   "repeater": {
+    "id": "r2",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Icon",
+      "type": "icon"
+     },
+     {
+      "id": "f2",
+      "label": "Label",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "v0",
+      "label": "Style 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "document",
+      "f2": "Prospecting",
+      "f3": "62% poor-fit accounts",
+      "v0": "dz-card dpa-tool t1"
+     },
+     {
+      "f1": "globe",
+      "f2": "Outreach",
+      "f3": "0.8% reply rate",
+      "v0": "dz-card dpa-tool t2"
+     },
+     {
+      "f1": "card",
+      "f2": "CRM",
+      "f3": "No shared context",
+      "v0": "dz-card dpa-tool t3"
+     }
+    ]
+   }
+  },
+  {
+   "label": "List · ICP targets poor-fit accou…",
+   "repeater": {
+    "id": "r3",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Title",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text 2",
+      "type": "textarea"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "01",
+      "f2": "ICP targets poor-fit accounts",
+      "f3": "Broad ICP criteria send your team to poor-fit accounts. You spend more time prospecting, while fewer conversations become qualified leads."
+     },
+     {
+      "f1": "02",
+      "f2": "Positioning fails to land",
+      "f3": "Weak positioning makes your offer unclear. You keep changing the message, so sales conversations become harder to repeat across your team."
+     },
+     {
+      "f1": "03",
+      "f2": "Wrong channels for your buyers",
+      "f3": "You lean on one channel, like cold email, while your buyers also search Google, scroll LinkedIn, and ask AI tools. Your team spends effort where decision-makers are less likely to engage."
+     },
+     {
+      "f1": "04",
+      "f2": "GTM systems do not connect",
+      "f3": "Disconnected prospecting, outreach, ads, CRM, and reporting create gaps. Site visitors and inbound leads go unnoticed, follow-ups slip, and you struggle to see what works."
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -24,6 +24,13 @@ $settings = $this->get_settings_for_display();
 if ( ! is_array( $settings ) ) {
 	$settings = [];
 }
+// Template presets: design copy of a service page, compiled from its design (see includes/ph-tpl.php).
+if ( isset( $settings['partners_template'] ) && in_array( $settings['partners_template'], [ 'fn', 'aw' ], true ) ) {
+	require_once NEXORA_ELE_PATH . 'includes/ph-tpl.php';
+	nexora_ph_tpl_render( 'partners', 'ph-partners', (string) $settings['partners_template'], $uid, $settings );
+	return;
+}
+
 if ( isset( $settings['partners_template'] ) && 'b2b-cards' === $settings['partners_template'] ) {
 	// B2B badge cards style: own markup template, same wrapper and stylesheet.
 	if ( ! function_exists( 'nexora_ph_ce_setting' ) ) {

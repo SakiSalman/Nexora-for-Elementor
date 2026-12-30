@@ -47,4 +47,9 @@ if ( ! function_exists( 'nexora_ph_apply_content' ) ) {
 $html = nexora_ph_apply_content( $html, 'cases', $settings );
 $html = str_replace( '__PH_CASES_JSON__', nexora_ph_cases_json( nexora_ph_cases_payload( $settings ) ), $html );
 
+// Go-To-Market page: same section inside the service-page design scope (assets/css/nexora-ph-svc-gt.css).
+if ( isset( $settings['cases_template'] ) && 'gt' === $settings['cases_template'] ) {
+	$html = '<div class="nx-svc nx-gt"><div class="gtp">' . $html . '</div></div>';
+}
+
 nexora_ph_render_section( 'cases', $uid, true, [], $html );

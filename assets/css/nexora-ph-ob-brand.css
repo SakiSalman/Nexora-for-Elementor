@@ -113,3 +113,12 @@
 @keyframes ob-shine2{from{background-position:0% 50%}to{background-position:200% 50%}}
 @keyframes ob-obtabfill{to{transform:scaleX(1)}}
 @keyframes ob-obfade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+/* Tab strip that scrolls sideways: arrows appear only when the tabs do not all fit (added by nexora-ph-ob.js). */
+.nexora-ph-impact .ob-tpl .ob-tabs-nav{position:relative}
+.nexora-ph-impact .ob-tpl .ob-tabs-arrow{display:none;position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:34px;height:34px;padding:0;border-radius:50%;border:1px solid #E6DDD3;background:#FFFFFF;color:#0B1620;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 8px 18px -8px rgba(11,22,32,.4);transition:opacity .2s ease,color .2s ease,border-color .2s ease}
+.nexora-ph-impact .ob-tpl .ob-tabs-arrow.is-prev{left:8px}
+.nexora-ph-impact .ob-tpl .ob-tabs-arrow.is-next{right:8px}
+.nexora-ph-impact .ob-tpl .ob-tabs-arrow:hover:not(:disabled){color:#F15E22;border-color:#F15E22}
+.nexora-ph-impact .ob-tpl .ob-tabs-arrow:disabled{opacity:.35;cursor:default}
+.nexora-ph-impact .ob-tpl .ob-tabs-nav.has-scroll .ob-tabs-arrow{display:inline-flex}
+.nexora-ph-impact .ob-tpl .ob-tabs-nav.has-scroll .ob-tabs{padding-left:48px;padding-right:48px}

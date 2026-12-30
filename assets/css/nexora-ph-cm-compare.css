@@ -61,3 +61,20 @@
 @keyframes cm-shine{to{background-position:220% center}}
 @keyframes cm-rise{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:none}}
 @keyframes cm-shine2{from{background-position:0% 50%}to{background-position:200% 50%}}
+/* Phone: fit every column on screen (no sideways swipe, nothing hidden), with smaller type and padding. */
+@media (max-width:760px){
+.nexora-ph-cm-compare .cx-t{overflow:hidden;border-radius:22px}
+.nexora-ph-cm-compare .cx-r{min-width:0;grid-template-columns:minmax(0,1.5fr) repeat(4,minmax(0,1fr))}
+.nexora-ph-cm-compare .cx-r>div{padding:12px 4px}
+.nexora-ph-cm-compare .cx-r>.cx-l{padding-left:12px;padding-right:6px;font-size:12.5px;line-height:1.3}
+.nexora-ph-cm-compare .cx-hd>div{font-size:11px;line-height:1.25;padding:14px 3px;gap:4px;overflow-wrap:anywhere}
+.nexora-ph-cm-compare .cx-hd>.cx-us{font-size:11.5px}
+.nexora-ph-cm-compare .cx-badge{font-size:8px;letter-spacing:.06em;padding:2px 6px}
+.nexora-ph-cm-compare .cx-y,.nexora-ph-cm-compare .cx-n{width:22px;height:22px;font-size:11px}
+.nexora-ph-cm-compare .cx-p{font-size:10px;padding:3px 6px}
+.nexora-ph-cm-compare .cx-ft>div{padding:12px 3px}
+.nexora-ph-cm-compare .cx-ft{grid-template-columns:minmax(0,1fr)}
+.nexora-ph-cm-compare .cx-ft>div:not(.cx-us){display:none}
+.nexora-ph-cm-compare .cx-ft>.cx-us{padding:14px 16px;background:none;border:0}
+.nexora-ph-cm-compare .cx-ft .btn{width:100%;height:46px;font-size:14px;white-space:nowrap}
+}

@@ -30,7 +30,7 @@ if ( ! is_array( $settings ) ) {
 }
 
 // Template presets: design copy of a service page, compiled from its design (see includes/ph-tpl.php).
-if ( isset( $settings['impact_template'] ) && in_array( $settings['impact_template'], [ 'em' ], true ) ) {
+if ( isset( $settings['impact_template'] ) && in_array( $settings['impact_template'], [ 'em', 'gt', 'fn' ], true ) ) {
 	require_once NEXORA_ELE_PATH . 'includes/ph-tpl.php';
 	nexora_ph_tpl_render( 'impact', 'ph-impact', (string) $settings['impact_template'], $uid, $settings );
 	return;

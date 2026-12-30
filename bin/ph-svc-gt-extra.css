@@ -1,0 +1,86 @@
+/* Hand-written rules for the Go-To-Market / Fintech presets. & = the .nx-gt scope. Added to nexora-ph-svc-gt.css by ph-svc-css.cjs. */
+& .ghh.lt .btn.btn-white{background:#FFFFFF!important}
+/* Hero intro text: the inline size reads this variable, so phones get the design's 17px. */
+@media (max-width:760px){& .ghh{--hx-lead:17px}}
+/* Reviews: the design keeps three columns on tablets. */
+@media (min-width:761px) and (max-width:1024px){& .ts-slide{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr) minmax(0,1fr)!important}}
+/* Service tabs: arrows beside the strip while it scrolls sideways (nexora-ph-svc-gt.js adds them and .has-scroll). */
+& .sb{position:relative}
+& .sb-arw{display:none;position:absolute;top:0;z-index:3;width:44px;height:var(--sb-th,64px);margin:0;padding:0;border:0;border-radius:0;background:#FFFFFF;color:#0B1620;align-items:center;justify-content:center;cursor:pointer;box-shadow:none}
+& .sb-arw.is-prev{left:0;border-right:1px solid #E6EBF0}
+& .sb-arw.is-next{right:0;border-left:1px solid #E6EBF0}
+& .sb-arw:disabled{color:#B9C3CC;cursor:default}
+& .sb-arw:focus-visible{outline:2px solid #F15E22;outline-offset:-3px}
+& .sb.has-scroll .sb-arw{display:flex}
+& .sb.has-scroll .sb-tl{margin:0 44px;scrollbar-width:none}
+& .sb.has-scroll .sb-tl::-webkit-scrollbar{display:none}
+/* Comparison table on phones: the row names stay in place while the options slide under them. */
+@media (max-width:900px){& .cq-r>div:first-child{position:sticky;left:0;z-index:2;background:#FFFFFF;box-shadow:1px 0 0 #E6EBF0}}
+@media (max-width:560px){&:not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi) .cq2 .cq-r{min-width:164.5%!important}& .cq2 .cq-r>.cq-l{padding-left:4px;padding-right:12px}}
+@media (max-width:760px){& .cq{scroll-snap-type:x proximity;scroll-padding-left:162px}& .cq2 .cq{scroll-padding-left:35.5%}& .cq-h>div:not(:first-child){scroll-snap-align:start}}
+/* Slider dots: same look, larger tap area. */
+@media (max-width:760px){& .dot,& .ts-dot{position:relative}& .dot::after,& .ts-dot::after{content:"";position:absolute;inset:-14px -5px}}
+/* ---- Phones: everything in view and easy to read ---- */
+/* Comparison table as one card per question (nexora-ph-svc-gt.js names every answer and adds .is-cards; without it the table scrolls sideways). */
+@media (max-width:760px){
+& .cq.is-cards{overflow:visible;border:0;display:flex;flex-direction:column;gap:14px;max-width:none}
+&:not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi) .cq.is-cards .cq-r{display:block;min-width:0!important;border:1px solid #E6EBF0;border-radius:18px;overflow:hidden;background:#FFFFFF}
+&:not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi) .cq.is-cards .cq-h{display:none}
+& .cq.is-cards .cq-r>div{padding:14px 18px;font-size:15px;color:#3A4753}
+& .cq.is-cards .cq-r>.cq-l{position:static;box-shadow:none;padding:16px 18px;font-size:17px;font-weight:600;line-height:1.35;background:#FFFFFF}
+& .cq.is-cards .cq-r>div:empty{display:none}
+& .cq.is-cards .cq-r>div+div:not(.cq-us){border-top:1px solid #E6EBF0}
+& .cq.is-cards .cq-r>.cq-us+div:not(.cq-us){border-top:0}
+& .cq.is-cards [data-cq]::before{content:attr(data-cq);display:block;margin:0 0 4px;font-family:"JetBrains Mono",monospace;font-size:12px;font-weight:600;letter-spacing:.06em;line-height:1.4;text-transform:uppercase;color:#5B6672}
+& .cq.is-cards .cq-us[data-cq]::before{color:#C2410C}
+& .cq2 .cq.is-cards .cq-r>div[data-cq]{display:grid;grid-template-columns:22px minmax(0,1fr);gap:4px 12px}
+& .cq2 .cq.is-cards [data-cq]::before{grid-column:1/-1}
+&:not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi) .cq.is-cards .cq-f{border:0;border-radius:0;overflow:visible;background:none}
+& .cq.is-cards .cq-f>.cq-us{display:block;padding:4px 0 0;background:none}
+& .cq.is-cards .cq-f .btn{width:100%;justify-content:center}
+}
+/* Workflow: the explanation of the tapped step stays at the bottom of the screen while the steps are in view. */
+@media (max-width:760px){& .gw-cap{position:sticky;bottom:12px;z-index:5;flex-direction:column;align-items:flex-start;gap:4px;padding:14px 18px;box-shadow:0 18px 40px -12px rgba(0,0,0,.75);border-color:rgba(255,154,102,.45)}}
+/* Decision tabs: the example card takes its own height, so its last row is never cut off. */
+@media (max-width:640px){& .o3{aspect-ratio:auto}& .o3-card{position:relative;top:0}}
+/* White ticks on the orange discs. */
+@media (max-width:760px){& .et-l li svg{stroke:#FFFFFF}}
+/* Problem example: the closing note is clear of the card above it. */
+@media (max-width:640px){& .dpa3 .dz-note{margin-top:14px;padding:13px 16px}}
+/* Case study: the whole picture, with the numbers under it. */
+@media (max-width:760px){
+& [data-ph-anchor="cases"] article>.mid{min-height:0!important;background:#070B14}
+& [data-ph-anchor="cases"] article>.mid>img{position:static!important;height:auto!important}
+& [data-ph-anchor="cases"] article>.mid>.glass-d{position:static!important;margin:4px 14px 14px;padding:16px!important;gap:10px!important}
+& [data-ph-anchor="cases"] article>.mid>.glass-d .grad-text{font-size:23px!important}
+& [data-ph-anchor="cases"] article>.mid>.glass-d .grad-text+span{font-size:12px!important;letter-spacing:.02em!important}
+}
+/* Text: nothing under 12px, and the pale greys are darker. */
+@media (max-width:760px){
+& .ce-vl,& .i3-out small,& .aw-sk,& .et-k,& .dz-h,& .o3-h,& .p3 .o3-h,& .gw-n small,& .gw-cap span,& .gw-ocore small,& .sb-dark small,& .sb-ill,& .aw-k{font-size:12px;letter-spacing:.06em}
+& .i3-badge>div small,& .p3 .i3-badge>div small,& .dz-bad,& .dpa-tool small,& .dpa-ph small,& .gx-row small,& .gx-row em,& .gw-t,& .sb-b,& .lf-e em,& .va .tier,& .fs-a .va .role small,& .fw-chip,& .ce-v1-col small,& .z3-b small{font-size:12px}
+& .gx-row b,& .dpa-tool b{font-size:14px}
+& .i3-cal b{font-size:11px}
+& .i3-out small,& .dz-h,& .dpa-fields span,& .o3-h,& .p3 .o3-h,& .gx-row small,& .sb-k,& .sb-l li em,& .sb-ch small,& .sb-rows em.n,& .sb-ill,& .lf-c,& .lf-e small,& .lf-e em,& .lf-ft small,& .z3-b small,& .cq2 .cq-n{color:#5B6672}
+& .dpa3 .dpa-fields b.q{color:#C2410C;opacity:1}
+& .sb-more{padding-top:10px;padding-bottom:10px;margin-top:-10px;margin-bottom:-10px}
+}
+/* Decision tabs: more room for the example rows, so the status labels stay inside. */
+@media (max-width:480px){& .et-pane{padding:24px 18px}& .o3-card{padding:16px}& .gx-row{gap:8px;padding:9px 10px}& .gx-row>div{min-width:0}& .gx-row b{font-size:13px}& .gx-row em{padding:3px 8px}}
+/* Smallest phones (about 320px): titles and labels may break, and the rows are tighter. */
+@media (max-width:350px){
+& .ghh-grid>*,& .lf-ft div{min-width:0}
+& .lf-ft div{padding:14px 10px}
+& .lf-ft small{font-size:11.5px}
+& .sb-ch,& .sb-cf{flex-wrap:wrap}
+& .fv .out{font-size:12px;padding-left:12px;padding-right:12px;max-width:100%}
+& .et-pane{padding:20px 12px}
+& .o3-card{padding:12px}
+& .gx-row{gap:7px;padding:9px 8px}
+& .gx-row b{font-size:12.5px}
+& .gx-row em{padding:3px 6px}
+& [data-ph-anchor="cases"] article>.card{padding:26px 22px!important}
+& [data-ph-anchor="cases"] article>.mid>.glass-d{margin:4px 10px 10px;padding:14px 12px!important;gap:8px!important}
+& [data-ph-anchor="cases"] article>.mid>.glass-d .grad-text{font-size:20px!important}
+& [data-ph-anchor="cases"] article>.mid>.glass-d .grad-text+span{font-size:11.5px!important;letter-spacing:0!important}
+}

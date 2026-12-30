@@ -1,0 +1,97 @@
+/* Hand-written rules for the AI Workflow Automation presets. & = the .nx-aw scope. Added to nexora-ph-svc-aw.css by ph-svc-css.cjs. */
+/* Hero: the plugin's shared white button is forced; the dark hero uses a glass button. */
+& .hero-sec.ao-c .btn.btn-white{background:rgba(255,255,255,.06)!important}
+/* Reviews: the design keeps three columns on tablets. */
+@media (min-width:761px) and (max-width:1024px){& .ts-slide{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr) minmax(0,1fr)!important}}
+/* Slider dots: same look, larger tap area. */
+@media (max-width:760px){& .ts-dot{position:relative}& .ts-dot::after{content:"";position:absolute;inset:-14px -5px}}
+/* Process, step 2 on phones: every item is shown in full, nothing is cut off or covered. */
+@media (max-width:760px){
+&:not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi) .fw-vis-board .fw-board{display:flex!important;flex-direction:column;gap:10px!important;height:auto!important;min-height:0!important}
+&:not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi) .fw-vis-board .fw-col{flex:none;height:auto!important;flex-flow:row wrap;justify-content:flex-start;gap:8px!important;overflow:visible}
+& .fw-vis-board .fw-colh{flex:0 0 100%}
+& .fw-vis-board .fw-col .fw-mini,& .fw-vis-board .fw-col:first-child .fw-mini+.fw-mini{display:block;max-width:100%;white-space:normal;overflow:visible}
+&:not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi) .fw-vis-board .fw-board>.fw-mover.fw-mover{position:static!important;align-self:flex-end;animation:none!important;transform:none!important;opacity:1!important}
+/* Process, step 4: the five channels take two rows instead of overlapping. */
+&:not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi) .ce-v3-seq.aw-seq5{grid-template-columns:repeat(6,minmax(0,1fr))!important}
+& .ce-v3-seq.aw-seq5 span{grid-column:span 2}
+& .ce-v3-seq.aw-seq5 span:nth-child(n+4){grid-column:span 3}
+/* Run log: long lines wrap instead of being cut. */
+& .aw-lr{align-items:start}
+& .aw-lr .m{white-space:normal;overflow:visible;overflow-wrap:anywhere;line-height:1.45}
+& .aw-lr .t{color:#8598A9}
+& .aw-lr i{margin-top:4px}
+/* Text: nothing under 12px. */
+& .aw-warn,& .aw-run,& .aw-uh span,& .aw-uh em,& .aw-sk,& .aw-ww b,& .aw-k,& .ce-vl{font-size:12px;letter-spacing:.06em}
+& .ce-v3-seq small,& .aw-logh,& .fw-chip,& .ce-v1-col small{font-size:12px}
+& [data-ph-anchor="process"][data-ph-anchor="process"][data-ph-anchor="process"][data-ph-anchor="process"] .ce-v2-row em{font-size:12px}
+& .ce-v2-row{grid-template-columns:minmax(0,1fr) auto}
+}
+@media (max-width:350px){& .aw-uc b{white-space:normal;overflow:visible;font-size:12px!important}& .aw-uc{gap:6px!important;padding:9px 7px!important}}
+@media (max-width:760px){& [data-ph-anchor="process"][data-ph-anchor="process"][data-ph-anchor="process"][data-ph-anchor="process"] .fw-vis-board .fw-board{padding-bottom:0}}
+/* Small phones: two channels per row, and long row names wrap. */
+@media (max-width:380px){
+& .ce-v3-seq.aw-seq5 span,& .ce-v3-seq.aw-seq5 span:nth-child(n+4){grid-column:span 3}
+& .ce-v3-seq.aw-seq5 span:last-child:nth-child(odd){grid-column:1/-1}
+}
+@media (max-width:350px){& [data-ph-anchor="process"][data-ph-anchor="process"][data-ph-anchor="process"][data-ph-anchor="process"] .ce-v2-row{grid-template-columns:minmax(0,1fr);gap:2px}& .ce-v2-row em{text-align:left}}
+@media (max-width:760px){& .ce-v5-x small{font-size:12px;white-space:nowrap}}
+/* ---- Phones: cards and chips line up in even columns ---- */
+@media (max-width:760px){
+/* Solution hub: channel cards of one size, two per row, under the core. */
+& .aw-hub{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto;grid-auto-rows:1fr;gap:10px;max-width:480px}
+& .aw-hub>.aw-core{grid-column:1/-1;justify-self:center;margin:0 0 24px}
+&:not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi) .aw-hub>.aw-sc{width:100%;min-width:0;height:100%;min-height:62px;box-sizing:border-box;margin:0;padding:9px 8px;gap:9px;white-space:normal}
+& .aw-hub>.aw-sc>*{min-width:0}
+& .aw-hub>.aw-sc b{font-size:13.5px;line-height:1.25}
+& .aw-hub>.aw-sc small{font-size:12px;line-height:1.3;margin-top:2px;gap:5px}
+& .aw-hub>.aw-sc small i{flex:none}
+& .aw-core small{font-size:12px}
+/* Tech stack: tools of one size, two per row. */
+& .aw-ly .aw-lyt{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));grid-auto-rows:1fr;gap:8px}
+& .aw-tech .aw-lyt .aw-chip{display:flex;min-width:0;box-sizing:border-box;gap:8px;padding:6px}
+& .aw-tech .aw-lyt .aw-chip img{flex:none;width:34px;height:34px}
+& .aw-tech .aw-lyt .aw-chip b{min-width:0;font-size:13px;line-height:1.25}
+/* Hero: the label has its own line, and no stray dots where the list wraps. */
+& .hero-sec.ao-c .ao-cl{gap:10px 16px}
+& .hero-sec.ao-c .ao-cl::before{flex:0 0 100%;margin:0;font-size:12px}
+& .hero-sec.ao-c .ao-cl>span+span::before{display:none}
+/* Problem card: one row per item, titles and labels on their own line. */
+& .aw-prob .aw-hbar{flex-direction:column;align-items:flex-start;gap:6px}
+& .aw-prob .aw-legend{grid-template-columns:minmax(0,1fr);gap:10px}
+& .aw-prob .aw-uh{flex-wrap:wrap;gap:8px 12px}
+& .aw-prob .aw-uh em{white-space:nowrap}
+/* Process: the small pills are as wide as the rows around them. */
+& [data-ph-anchor="process"][data-ph-anchor="process"][data-ph-anchor="process"][data-ph-anchor="process"] .ce-v1-mid{align-items:stretch;width:100%}
+& [data-ph-anchor="process"][data-ph-anchor="process"][data-ph-anchor="process"][data-ph-anchor="process"] .ce-v1-mid .fw-chip{text-align:center;justify-content:center;white-space:normal}
+& [data-ph-anchor="process"][data-ph-anchor="process"][data-ph-anchor="process"][data-ph-anchor="process"] .ce-v2-auth{display:grid;grid-template-columns:minmax(0,1fr)}
+& [data-ph-anchor="process"][data-ph-anchor="process"][data-ph-anchor="process"][data-ph-anchor="process"] .ce-v2-auth .fw-sync,& [data-ph-anchor="process"][data-ph-anchor="process"][data-ph-anchor="process"][data-ph-anchor="process"] .ce-v5-side .fw-sync{font-size:12px;box-sizing:border-box;width:100%;border-radius:10px;padding:8px 12px}
+& [data-ph-anchor="process"][data-ph-anchor="process"][data-ph-anchor="process"][data-ph-anchor="process"] .ce-v5-side{align-items:stretch}
+& [data-ph-anchor="process"][data-ph-anchor="process"][data-ph-anchor="process"][data-ph-anchor="process"] .ce-v3-subj{flex-direction:column;align-items:flex-start;gap:2px}
+&:not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi) .fw-vis-board .fw-col{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:auto}
+& .fw-vis-board .fw-colh{grid-column:1/-1}
+& .fw-vis-board .fw-col .fw-mini,& .fw-vis-board .fw-col:first-child .fw-mini+.fw-mini{display:flex;align-items:center;justify-content:center;align-self:stretch;text-align:center;padding:8px 4px;line-height:1.3}
+& .fw-vis-board .fw-col .fw-mini:last-child:nth-child(2){grid-column:1/-1}
+/* Services: every card has the same padding and title size. */
+&:not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi) .hv-grid>.hv-card{padding:26px 24px!important;gap:14px!important}
+&:not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi) .hv-grid>.hv-card h3{font-size:21px!important;line-height:1.3!important}
+&:not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi) .hv-grid>.hv-card p{font-size:15.5px!important;line-height:1.6!important}
+& .hv-grid>.hv-card li .check{flex:none}
+}
+@media (max-width:480px){& .aw-ly .aw-lyt{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:400px){
+&:not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi):not(.nxi) .aw-hub>.aw-sc{padding:8px 7px;gap:7px}
+& .aw-hub>.aw-sc .aw-ch{width:30px;height:30px}
+& .aw-hub>.aw-sc small{letter-spacing:-.01em;gap:4px}
+}
+@media (max-width:380px){
+& .aw-ly{padding:18px 14px}
+& .aw-tech .aw-lyt .aw-chip{gap:6px;padding:5px}
+& .aw-tech .aw-lyt .aw-chip img{width:28px;height:28px;border-radius:9px}
+& .aw-hub>.aw-sc .aw-ch{width:28px;height:28px}
+}
+@media (max-width:350px){
+& .aw-ly .aw-lyt{grid-template-columns:minmax(0,1fr)}
+& .aw-hub>.aw-sc b{font-size:12.5px;letter-spacing:-.01em}
+& .aw-uc b{font-size:11.5px!important;letter-spacing:-.02em}
+}

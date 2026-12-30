@@ -1,0 +1,230 @@
+{
+ "key": "aw",
+ "wrap": "",
+ "design": "aw",
+ "sections": [
+  {
+   "label": "Header",
+   "fields": [
+    {
+     "id": "f1",
+     "label": "Eyebrow",
+     "type": "text",
+     "default": "Built for Production"
+    },
+    {
+     "id": "f2",
+     "label": "Heading",
+     "type": "text",
+     "default": "Reliable AI automation"
+    },
+    {
+     "id": "f3",
+     "label": "Highlight",
+     "type": "text",
+     "default": "with human control"
+    },
+    {
+     "id": "f4",
+     "label": "Description",
+     "type": "textarea",
+     "default": "Modern AI automation needs more than a few connected apps. We build guardrails into every workflow, so AI agents work safely on real customer data."
+    }
+   ]
+  },
+  {
+   "label": "Guardrail cards",
+   "repeater": {
+    "id": "r1",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Icon",
+      "type": "icon"
+     },
+     {
+      "id": "f2",
+      "label": "Title",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text",
+      "type": "textarea"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "users",
+      "f2": "Human-in-the-loop approvals",
+      "f3": "Sensitive steps, like sending messages or changing deal stages, can wait for a quick team approval before they run."
+     },
+     {
+      "f1": "loop",
+      "f2": "Error handling and retries",
+      "f3": "Rate limits, API errors, and missing data are caught, retried, or routed to a person, so workflows do not fail silently."
+     },
+     {
+      "f1": "pulse",
+      "f2": "Run logs and monitoring",
+      "f3": "Every run is logged with inputs, outputs, and cost, so you can see what happened and why."
+     },
+     {
+      "f1": "lock-outline",
+      "f2": "Data privacy and access",
+      "f3": "We use least-privilege access, keep keys in secure vaults, and only send AI models the data each step needs."
+     },
+     {
+      "f1": "gauge",
+      "f2": "Prompt testing and evaluation",
+      "f3": "AI prompts are tested on real records and scored for accuracy before launch, then checked again as models change."
+     },
+     {
+      "f1": "document",
+      "f2": "Documentation and handover",
+      "f3": "Each workflow comes with diagrams, notes, and training, so your team can run and adjust it without us."
+     }
+    ]
+   }
+  },
+  {
+   "label": "Run log: title bar",
+   "fields": [
+    {
+     "id": "f5",
+     "label": "Workflow name",
+     "type": "text",
+     "default": "workflow.run / inbound-lead-routing"
+    },
+    {
+     "id": "f6",
+     "label": "Status badge",
+     "type": "text",
+     "default": "Live"
+    }
+   ]
+  },
+  {
+   "label": "Run log: lines",
+   "repeater": {
+    "id": "log",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "step",
+      "label": "Step",
+      "type": "text"
+     },
+     {
+      "id": "text",
+      "label": "Message",
+      "type": "text"
+     },
+     {
+      "id": "time",
+      "label": "Time",
+      "type": "text"
+     },
+     {
+      "id": "status",
+      "label": "Status",
+      "type": "select",
+      "options": {
+       "ok": "Done (green)",
+       "wait": "Waiting (yellow)",
+       "warn": "Warning (orange)"
+      }
+     }
+    ],
+    "rows": [
+     {
+      "step": "Trigger",
+      "text": "New lead from website form",
+      "time": "09:14:02",
+      "status": "ok"
+     },
+     {
+      "step": "Enrich",
+      "text": "Company, role, and tech stack added",
+      "time": "09:14:03",
+      "status": "ok"
+     },
+     {
+      "step": "AI score",
+      "text": "Fit scored 86 / 100",
+      "time": "09:14:05",
+      "status": "ok"
+     },
+     {
+      "step": "Approval",
+      "text": "Waiting for rep approval",
+      "time": "09:14:05",
+      "status": "wait"
+     },
+     {
+      "step": "Approval",
+      "text": "Approved by the account owner",
+      "time": "09:16:41",
+      "status": "ok"
+     },
+     {
+      "step": "Retry",
+      "text": "Data provider rate limit, retried",
+      "time": "09:16:42",
+      "status": "warn"
+     },
+     {
+      "step": "Send",
+      "text": "Email and WhatsApp steps started",
+      "time": "09:17:13",
+      "status": "ok"
+     },
+     {
+      "step": "CRM",
+      "text": "Deal created and owner assigned",
+      "time": "09:17:14",
+      "status": "ok"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Run log: summary",
+   "repeater": {
+    "id": "r4",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Label",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Text",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "8",
+      "f2": "steps"
+     },
+     {
+      "f1": "1",
+      "f2": "approval"
+     },
+     {
+      "f1": "1",
+      "f2": "auto retry"
+     },
+     {
+      "f1": "0",
+      "f2": "errors"
+     }
+    ]
+   }
+  }
+ ]
+}

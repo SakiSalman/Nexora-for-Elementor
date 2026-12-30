@@ -25,7 +25,7 @@ if ( ! is_array( $settings ) ) {
 	$settings = [];
 }
 // Template presets: the design copy of a service page, compiled from its design (see includes/ph-tpl.php).
-if ( isset( $settings['faq_template'] ) && in_array( $settings['faq_template'], [ 'em', 'at', 'hs' ], true ) ) {
+if ( isset( $settings['faq_template'] ) && in_array( $settings['faq_template'], [ 'em', 'at', 'hs', 'gt', 'fn', 'aw' ], true ) ) {
 	require_once NEXORA_ELE_PATH . 'includes/ph-tpl.php';
 	nexora_ph_tpl_render( 'faq', 'ph-faq', (string) $settings['faq_template'], $uid, $settings );
 	return;

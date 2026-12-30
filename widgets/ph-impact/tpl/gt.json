@@ -1,0 +1,733 @@
+{
+ "key": "gt",
+ "wrap": "gtp",
+ "design": "gt",
+ "sections": [
+  {
+   "label": "Content",
+   "fields": [
+    {
+     "id": "f1",
+     "label": "Eyebrow",
+     "type": "text",
+     "default": "GTM Decision Framework"
+    },
+    {
+     "id": "f2",
+     "label": "Heading",
+     "type": "text",
+     "default": "The GTM decisions that"
+    },
+    {
+     "id": "f3",
+     "label": "Highlight",
+     "type": "text",
+     "default": "improve pipeline performance"
+    },
+    {
+     "id": "f4",
+     "label": "Description",
+     "type": "textarea",
+     "default": "A good go-to-market strategy is a series of clear decisions. These are the five we make with every client, based on real sales data, not guesswork."
+    }
+   ]
+  },
+  {
+   "label": "List · Market Proof",
+   "repeater": {
+    "id": "r1",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "v0",
+      "label": "Style 1",
+      "type": "hidden"
+     },
+     {
+      "id": "v1",
+      "label": "Style 2",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Market Proof",
+      "v0": "emt1",
+      "v1": "et-tb t1"
+     },
+     {
+      "f1": "Signal Quality",
+      "v0": "emt2",
+      "v1": "et-tb t2"
+     },
+     {
+      "f1": "Deal Friction",
+      "v0": "emt3",
+      "v1": "et-tb t3"
+     },
+     {
+      "f1": "Scale Rules",
+      "v0": "emt4",
+      "v1": "et-tb t4"
+     },
+     {
+      "f1": "Pipeline Insights",
+      "v0": "emt5",
+      "v1": "et-tb t5"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Validate demand before scaling",
+   "fields": [
+    {
+     "id": "f5",
+     "label": "Text · 01 · Market Proof",
+     "type": "text",
+     "default": "01 · Market Proof"
+    },
+    {
+     "id": "f6",
+     "label": "Title · Validate demand before sca…",
+     "type": "text",
+     "default": "Validate demand before scaling"
+    },
+    {
+     "id": "f7",
+     "label": "Text 2 · Market interest does not a…",
+     "type": "textarea",
+     "default": "Market interest does not always mean real demand. We analyze deal quality, objections, and conversion patterns before you invest more into a segment."
+    },
+    {
+     "id": "f8",
+     "label": "Text 3 · Segment proof",
+     "type": "text",
+     "default": "Segment proof"
+    },
+    {
+     "id": "f9",
+     "label": "Label · Demand validated",
+     "type": "text",
+     "default": "Demand validated"
+    },
+    {
+     "id": "f10",
+     "label": "Text 4 · Before you scale",
+     "type": "text",
+     "default": "Before you scale"
+    }
+   ]
+  },
+  {
+   "label": "Validate demand before scaling · items 1",
+   "repeater": {
+    "id": "r2",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Item",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Review won and lost deals to find market patterns"
+     },
+     {
+      "f1": "Check if your ICP matches accounts creating opportunities"
+     },
+     {
+      "f1": "Find whether weak results come from messaging or market fit"
+     },
+     {
+      "f1": "Use customer objections to improve positioning"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Validate demand before scaling · items 2",
+   "repeater": {
+    "id": "r3",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Label",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text 2",
+      "type": "text"
+     },
+     {
+      "id": "v27",
+      "label": "Style 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "SaaS, 50 to 200 staff",
+      "f2": "14 won deals",
+      "f3": "Proven",
+      "v27": "g"
+     },
+     {
+      "f1": "FinTech",
+      "f2": "6 won deals",
+      "f3": "Testing",
+      "v27": "o"
+     },
+     {
+      "f1": "Agencies",
+      "f2": "1 won deal",
+      "f3": "Pause",
+      "v27": "r"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Prioritize signals that create pipeline",
+   "fields": [
+    {
+     "id": "f11",
+     "label": "Text 5 · 02 · Signal Quality",
+     "type": "text",
+     "default": "02 · Signal Quality"
+    },
+    {
+     "id": "f12",
+     "label": "Title 2 · Prioritize signals that cr…",
+     "type": "text",
+     "default": "Prioritize signals that create pipeline"
+    },
+    {
+     "id": "f13",
+     "label": "Text 6 · Not every engagement signa…",
+     "type": "textarea",
+     "default": "Not every engagement signal shows real opportunity. We find which triggers match account fit, timing, and sales potential before your team acts."
+    },
+    {
+     "id": "f14",
+     "label": "Text 7 · Signal value",
+     "type": "text",
+     "default": "Signal value"
+    },
+    {
+     "id": "f15",
+     "label": "Icon (f15)",
+     "type": "icon",
+     "default": "zap"
+    },
+    {
+     "id": "f16",
+     "label": "Label 2 · Signals ranked",
+     "type": "text",
+     "default": "Signals ranked"
+    },
+    {
+     "id": "f17",
+     "label": "Text 8 · By pipeline created",
+     "type": "text",
+     "default": "By pipeline created"
+    }
+   ]
+  },
+  {
+   "label": "Prioritize signals that create pipeline · items 1",
+   "repeater": {
+    "id": "r4",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Item",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Find signals linked to qualified sales conversations"
+     },
+     {
+      "f1": "Remove signals that create activity without opportunities"
+     },
+     {
+      "f1": "Filter outdated signals before they shape targeting"
+     },
+     {
+      "f1": "Combine company fit and timing to find better opportunities"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Prioritize signals that create pipeline · items 2",
+   "repeater": {
+    "id": "r5",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Label",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text 2",
+      "type": "text"
+     },
+     {
+      "id": "v17",
+      "label": "Icon markup 1",
+      "type": "hidden"
+     },
+     {
+      "id": "v27",
+      "label": "Style 2",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "New funding round",
+      "f2": "Fit plus timing",
+      "f3": "High",
+      "v17": "<path d=\"M2 12h3l3-8 4 16 3-8h7\"></path>",
+      "v27": "g"
+     },
+     {
+      "f1": "Hiring sales reps",
+      "f2": "Fit plus timing",
+      "f3": "High",
+      "v17": "<circle cx=\"9\" cy=\"8\" r=\"3.5\"></circle><path d=\"M2.5 20a6.5 6.5 0 0 1 13 0\"></path><path d=\"M16 4.5a3.5 3.5 0 0 1 0 7M21.5 20a6.5 6.5 0 0 0-4-6\"></path>",
+      "v27": "g"
+     },
+     {
+      "f1": "Pricing page visit",
+      "f2": "Timing only",
+      "f3": "Medium",
+      "v17": "<circle cx=\"11\" cy=\"11\" r=\"7\"></circle><path d=\"M21 21l-4.3-4.3\"></path>",
+      "v27": "o"
+     },
+     {
+      "f1": "Post like",
+      "f2": "Weak signal",
+      "f3": "Low",
+      "v17": "<path d=\"M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z\"></path>",
+      "v27": "r"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Find where opportunities slow down",
+   "fields": [
+    {
+     "id": "f18",
+     "label": "Text 9 · 03 · Deal Friction",
+     "type": "text",
+     "default": "03 · Deal Friction"
+    },
+    {
+     "id": "f19",
+     "label": "Title 3 · Find where opportunities s…",
+     "type": "text",
+     "default": "Find where opportunities slow down"
+    },
+    {
+     "id": "f20",
+     "label": "Text 10 · A positive response does n…",
+     "type": "textarea",
+     "default": "A positive response does not always become an opportunity. We find where prospects drop off across qualification, follow-up, and sales handoffs."
+    },
+    {
+     "id": "f21",
+     "label": "Text 11 · Stage drop-off",
+     "type": "text",
+     "default": "Stage drop-off"
+    },
+    {
+     "id": "f22",
+     "label": "Icon (f22)",
+     "type": "icon",
+     "default": "search"
+    },
+    {
+     "id": "f23",
+     "label": "Label 3 · Bottleneck found",
+     "type": "text",
+     "default": "Bottleneck found"
+    },
+    {
+     "id": "f24",
+     "label": "Text 12 · Meeting to proposal",
+     "type": "text",
+     "default": "Meeting to proposal"
+    }
+   ]
+  },
+  {
+   "label": "Find where opportunities slow down · items 1",
+   "repeater": {
+    "id": "r6",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Item",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Track where prospects stop moving after first interest"
+     },
+     {
+      "f1": "Analyze lost deals to find repeated objections"
+     },
+     {
+      "f1": "Find delays between sales stages and handoffs"
+     },
+     {
+      "f1": "Separate targeting problems from sales process issues"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Find where opportunities slow down · items 2",
+   "repeater": {
+    "id": "r7",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Label",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text 2",
+      "type": "text"
+     },
+     {
+      "id": "v17",
+      "label": "Icon markup 1",
+      "type": "hidden"
+     },
+     {
+      "id": "v27",
+      "label": "Style 2",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Reply to meeting",
+      "f2": "62% move on",
+      "f3": "Healthy",
+      "v17": "<path d=\"M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z\"></path>",
+      "v27": "g"
+     },
+     {
+      "f1": "Meeting to proposal",
+      "f2": "28% move on",
+      "f3": "Friction",
+      "v17": "<rect x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"2\"></rect><path d=\"M3 10h18M8 3v4M16 3v4\"></path>",
+      "v27": "r"
+     },
+     {
+      "f1": "Proposal to won",
+      "f2": "41% move on",
+      "f3": "Healthy",
+      "v17": "<path d=\"M4 22V4M4 4h13l-2 4 2 4H4\"></path>",
+      "v27": "g"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Know when your GTM is ready to scale",
+   "fields": [
+    {
+     "id": "f25",
+     "label": "Text 13 · 04 · Scale Rules",
+     "type": "text",
+     "default": "04 · Scale Rules"
+    },
+    {
+     "id": "f26",
+     "label": "Title 4 · Know when your GTM is read…",
+     "type": "text",
+     "default": "Know when your GTM is ready to scale"
+    },
+    {
+     "id": "f27",
+     "label": "Text 14 · Increasing volume before f…",
+     "type": "textarea",
+     "default": "Increasing volume before fixing the process can reduce results. We define the conditions needed before you expand targeting, outreach, or sales activity."
+    },
+    {
+     "id": "f28",
+     "label": "Text 15 · Scale check",
+     "type": "text",
+     "default": "Scale check"
+    },
+    {
+     "id": "f29",
+     "label": "Label 4 · Ready to scale",
+     "type": "text",
+     "default": "Ready to scale"
+    },
+    {
+     "id": "f30",
+     "label": "Text 16 · 3 of 4 rules met",
+     "type": "text",
+     "default": "3 of 4 rules met"
+    }
+   ]
+  },
+  {
+   "label": "Know when your GTM is ready to scale · items 1",
+   "repeater": {
+    "id": "r8",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Item",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Review conversion rates before increasing volume"
+     },
+     {
+      "f1": "Pause segments that create activity but few opportunities"
+     },
+     {
+      "f1": "Update targeting when a segment starts to decline"
+     },
+     {
+      "f1": "Scale channels only when your team can support demand"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Know when your GTM is ready to scale · items 2",
+   "repeater": {
+    "id": "r9",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Label",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text 2",
+      "type": "text"
+     },
+     {
+      "id": "v17",
+      "label": "Icon markup 1",
+      "type": "hidden"
+     },
+     {
+      "id": "v27",
+      "label": "Style 2",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Reply rate above 5%",
+      "f2": "Now 6.8%",
+      "f3": "Pass",
+      "v17": "<path d=\"M3 3v18h18\"></path><path d=\"M7 15l4-4 3 3 6-6\"></path>",
+      "v27": "g"
+     },
+     {
+      "f1": "Meeting rate above 1%",
+      "f2": "Now 1.4%",
+      "f3": "Pass",
+      "v17": "<rect x=\"3\" y=\"5\" width=\"18\" height=\"16\" rx=\"2\"></rect><path d=\"M3 10h18M8 3v4M16 3v4\"></path>",
+      "v27": "g"
+     },
+     {
+      "f1": "Sales capacity",
+      "f2": "2 reps free",
+      "f3": "Pass",
+      "v17": "<circle cx=\"9\" cy=\"8\" r=\"3.5\"></circle><path d=\"M2.5 20a6.5 6.5 0 0 1 13 0\"></path><path d=\"M16 4.5a3.5 3.5 0 0 1 0 7M21.5 20a6.5 6.5 0 0 0-4-6\"></path>",
+      "v27": "g"
+     },
+     {
+      "f1": "New segment tested",
+      "f2": "In progress",
+      "f3": "Wait",
+      "v17": "<circle cx=\"12\" cy=\"12\" r=\"9\"></circle><circle cx=\"12\" cy=\"12\" r=\"5\"></circle><circle cx=\"12\" cy=\"12\" r=\"1\"></circle>",
+      "v27": "o"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Improve your GTM with pipeline data",
+   "fields": [
+    {
+     "id": "f31",
+     "label": "Text 17 · 05 · Pipeline Insights",
+     "type": "text",
+     "default": "05 · Pipeline Insights"
+    },
+    {
+     "id": "f32",
+     "label": "Title 5 · Improve your GTM with pipe…",
+     "type": "text",
+     "default": "Improve your GTM with pipeline data"
+    },
+    {
+     "id": "f33",
+     "label": "Text 18 · Your GTM strategy should i…",
+     "type": "textarea",
+     "default": "Your GTM strategy should improve with every sales cycle. We use pipeline outcomes to refine targeting, messaging, channels, and execution."
+    },
+    {
+     "id": "f34",
+     "label": "Text 19 · Pipeline by segment",
+     "type": "text",
+     "default": "Pipeline by segment"
+    },
+    {
+     "id": "f35",
+     "label": "Icon (f35)",
+     "type": "icon",
+     "default": "trending-up"
+    },
+    {
+     "id": "f36",
+     "label": "Label 5 · Smarter every month",
+     "type": "text",
+     "default": "Smarter every month"
+    },
+    {
+     "id": "f37",
+     "label": "Text 20 · Data-led decisions",
+     "type": "text",
+     "default": "Data-led decisions"
+    }
+   ]
+  },
+  {
+   "label": "Improve your GTM with pipeline data · items 1",
+   "repeater": {
+    "id": "r10",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Item",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Review opportunity results to improve targeting"
+     },
+     {
+      "f1": "Use lost deal reasons to adjust messaging"
+     },
+     {
+      "f1": "Compare segments by qualified opportunities created"
+     },
+     {
+      "f1": "Update GTM decisions using real sales performance"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Improve your GTM with pipeline data · items 2",
+   "repeater": {
+    "id": "r11",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Label",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text 2",
+      "type": "text"
+     },
+     {
+      "id": "v27",
+      "label": "Style 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "SaaS, 50 to 200 staff",
+      "f2": "$310K pipeline",
+      "f3": "Grow",
+      "v27": "g"
+     },
+     {
+      "f1": "FinTech",
+      "f2": "$120K pipeline",
+      "f3": "Test",
+      "v27": "o"
+     },
+     {
+      "f1": "Agencies",
+      "f2": "$15K pipeline",
+      "f3": "Cut",
+      "v27": "r"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,275 @@
+{
+ "key": "aw",
+ "wrap": "",
+ "design": "aw",
+ "sections": [
+  {
+   "label": "Header",
+   "fields": [
+    {
+     "id": "f1",
+     "label": "Eyebrow",
+     "type": "text",
+     "default": "Workflow Library"
+    },
+    {
+     "id": "f2",
+     "label": "Heading",
+     "type": "text",
+     "default": "AI automation workflows"
+    },
+    {
+     "id": "f3",
+     "label": "Highlight",
+     "type": "text",
+     "default": "we build for B2B teams"
+    },
+    {
+     "id": "f4",
+     "label": "Description",
+     "type": "textarea",
+     "default": "Real examples of AI workflow automation for sales and marketing. Each one starts with a trigger, runs across your tools, and ends with a result your team can see."
+    }
+   ]
+  },
+  {
+   "label": "Workflow cards",
+   "repeater": {
+    "id": "r1",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "title",
+      "label": "Title",
+      "type": "text"
+     },
+     {
+      "id": "icon",
+      "label": "Trigger icon",
+      "type": "icon"
+     },
+     {
+      "id": "when_label",
+      "label": "Trigger label",
+      "type": "text"
+     },
+     {
+      "id": "trigger",
+      "label": "Trigger",
+      "type": "text"
+     },
+     {
+      "id": "img1",
+      "label": "Tool 1 logo",
+      "type": "image"
+     },
+     {
+      "id": "alt1",
+      "label": "Tool 1 name",
+      "type": "text"
+     },
+     {
+      "id": "img2",
+      "label": "Tool 2 logo",
+      "type": "image"
+     },
+     {
+      "id": "alt2",
+      "label": "Tool 2 name",
+      "type": "text"
+     },
+     {
+      "id": "img3",
+      "label": "Tool 3 logo",
+      "type": "image"
+     },
+     {
+      "id": "alt3",
+      "label": "Tool 3 name",
+      "type": "text"
+     },
+     {
+      "id": "img4",
+      "label": "Tool 4 logo (optional)",
+      "type": "image"
+     },
+     {
+      "id": "alt4",
+      "label": "Tool 4 name",
+      "type": "text"
+     },
+     {
+      "id": "text",
+      "label": "Description",
+      "type": "textarea"
+     },
+     {
+      "id": "result_icon",
+      "label": "Result icon",
+      "type": "icon"
+     },
+     {
+      "id": "result",
+      "label": "Result",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "icon": "pulse",
+      "when_label": "When",
+      "trigger": "Form submitted",
+      "img1": "assets/tool-abm-hubspot.png",
+      "alt1": "HubSpot",
+      "img2": "assets/tool-icon-ob-02.png",
+      "alt2": "Clay",
+      "img3": "assets/tool-cm-claude.png",
+      "alt3": "Claude",
+      "img4": "assets/tool-cm-slack.png",
+      "alt4": "Slack",
+      "title": "Inbound lead enrichment and routing",
+      "text": "Every inbound lead is enriched, scored for fit by AI, and routed to the right rep in Slack within minutes.",
+      "result_icon": "check",
+      "result": "Faster speed to lead"
+     },
+     {
+      "icon": "pulse",
+      "when_label": "When",
+      "trigger": "Job change or funding news",
+      "img1": "assets/tool-abm-apify.png",
+      "alt1": "Apify",
+      "img2": "assets/tool-icon-ob-02.png",
+      "alt2": "Clay",
+      "img3": "assets/tool-cm-chatgpt.png",
+      "alt3": "ChatGPT",
+      "img4": "assets/tool-abm-lemlist.png",
+      "alt4": "lemlist",
+      "title": "Signal-based outbound",
+      "text": "Buying signals start a sequence with an AI-written opening line that references the exact trigger.",
+      "result_icon": "check",
+      "result": "Outreach timed to real intent"
+     },
+     {
+      "icon": "pulse",
+      "when_label": "When",
+      "trigger": "New ICP search",
+      "img1": "assets/tool-abm-apify.png",
+      "alt1": "Apify",
+      "img2": "assets/24c17dde4b7a90282ae948f1152c1f55.png",
+      "alt2": "RapidAPI",
+      "img3": "assets/tool-icon-ob-02.png",
+      "alt3": "Clay",
+      "img4": "assets/tool-cm-google-sheets.png",
+      "alt4": "Google Sheets",
+      "title": "Web and LinkedIn data scraping",
+      "text": "Scrape directories, LinkedIn searches, and websites, then clean, dedupe, and verify contacts automatically.",
+      "result_icon": "check",
+      "result": "Fresh lists without manual research"
+     },
+     {
+      "icon": "pulse",
+      "when_label": "When",
+      "trigger": "New email or LinkedIn reply",
+      "img1": "assets/tool-icon-ob-01.png",
+      "alt1": "Instantly",
+      "img2": "assets/tool-cm-claude.png",
+      "alt2": "Claude",
+      "img3": "assets/tool-abm-hubspot.png",
+      "alt3": "HubSpot",
+      "img4": "assets/tool-cm-slack.png",
+      "alt4": "Slack",
+      "title": "AI reply classification",
+      "text": "AI reads every reply, tags intent, updates the CRM, and alerts the owner when a prospect is interested.",
+      "result_icon": "check",
+      "result": "No missed replies"
+     },
+     {
+      "icon": "pulse",
+      "when_label": "When",
+      "trigger": "Meeting booked",
+      "img1": "assets/tool-abm-hubspot.png",
+      "alt1": "HubSpot",
+      "img2": "assets/tool-cm-perplexity.png",
+      "alt2": "Perplexity",
+      "img3": "assets/tool-cm-claude.png",
+      "alt3": "Claude",
+      "img4": "assets/tool-cm-slack.png",
+      "alt4": "Slack",
+      "title": "Meeting prep briefs",
+      "text": "An AI agent researches the account and attendees, then sends a one-page brief to the rep before the call.",
+      "result_icon": "check",
+      "result": "Reps prepared in minutes"
+     },
+     {
+      "icon": "pulse",
+      "when_label": "When",
+      "trigger": "New contact added",
+      "img1": "assets/tool-icon-ob-02.png",
+      "alt1": "Clay",
+      "img2": "assets/tool-abm-prospeo.png",
+      "alt2": "Prospeo",
+      "img3": "assets/tool-abm-icypeas.png",
+      "alt3": "Icypeas",
+      "img4": "assets/tool-abm-apollo.png",
+      "alt4": "Apollo",
+      "title": "Waterfall email enrichment",
+      "text": "Contacts run through several data providers in order until a verified email is found, so bounce rates stay low.",
+      "result_icon": "check",
+      "result": "Higher deliverability"
+     },
+     {
+      "icon": "pulse",
+      "when_label": "When",
+      "trigger": "Account added to a list",
+      "img1": "assets/e8e7bf99855c26223543ba3094d74714.png",
+      "alt1": "Firecrawl",
+      "img2": "assets/tool-cm-claude.png",
+      "alt2": "Claude",
+      "img3": "assets/tool-cm-notion.png",
+      "alt3": "Notion",
+      "img4": "",
+      "alt4": "",
+      "title": "Website research agent",
+      "text": "The agent crawls the prospect’s site and content, then writes an account summary with pains and angles.",
+      "result_icon": "check",
+      "result": "Deeper personalization"
+     },
+     {
+      "icon": "pulse",
+      "when_label": "When",
+      "trigger": "Every night",
+      "img1": "assets/tool-abm-attio.png",
+      "alt1": "Attio",
+      "img2": "assets/a2e32b800cfca433e2e2771834002bc0.png",
+      "alt2": "Make",
+      "img3": "assets/tool-cm-chatgpt.png",
+      "alt3": "ChatGPT",
+      "img4": "",
+      "alt4": "",
+      "title": "CRM hygiene on autopilot",
+      "text": "Duplicates are merged, missing fields filled, and job titles and industries standardized without anyone touching the CRM.",
+      "result_icon": "check",
+      "result": "Data your team trusts"
+     },
+     {
+      "icon": "pulse",
+      "when_label": "When",
+      "trigger": "No reply after 3 emails",
+      "img1": "assets/tool-icon-ob-01.png",
+      "alt1": "Instantly",
+      "img2": "assets/tool-cm-claude.png",
+      "alt2": "Claude",
+      "img3": "assets/af96fcf18e16c1a0250f22b02705fe94.png",
+      "alt3": "Twilio",
+      "img4": "assets/9a7bec969b620c391ca7751b2cfe5976.png",
+      "alt4": "WhatsApp",
+      "title": "Multichannel follow-up",
+      "text": "AI picks the next best channel, then follows up by SMS, WhatsApp, or a call task for the rep, with context from every touch.",
+      "result_icon": "check",
+      "result": "More conversations from one list"
+     }
+    ]
+   }
+  }
+ ]
+}

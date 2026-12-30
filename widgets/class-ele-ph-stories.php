@@ -62,7 +62,11 @@ if ( ! class_exists( 'Nexora_PH_Stories_Widget', false ) ) {
 				return [];
 			}
 
-			return [ 'nexora-ph-fonts', 'nexora-ph-shared', 'nexora-ph-stories', 'nexora-ph-svc' ];
+			if ( ! function_exists( 'nexora_ph_tpl_style_depends' ) ) {
+				require_once NEXORA_ELE_PATH . 'includes/ph-tpl.php';
+			}
+
+			return nexora_ph_tpl_style_depends( $this, 'stories_crm_design', [ 'nexora-ph-fonts', 'nexora-ph-shared', 'nexora-ph-stories', 'nexora-ph-svc', 'nexora-ph-svc-gt', 'nexora-ph-svc-aw' ] );
 		}
 
 		/**

@@ -37,6 +37,49 @@
 		if (!tabEls.length) return
 		var cur = 0
 		var opts = signal ? { signal: signal } : false
+
+		/* Tab strip that scrolls sideways on small screens: arrows show that there is more, and the selected tab is kept in the middle. */
+		var strip = tabEls[0].parentElement
+		var nav = null
+		var prevBtn = null
+		var nextBtn = null
+		if (strip && strip.classList.contains("ob-tabs") && strip.parentNode) {
+			var chev = function (d) {
+				return '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="' + d + '"/></svg>'
+			}
+			nav = document.createElement("div")
+			nav.className = "ob-tabs-nav"
+			prevBtn = document.createElement("button")
+			prevBtn.type = "button"
+			prevBtn.className = "ob-tabs-arrow is-prev"
+			prevBtn.setAttribute("aria-label", "Previous tab")
+			prevBtn.innerHTML = chev("M15 5l-7 7 7 7")
+			nextBtn = document.createElement("button")
+			nextBtn.type = "button"
+			nextBtn.className = "ob-tabs-arrow is-next"
+			nextBtn.setAttribute("aria-label", "Next tab")
+			nextBtn.innerHTML = chev("M9 5l7 7-7 7")
+			strip.parentNode.insertBefore(nav, strip)
+			nav.appendChild(prevBtn)
+			nav.appendChild(strip)
+			nav.appendChild(nextBtn)
+		}
+		var syncNav = function () {
+			if (!nav) return
+			var over = strip.scrollWidth - strip.clientWidth > 1
+			nav.classList.toggle("has-scroll", over)
+			prevBtn.disabled = cur <= 0
+			nextBtn.disabled = cur >= tabEls.length - 1
+		}
+		var centerTab = function (t) {
+			if (!nav || strip.scrollWidth - strip.clientWidth <= 1) return
+			var sr = strip.getBoundingClientRect()
+			var tr = t.getBoundingClientRect()
+			var left = tr.left - sr.left + strip.scrollLeft - (strip.clientWidth - tr.width) / 2
+			var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches
+			if (typeof strip.scrollTo === "function") strip.scrollTo({ left: Math.max(left, 0), behavior: reduce ? "auto" : "smooth" })
+			else strip.scrollLeft = Math.max(left, 0)
+		}
 		var go = function (i, byUser) {
 			cur = i
 			tabEls.forEach(function (t, j) {
@@ -48,6 +91,13 @@
 				p.classList.toggle('on', j === i)
 			})
 			if (byUser) box.classList.remove('auto')
+			syncNav()
+			centerTab(tabEls[i])
+		}
+		if (nav) {
+			prevBtn.addEventListener("click", function () { if (cur > 0) go(cur - 1, true) }, opts)
+			nextBtn.addEventListener("click", function () { if (cur < tabEls.length - 1) go(cur + 1, true) }, opts)
+			window.addEventListener("resize", syncNav, signal ? { passive: true, signal: signal } : { passive: true })
 		}
 		tabEls.forEach(function (t, i) {
 			t.setAttribute('role', 'tab')
@@ -92,6 +142,23 @@
 		if (!steps.length) return
 		var panel = sec.querySelector('.cs-panel')
 		var tabs = Array.prototype.slice.call(sec.querySelectorAll('.cs-bar span'))
+		/* Phone: the sticky panel would fill most of the screen and hide the text, so each step carries its own copy of its illustration instead. */
+		var mq = window.matchMedia ? window.matchMedia("(max-width: 760px)") : null
+		var inline = function () {
+			if (!mq || !mq.matches) return
+			steps.forEach(function (s, i) {
+				if (s.querySelector(".cs-m")) return
+				var sc = sec.querySelector(".cs-stage .cz" + (i + 1))
+				if (!sc) return
+				var m = document.createElement("div")
+				m.className = "cs-m"
+				m.setAttribute("aria-hidden", "true")
+				m.appendChild(sc.cloneNode(true))
+				s.appendChild(m)
+			})
+		}
+		inline()
+		if (mq && mq.addEventListener) mq.addEventListener("change", inline, signal ? { signal: signal } : false)
 		var raf = 0
 		var upd = function () {
 			raf = 0

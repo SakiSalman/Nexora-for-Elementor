@@ -1,0 +1,328 @@
+{
+ "key": "aw",
+ "wrap": "",
+ "design": "aw",
+ "sections": [
+  {
+   "label": "Header and audit card",
+   "fields": [
+    {
+     "id": "f1",
+     "label": "Eyebrow",
+     "type": "text",
+     "default": "The Problem"
+    },
+    {
+     "id": "f2",
+     "label": "Heading",
+     "type": "text",
+     "default": "Disconnected workflows create"
+    },
+    {
+     "id": "f3",
+     "label": "Highlight",
+     "type": "text",
+     "default": "gaps in your GTM operations"
+    },
+    {
+     "id": "f4",
+     "label": "Description",
+     "type": "textarea",
+     "default": "Manual updates, missed follow-ups, scattered data, and repetitive tasks slow your team down. Without connected workflows, scaling your GTM process gets harder every month."
+    },
+    {
+     "id": "f5",
+     "label": "Text · Example weekly time audit",
+     "type": "text",
+     "default": "Example weekly time audit"
+    },
+    {
+     "id": "f6",
+     "label": "Text 2 · Sales team · 1 week",
+     "type": "text",
+     "default": "Sales team · 1 week"
+    },
+    {
+     "id": "f7",
+     "label": "Label · 70%",
+     "type": "text",
+     "default": "70%"
+    },
+    {
+     "id": "f8",
+     "label": "Text 3 · of the week goes to manual…",
+     "type": "text",
+     "default": "of the week goes to manual work instead of selling"
+    },
+    {
+     "id": "f9",
+     "label": "Text 4 · Selling",
+     "type": "text",
+     "default": "Selling"
+    },
+    {
+     "id": "f10",
+     "label": "Label 2 · 30%",
+     "type": "text",
+     "default": "30%"
+    },
+    {
+     "id": "f11",
+     "label": "Text 5 · Lead research",
+     "type": "text",
+     "default": "Lead research"
+    },
+    {
+     "id": "f12",
+     "label": "Label 3 · 22%",
+     "type": "text",
+     "default": "22%"
+    },
+    {
+     "id": "f13",
+     "label": "Text 6 · CRM updates",
+     "type": "text",
+     "default": "CRM updates"
+    },
+    {
+     "id": "f14",
+     "label": "Label 4 · 18%",
+     "type": "text",
+     "default": "18%"
+    },
+    {
+     "id": "f15",
+     "label": "Text 7 · Follow-up tracking",
+     "type": "text",
+     "default": "Follow-up tracking"
+    },
+    {
+     "id": "f16",
+     "label": "Label 5 · 17%",
+     "type": "text",
+     "default": "17%"
+    },
+    {
+     "id": "f17",
+     "label": "Text 8 · Reports and admin",
+     "type": "text",
+     "default": "Reports and admin"
+    },
+    {
+     "id": "f18",
+     "label": "Label 6 · 13%",
+     "type": "text",
+     "default": "13%"
+    },
+    {
+     "id": "f19",
+     "label": "Text 9 · Channels tracked by hand",
+     "type": "text",
+     "default": "Channels tracked by hand"
+    },
+    {
+     "id": "f20",
+     "label": "Text 10 · No shared view",
+     "type": "text",
+     "default": "No shared view"
+    },
+    {
+     "id": "f21",
+     "label": "Icon (f21)",
+     "type": "icon",
+     "default": "mail"
+    },
+    {
+     "id": "f22",
+     "label": "Label 7 · Email",
+     "type": "text",
+     "default": "Email"
+    },
+    {
+     "id": "f23",
+     "label": "Icon (f23)",
+     "type": "icon",
+     "default": "x-mark"
+    },
+    {
+     "id": "f24",
+     "label": "Icon (f24)",
+     "type": "icon",
+     "default": "linkedin"
+    },
+    {
+     "id": "f25",
+     "label": "Label 8 · LinkedIn",
+     "type": "text",
+     "default": "LinkedIn"
+    },
+    {
+     "id": "f26",
+     "label": "Icon (f26)",
+     "type": "icon",
+     "default": "x-mark"
+    },
+    {
+     "id": "f27",
+     "label": "Icon (f27)",
+     "type": "icon",
+     "default": "chat"
+    },
+    {
+     "id": "f28",
+     "label": "Label 9 · SMS",
+     "type": "text",
+     "default": "SMS"
+    },
+    {
+     "id": "f29",
+     "label": "Icon (f29)",
+     "type": "icon",
+     "default": "x-mark"
+    },
+    {
+     "id": "f30",
+     "label": "Icon (f30)",
+     "type": "icon",
+     "default": "whatsapp"
+    },
+    {
+     "id": "f31",
+     "label": "Label 10 · WhatsApp",
+     "type": "text",
+     "default": "WhatsApp"
+    },
+    {
+     "id": "f32",
+     "label": "Icon (f32)",
+     "type": "icon",
+     "default": "x-mark"
+    },
+    {
+     "id": "f33",
+     "label": "Icon (f33)",
+     "type": "icon",
+     "default": "phone"
+    },
+    {
+     "id": "f34",
+     "label": "Label 11 · Calls",
+     "type": "text",
+     "default": "Calls"
+    },
+    {
+     "id": "f35",
+     "label": "Icon (f35)",
+     "type": "icon",
+     "default": "x-mark"
+    },
+    {
+     "id": "f36",
+     "label": "Icon (f36)",
+     "type": "icon",
+     "default": "card"
+    },
+    {
+     "id": "f37",
+     "label": "Label 12 · CRM",
+     "type": "text",
+     "default": "CRM"
+    },
+    {
+     "id": "f38",
+     "label": "Icon (f38)",
+     "type": "icon",
+     "default": "x-mark"
+    },
+    {
+     "id": "f39",
+     "label": "Icon (f39)",
+     "type": "icon",
+     "default": "hashtag"
+    },
+    {
+     "id": "f40",
+     "label": "Label 13 · Slack",
+     "type": "text",
+     "default": "Slack"
+    },
+    {
+     "id": "f41",
+     "label": "Icon (f41)",
+     "type": "icon",
+     "default": "x-mark"
+    },
+    {
+     "id": "f42",
+     "label": "Icon (f42)",
+     "type": "icon",
+     "default": "table"
+    },
+    {
+     "id": "f43",
+     "label": "Label 14 · Sheets",
+     "type": "text",
+     "default": "Sheets"
+    },
+    {
+     "id": "f44",
+     "label": "Icon (f44)",
+     "type": "icon",
+     "default": "x-mark"
+    },
+    {
+     "id": "f45",
+     "label": "Text 11 · Every channel that is not …",
+     "type": "text",
+     "default": "Every channel that is not connected becomes manual work for your team."
+    }
+   ]
+  },
+  {
+   "label": "Problem cards",
+   "repeater": {
+    "id": "r1",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Title",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text 2",
+      "type": "textarea"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "01",
+      "f2": "Manual updates eat your team’s time",
+      "f3": "Your team keeps updating CRM records, lead stages, tasks, and activity by hand. Admin work takes focus away from selling."
+     },
+     {
+      "f1": "02",
+      "f2": "Follow-ups get lost across channels",
+      "f3": "Email replies, LinkedIn messages, SMS, WhatsApp chats, and call notes all need manual tracking. Without connected workflows, key follow-ups slip."
+     },
+     {
+      "f1": "03",
+      "f2": "Your data stays scattered across systems",
+      "f3": "Prospect details, outreach activity, and CRM records sit in different platforms. Your team loses visibility and joins the dots by hand."
+     },
+     {
+      "f1": "04",
+      "f2": "Repetitive tasks limit your growth",
+      "f3": "As pipeline grows, so do research, updates, follow-ups, and internal tasks. Without automation, operations get harder to manage."
+     }
+    ]
+   }
+  }
+ ]
+}

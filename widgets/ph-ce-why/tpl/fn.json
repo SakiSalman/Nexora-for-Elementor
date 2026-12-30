@@ -1,0 +1,86 @@
+{
+ "key": "fn",
+ "wrap": "gtp",
+ "design": "gt",
+ "sections": [
+  {
+   "label": "Content",
+   "fields": [
+    {
+     "id": "f1",
+     "label": "Eyebrow",
+     "type": "text",
+     "default": "Why Choose Us"
+    },
+    {
+     "id": "f2",
+     "label": "Heading",
+     "type": "text",
+     "default": "Why fintech teams choose"
+    },
+    {
+     "id": "f3",
+     "label": "Highlight",
+     "type": "text",
+     "default": "Prospects Hive for lead generation"
+    }
+   ]
+  },
+  {
+   "label": "List · Built for Fintech Sales",
+   "repeater": {
+    "id": "r1",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Title",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Text",
+      "type": "textarea"
+     },
+     {
+      "id": "v17",
+      "label": "Icon markup 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Built for Fintech Sales",
+      "f2": "Fintech deals often take time and involve several people. We shape each campaign around your product, market, and sales process.",
+      "v17": "<circle cx=\"12\" cy=\"12\" r=\"9\"></circle><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"></path>"
+     },
+     {
+      "f1": "Focused on Real Timing",
+      "f2": "Not every good-fit account is ready now. We use relevant signals to find prospects with a stronger reason to engage.",
+      "v17": "<path d=\"M5 15c-1.5 1.5-2 5-2 5s3.5-.5 5-2\"></path><path d=\"M9 15l-3-3c1-4 4-8 10-9 0 6-5 9-9 10z\"></path><circle cx=\"15\" cy=\"9\" r=\"1.5\"></circle>"
+     },
+     {
+      "f1": "Messaging by Role",
+      "f2": "Different roles care about different issues. We adjust messaging for finance, product, risk, tech, or compliance teams.",
+      "v17": "<circle cx=\"9\" cy=\"8\" r=\"3.5\"></circle><path d=\"M2.5 20a6.5 6.5 0 0 1 13 0\"></path><path d=\"M16 4.5a3.5 3.5 0 0 1 0 7M21.5 20a6.5 6.5 0 0 0-4-6\"></path>"
+     },
+     {
+      "f1": "Careful With Claims",
+      "f2": "Fintech outreach needs accurate wording. We use approved product claims and avoid statements that could weaken trust with prospects.",
+      "v17": "<path d=\"M4 22V4M4 4h13l-2 4 2 4H4\"></path>"
+     },
+     {
+      "f1": "Sales Feedback Shapes Campaigns",
+      "f2": "We review meeting quality and sales feedback to improve future outreach. Weak patterns are fixed instead of repeated.",
+      "v17": "<circle cx=\"12\" cy=\"12\" r=\"9\"></circle><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"></path>"
+     },
+     {
+      "f1": "Tools With a Clear Purpose",
+      "f2": "We use Apollo, Clay, Attio, Make.com, Lemlist, and HeyReach where each tool supports a specific campaign task.",
+      "v17": "<path d=\"M5 15c-1.5 1.5-2 5-2 5s3.5-.5 5-2\"></path><path d=\"M9 15l-3-3c1-4 4-8 10-9 0 6-5 9-9 10z\"></path><circle cx=\"15\" cy=\"9\" r=\"1.5\"></circle>"
+     }
+    ]
+   }
+  }
+ ]
+}

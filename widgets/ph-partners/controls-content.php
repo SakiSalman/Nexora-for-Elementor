@@ -218,5 +218,7 @@ if ( ! function_exists( 'nexora_ph_partners_register_content_controls' ) ) {
 			require_once NEXORA_ELE_PATH . 'includes/ph-content.php';
 		}
 		nexora_ph_register_mapped_controls( $widget, 'partners' );
+		require_once NEXORA_ELE_PATH . 'includes/ph-tpl.php';
+		nexora_ph_tpl_setup( $widget, 'ph-partners', 'partners_template', [ 'fn' => esc_html__( 'Fintech Lead Generation', 'nexora-elementor' ), 'aw' => esc_html__( 'AI Workflow Automation', 'nexora-elementor' ) ] );
 	}
 }

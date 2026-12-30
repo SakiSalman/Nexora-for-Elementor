@@ -1,0 +1,701 @@
+{
+ "key": "fn",
+ "wrap": "gtp",
+ "design": "gt",
+ "sections": [
+  {
+   "label": "Content",
+   "fields": [
+    {
+     "id": "f1",
+     "label": "Eyebrow",
+     "type": "text",
+     "default": "Execution Insight"
+    },
+    {
+     "id": "f2",
+     "label": "Heading",
+     "type": "text",
+     "default": "Strong fintech results come from"
+    },
+    {
+     "id": "f3",
+     "label": "Highlight",
+     "type": "text",
+     "default": "smarter campaign control"
+    },
+    {
+     "id": "f4",
+     "label": "Description",
+     "type": "textarea",
+     "default": "Five controls we run on every fintech campaign, from which segments deserve budget to how sales feedback shapes the next round."
+    }
+   ]
+  },
+  {
+   "label": "List · Commercial Fit",
+   "repeater": {
+    "id": "r1",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "v0",
+      "label": "Style 1",
+      "type": "hidden"
+     },
+     {
+      "id": "v1",
+      "label": "Style 2",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Commercial Fit",
+      "v0": "emt1",
+      "v1": "et-tb t1"
+     },
+     {
+      "f1": "Research QA",
+      "v0": "emt2",
+      "v1": "et-tb t2"
+     },
+     {
+      "f1": "Message Logic",
+      "v0": "emt3",
+      "v1": "et-tb t3"
+     },
+     {
+      "f1": "Attribution",
+      "v0": "emt4",
+      "v1": "et-tb t4"
+     },
+     {
+      "f1": "Sales Sync",
+      "v0": "emt5",
+      "v1": "et-tb t5"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Measure Commercial Potential",
+   "fields": [
+    {
+     "id": "f5",
+     "label": "Text · 01 · Commercial Fit",
+     "type": "text",
+     "default": "01 · Commercial Fit"
+    },
+    {
+     "id": "f6",
+     "label": "Title · Measure Commercial Potenti…",
+     "type": "text",
+     "default": "Measure Commercial Potential"
+    },
+    {
+     "id": "f7",
+     "label": "Text 2 · Historical sales data show…",
+     "type": "textarea",
+     "default": "Historical sales data shows which fintech segments deserve focus. We compare deal value, win rate, sales cycle, and client fit before launch."
+    },
+    {
+     "id": "f8",
+     "label": "Text 3 · Segment value",
+     "type": "text",
+     "default": "Segment value"
+    },
+    {
+     "id": "f9",
+     "label": "Label · Budget focused",
+     "type": "text",
+     "default": "Budget focused"
+    },
+    {
+     "id": "f10",
+     "label": "Text 4 · Where revenue is",
+     "type": "text",
+     "default": "Where revenue is"
+    }
+   ]
+  },
+  {
+   "label": "Measure Commercial Potential · items 1",
+   "repeater": {
+    "id": "r2",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Item",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Compare ACV, win rate, sales cycle, and retention by segment."
+     },
+     {
+      "f1": "Separate large markets from segments that actually create revenue."
+     },
+     {
+      "f1": "Use closed-lost reasons to spot recurring deal friction early."
+     },
+     {
+      "f1": "Focus spend where deal value justifies outreach cost."
+     }
+    ]
+   }
+  },
+  {
+   "label": "Measure Commercial Potential · items 2",
+   "repeater": {
+    "id": "r3",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Label",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text 2",
+      "type": "text"
+     },
+     {
+      "id": "v27",
+      "label": "Style 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Payments infrastructure",
+      "f2": "High ACV, 7-month cycle",
+      "f3": "Focus",
+      "v27": "g"
+     },
+     {
+      "f1": "Lending tech",
+      "f2": "Mid ACV, strong win rate",
+      "f3": "Test",
+      "v27": "o"
+     },
+     {
+      "f1": "Small wealth apps",
+      "f2": "Low ACV, slow cycle",
+      "f3": "Pause",
+      "v27": "r"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Verify Accounts Before Launch",
+   "fields": [
+    {
+     "id": "f11",
+     "label": "Text 5 · 02 · Research QA",
+     "type": "text",
+     "default": "02 · Research QA"
+    },
+    {
+     "id": "f12",
+     "label": "Title 2 · Verify Accounts Before Lau…",
+     "type": "text",
+     "default": "Verify Accounts Before Launch"
+    },
+    {
+     "id": "f13",
+     "label": "Text 6 · Each account is checked be…",
+     "type": "textarea",
+     "default": "Each account is checked before launch. We verify company fit, contact role, data quality, and exclusions so weak records stay out."
+    },
+    {
+     "id": "f14",
+     "label": "Text 7 · Pre-launch checks",
+     "type": "text",
+     "default": "Pre-launch checks"
+    },
+    {
+     "id": "f15",
+     "label": "Label 2 · Clean list",
+     "type": "text",
+     "default": "Clean list"
+    },
+    {
+     "id": "f16",
+     "label": "Text 8 · Weak records out",
+     "type": "text",
+     "default": "Weak records out"
+    }
+   ]
+  },
+  {
+   "label": "Verify Accounts Before Launch · items 1",
+   "repeater": {
+    "id": "r4",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Item",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Verify company status, size, market, and use case."
+     },
+     {
+      "f1": "Confirm each contact still holds the right target role."
+     },
+     {
+      "f1": "Check emails and role data before records enter sequences."
+     },
+     {
+      "f1": "Apply suppression rules for clients and active opportunities."
+     }
+    ]
+   }
+  },
+  {
+   "label": "Verify Accounts Before Launch · items 2",
+   "repeater": {
+    "id": "r5",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Label",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text 2",
+      "type": "text"
+     },
+     {
+      "id": "v27",
+      "label": "Style 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Company fit",
+      "f2": "Size, market, use case",
+      "f3": "Pass",
+      "v27": "g"
+     },
+     {
+      "f1": "Contact role",
+      "f2": "Still in seat",
+      "f3": "Pass",
+      "v27": "g"
+     },
+     {
+      "f1": "Existing client",
+      "f2": "On suppression list",
+      "f3": "Excluded",
+      "v27": "r"
+     },
+     {
+      "f1": "Open opportunity",
+      "f2": "Owned by sales",
+      "f3": "Excluded",
+      "v27": "r"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Match Message to Stakeholder",
+   "fields": [
+    {
+     "id": "f17",
+     "label": "Text 9 · 03 · Message Logic",
+     "type": "text",
+     "default": "03 · Message Logic"
+    },
+    {
+     "id": "f18",
+     "label": "Title 3 · Match Message to Stakehold…",
+     "type": "text",
+     "default": "Match Message to Stakeholder"
+    },
+    {
+     "id": "f19",
+     "label": "Text 10 · Different stakeholders nee…",
+     "type": "textarea",
+     "default": "Different stakeholders need different proof. Messaging changes by role, using ROI, product detail, risk context, or use-case relevance."
+    },
+    {
+     "id": "f20",
+     "label": "Text 11 · Proof by role",
+     "type": "text",
+     "default": "Proof by role"
+    },
+    {
+     "id": "f21",
+     "label": "Label 3 · Claims checked",
+     "type": "text",
+     "default": "Claims checked"
+    },
+    {
+     "id": "f22",
+     "label": "Text 12 · Trust kept",
+     "type": "text",
+     "default": "Trust kept"
+    }
+   ]
+  },
+  {
+   "label": "Match Message to Stakeholder · items 1",
+   "repeater": {
+    "id": "r6",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Item",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Map each stakeholder to the concerns they actually own."
+     },
+     {
+      "f1": "Use ROI proof for finance and technical detail for product teams."
+     },
+     {
+      "f1": "Build objection notes from replies, calls, and lost deals."
+     },
+     {
+      "f1": "Remove unsupported claims that could weaken trust."
+     }
+    ]
+   }
+  },
+  {
+   "label": "Match Message to Stakeholder · items 2",
+   "repeater": {
+    "id": "r7",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Label",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text 2",
+      "type": "text"
+     },
+     {
+      "id": "v27",
+      "label": "Style 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "CFO",
+      "f2": "ROI and cost",
+      "f3": "Finance",
+      "v27": "o"
+     },
+     {
+      "f1": "CTO",
+      "f2": "Integration detail",
+      "f3": "Tech",
+      "v27": "g"
+     },
+     {
+      "f1": "Head of Risk",
+      "f2": "Controls and audit",
+      "f3": "Risk",
+      "v27": "o"
+     },
+     {
+      "f1": "Unsupported claim",
+      "f2": "Removed",
+      "f3": "Cut",
+      "v27": "r"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Track What Creates Revenue",
+   "fields": [
+    {
+     "id": "f23",
+     "label": "Text 13 · 04 · Attribution",
+     "type": "text",
+     "default": "04 · Attribution"
+    },
+    {
+     "id": "f24",
+     "label": "Title 4 · Track What Creates Revenue",
+     "type": "text",
+     "default": "Track What Creates Revenue"
+    },
+    {
+     "id": "f25",
+     "label": "Text 14 · Reporting should show more…",
+     "type": "textarea",
+     "default": "Reporting should show more than replies. We connect outreach activity to meetings, opportunities, and revenue, so results stay clear."
+    },
+    {
+     "id": "f26",
+     "label": "Text 15 · Campaign to revenue",
+     "type": "text",
+     "default": "Campaign to revenue"
+    },
+    {
+     "id": "f27",
+     "label": "Label 4 · Revenue tracked",
+     "type": "text",
+     "default": "Revenue tracked"
+    },
+    {
+     "id": "f28",
+     "label": "Text 16 · Not just replies",
+     "type": "text",
+     "default": "Not just replies"
+    }
+   ]
+  },
+  {
+   "label": "Track What Creates Revenue · items 1",
+   "repeater": {
+    "id": "r8",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Item",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Track campaign source through meeting, opportunity, and revenue."
+     },
+     {
+      "f1": "Compare opportunity quality by segment, persona, and channel."
+     },
+     {
+      "f1": "Separate booked meetings from those that create real pipeline."
+     },
+     {
+      "f1": "Use campaign attribution to cut activity that does not convert."
+     }
+    ]
+   }
+  },
+  {
+   "label": "Track What Creates Revenue · items 2",
+   "repeater": {
+    "id": "r9",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Label",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text 2",
+      "type": "text"
+     },
+     {
+      "id": "v27",
+      "label": "Style 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Replies",
+      "f2": "Tracked to source",
+      "f3": "Logged",
+      "v27": "g"
+     },
+     {
+      "f1": "Meetings",
+      "f2": "Linked to campaign",
+      "f3": "Logged",
+      "v27": "g"
+     },
+     {
+      "f1": "Opportunities",
+      "f2": "By segment and role",
+      "f3": "Tracked",
+      "v27": "o"
+     },
+     {
+      "f1": "Activity with no pipeline",
+      "f2": "Flagged",
+      "f3": "Cut",
+      "v27": "r"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Keep Campaigns Tied to Sales",
+   "fields": [
+    {
+     "id": "f29",
+     "label": "Text 17 · 05 · Sales Sync",
+     "type": "text",
+     "default": "05 · Sales Sync"
+    },
+    {
+     "id": "f30",
+     "label": "Title 5 · Keep Campaigns Tied to Sal…",
+     "type": "text",
+     "default": "Keep Campaigns Tied to Sales"
+    },
+    {
+     "id": "f31",
+     "label": "Text 18 · Campaigns improve faster w…",
+     "type": "textarea",
+     "default": "Campaigns improve faster when sales feedback is shared. Call notes, objections, and pipeline updates help us refine the next outreach round."
+    },
+    {
+     "id": "f32",
+     "label": "Text 19 · Sales feedback",
+     "type": "text",
+     "default": "Sales feedback"
+    },
+    {
+     "id": "f33",
+     "label": "Label 5 · Loop closed",
+     "type": "text",
+     "default": "Loop closed"
+    },
+    {
+     "id": "f34",
+     "label": "Text 20 · Next round sharper",
+     "type": "text",
+     "default": "Next round sharper"
+    }
+   ]
+  },
+  {
+   "label": "Keep Campaigns Tied to Sales · items 1",
+   "repeater": {
+    "id": "r10",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Item",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Feed sales objections back into the next campaign iteration."
+     },
+     {
+      "f1": "Review lead quality with sales to refine targeting criteria."
+     },
+     {
+      "f1": "Define reply ownership and CRM updates before launch."
+     },
+     {
+      "f1": "Adjust volume when sales capacity or response times drop."
+     }
+    ]
+   }
+  },
+  {
+   "label": "Keep Campaigns Tied to Sales · items 2",
+   "repeater": {
+    "id": "r11",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Label",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text 2",
+      "type": "text"
+     },
+     {
+      "id": "v27",
+      "label": "Style 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Objection: security",
+      "f2": "Added to Risk proof",
+      "f3": "Used",
+      "v27": "g"
+     },
+     {
+      "f1": "Lead quality review",
+      "f2": "Every two weeks",
+      "f3": "Set",
+      "v27": "g"
+     },
+     {
+      "f1": "Reply owner",
+      "f2": "Defined in CRM",
+      "f3": "Set",
+      "v27": "o"
+     },
+     {
+      "f1": "Sales capacity low",
+      "f2": "Volume adjusted",
+      "f3": "Paused",
+      "v27": "r"
+     }
+    ]
+   }
+  }
+ ]
+}

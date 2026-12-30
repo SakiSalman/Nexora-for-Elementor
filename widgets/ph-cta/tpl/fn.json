@@ -1,0 +1,42 @@
+{
+ "key": "fn",
+ "wrap": "gtp",
+ "design": "gt",
+ "sections": [
+  {
+   "label": "Content",
+   "fields": [
+    {
+     "id": "f1",
+     "label": "Heading",
+     "type": "text",
+     "default": "Build more qualified pipeline"
+    },
+    {
+     "id": "f2",
+     "label": "Highlight",
+     "type": "text",
+     "default": "from the right fintech accounts"
+    },
+    {
+     "id": "f3",
+     "label": "Description",
+     "type": "textarea",
+     "default": "Tell us your fintech market and sales goals. We will map the accounts, stakeholders, and outreach plan that can move qualified prospects to your sales team."
+    },
+    {
+     "id": "f4",
+     "label": "Link",
+     "type": "url",
+     "default": "https://tidycal.com/prospectshive/discovery-call"
+    },
+    {
+     "id": "f5",
+     "label": "Button label · Book a strategy call",
+     "type": "text",
+     "default": "Book a strategy call"
+    }
+   ]
+  }
+ ]
+}

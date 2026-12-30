@@ -1,0 +1,220 @@
+{
+ "key": "aw",
+ "wrap": "",
+ "design": "aw",
+ "sections": [
+  {
+   "label": "Header and hub",
+   "fields": [
+    {
+     "id": "f1",
+     "label": "Eyebrow",
+     "type": "text",
+     "default": "The Solution"
+    },
+    {
+     "id": "f2",
+     "label": "Heading",
+     "type": "text",
+     "default": "Connect your systems and"
+    },
+    {
+     "id": "f3",
+     "label": "Highlight",
+     "type": "text",
+     "default": "reduce manual work"
+    },
+    {
+     "id": "f4",
+     "label": "Description",
+     "type": "textarea",
+     "default": "Connect your CRM, email, LinkedIn, SMS, WhatsApp, calls, and data systems with AI workflow automation that removes manual work and keeps your GTM process organized."
+    },
+    {
+     "id": "f5",
+     "label": "Link",
+     "type": "url",
+     "default": "https://tidycal.com/prospectshive/discovery-call"
+    },
+    {
+     "id": "f6",
+     "label": "Button label · Book A Call",
+     "type": "text",
+     "default": "Book A Call"
+    },
+    {
+     "id": "f7",
+     "label": "Icon (f7)",
+     "type": "icon",
+     "default": "card"
+    },
+    {
+     "id": "f8",
+     "label": "Label · CRM",
+     "type": "text",
+     "default": "CRM"
+    },
+    {
+     "id": "f9",
+     "label": "Text · Records synced",
+     "type": "text",
+     "default": "Records synced"
+    },
+    {
+     "id": "f10",
+     "label": "Icon (f10)",
+     "type": "icon",
+     "default": "mail"
+    },
+    {
+     "id": "f11",
+     "label": "Label 2 · Email",
+     "type": "text",
+     "default": "Email"
+    },
+    {
+     "id": "f12",
+     "label": "Text 2 · Replies logged",
+     "type": "text",
+     "default": "Replies logged"
+    },
+    {
+     "id": "f13",
+     "label": "Icon (f13)",
+     "type": "icon",
+     "default": "linkedin"
+    },
+    {
+     "id": "f14",
+     "label": "Label 3 · LinkedIn",
+     "type": "text",
+     "default": "LinkedIn"
+    },
+    {
+     "id": "f15",
+     "label": "Text 3 · Activity synced",
+     "type": "text",
+     "default": "Activity synced"
+    },
+    {
+     "id": "f16",
+     "label": "Icon (f16)",
+     "type": "icon",
+     "default": "whatsapp"
+    },
+    {
+     "id": "f17",
+     "label": "Label 4 · SMS and WhatsApp",
+     "type": "text",
+     "default": "SMS and WhatsApp"
+    },
+    {
+     "id": "f18",
+     "label": "Text 4 · Chats captured",
+     "type": "text",
+     "default": "Chats captured"
+    },
+    {
+     "id": "f19",
+     "label": "Icon (f19)",
+     "type": "icon",
+     "default": "phone"
+    },
+    {
+     "id": "f20",
+     "label": "Label 5 · Calls",
+     "type": "text",
+     "default": "Calls"
+    },
+    {
+     "id": "f21",
+     "label": "Text 5 · Notes added",
+     "type": "text",
+     "default": "Notes added"
+    },
+    {
+     "id": "f22",
+     "label": "Icon (f22)",
+     "type": "icon",
+     "default": "database"
+    },
+    {
+     "id": "f23",
+     "label": "Label 6 · Data",
+     "type": "text",
+     "default": "Data"
+    },
+    {
+     "id": "f24",
+     "label": "Text 6 · Enriched daily",
+     "type": "text",
+     "default": "Enriched daily"
+    },
+    {
+     "id": "f25",
+     "label": "Icon (f25)",
+     "type": "icon",
+     "default": "connect"
+    },
+    {
+     "id": "f26",
+     "label": "Label 7 · Workflow layer",
+     "type": "text",
+     "default": "Workflow layer"
+    },
+    {
+     "id": "f27",
+     "label": "Text 7 · AI + automation by Prospec…",
+     "type": "text",
+     "default": "AI + automation by Prospects Hive"
+    }
+   ]
+  },
+  {
+   "label": "Solution cards",
+   "repeater": {
+    "id": "r1",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Title",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text 2",
+      "type": "textarea"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Connect",
+      "f2": "Keep your systems connected",
+      "f3": "We connect your CRM, outreach, and data tools so information moves correctly, follow-ups stay organized, and nobody repeats work."
+     },
+     {
+      "f1": "Automate",
+      "f2": "Automate repetitive tasks",
+      "f3": "We automate research, enrichment, updates, and follow-ups, so your team spends less time on admin and more time on execution."
+     },
+     {
+      "f1": "Sync",
+      "f2": "Keep prospect data updated",
+      "f3": "We sync engagement data, replies, and activity across systems, so your team has accurate information the moment action is needed."
+     },
+     {
+      "f1": "Scale",
+      "f2": "Scale your revenue operations",
+      "f3": "We build repeatable workflows for reporting, lead routing, and follow-ups, so operations stay manageable as activity grows."
+     }
+    ]
+   }
+  }
+ ]
+}

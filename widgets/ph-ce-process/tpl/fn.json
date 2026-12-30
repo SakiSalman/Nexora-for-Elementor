@@ -1,0 +1,367 @@
+{
+ "key": "fn",
+ "wrap": "gtp",
+ "design": "gt",
+ "sections": [
+  {
+   "label": "Content",
+   "fields": [
+    {
+     "id": "f1",
+     "label": "Eyebrow",
+     "type": "text",
+     "default": "Our Process"
+    },
+    {
+     "id": "f2",
+     "label": "Heading",
+     "type": "text",
+     "default": "The workflow behind"
+    },
+    {
+     "id": "f3",
+     "label": "Highlight",
+     "type": "text",
+     "default": "better fintech lead quality"
+    },
+    {
+     "id": "f4",
+     "label": "Description",
+     "type": "textarea",
+     "default": "Each stage has a clear owner, approval point and output, so you know what is being prepared, launched, reviewed, and passed to sales throughout the process."
+    }
+   ]
+  },
+  {
+   "label": "List · Scope",
+   "repeater": {
+    "id": "r1",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Text 2",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Title",
+      "type": "text"
+     },
+     {
+      "id": "f4",
+      "label": "Text 3",
+      "type": "textarea"
+     },
+     {
+      "id": "f5",
+      "label": "Text 4",
+      "type": "text"
+     },
+     {
+      "id": "f6",
+      "label": "Label",
+      "type": "text"
+     },
+     {
+      "id": "f7",
+      "label": "Text 5",
+      "type": "text"
+     },
+     {
+      "id": "f8",
+      "label": "Label 2",
+      "type": "text"
+     },
+     {
+      "id": "f9",
+      "label": "Icon",
+      "type": "icon"
+     },
+     {
+      "id": "f10",
+      "label": "Text 6",
+      "type": "text"
+     },
+     {
+      "id": "f11",
+      "label": "Label 3",
+      "type": "text"
+     },
+     {
+      "id": "f12",
+      "label": "Text 7",
+      "type": "text"
+     },
+     {
+      "id": "f13",
+      "label": "Label 4",
+      "type": "text"
+     },
+     {
+      "id": "f14",
+      "label": "Text 8",
+      "type": "text"
+     },
+     {
+      "id": "f15",
+      "label": "Text 9",
+      "type": "text"
+     },
+     {
+      "id": "f16",
+      "label": "Text 10",
+      "type": "text"
+     },
+     {
+      "id": "f17",
+      "label": "Text 11",
+      "type": "text"
+     },
+     {
+      "id": "f18",
+      "label": "Text 12",
+      "type": "text"
+     },
+     {
+      "id": "f19",
+      "label": "Text 13",
+      "type": "text"
+     },
+     {
+      "id": "f20",
+      "label": "Label 5",
+      "type": "text"
+     },
+     {
+      "id": "f21",
+      "label": "Text 14",
+      "type": "text"
+     },
+     {
+      "id": "f22",
+      "label": "Icon 2",
+      "type": "icon"
+     },
+     {
+      "id": "f23",
+      "label": "Title 2",
+      "type": "text"
+     },
+     {
+      "id": "f24",
+      "label": "Text 15",
+      "type": "text"
+     },
+     {
+      "id": "f25",
+      "label": "Icon 3",
+      "type": "icon"
+     },
+     {
+      "id": "f26",
+      "label": "Title 3",
+      "type": "text"
+     },
+     {
+      "id": "f27",
+      "label": "Text 16",
+      "type": "text"
+     },
+     {
+      "id": "f28",
+      "label": "Icon 4",
+      "type": "icon"
+     },
+     {
+      "id": "f29",
+      "label": "Title 4",
+      "type": "text"
+     },
+     {
+      "id": "f30",
+      "label": "Text 17",
+      "type": "text"
+     },
+     {
+      "id": "v1",
+      "label": "Style 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "01",
+      "f2": "Scope",
+      "f3": "Set Goals and Sales Scope",
+      "f4": "We review your offer, target market, sales cycle, and goals to plan scope, success criteria, owners, and launch expectations.",
+      "f5": "Focus",
+      "f6": "Offer and sales cycle",
+      "f7": "Timeline",
+      "f8": "Week 1",
+      "f9": "checkcircle",
+      "f10": "What you get",
+      "f11": "Agreed scope, owners and success criteria",
+      "f12": "Deals reviewed",
+      "f13": "40",
+      "f14": "example history",
+      "f15": "Offer: reviewed",
+      "f16": "Sales cycle: 6 to 9 months",
+      "f17": "Owners: assigned",
+      "f18": "Goals: agreed",
+      "f19": "Success criteria",
+      "f20": "Set",
+      "f21": "before launch",
+      "f22": "target",
+      "f23": "Offer review",
+      "f24": "What you sell and who needs it.",
+      "f25": "target",
+      "f26": "Sales scope",
+      "f27": "Markets, roles and volume.",
+      "f28": "target",
+      "f29": "Owners",
+      "f30": "Approval points agreed.",
+      "v1": "--bg: #E4E1F7; --i: 0"
+     },
+     {
+      "f1": "02",
+      "f2": "Market and ICP",
+      "f3": "Define Market and ICP Fit",
+      "f4": "Using Apollo and Clay, we research ICP-fit accounts, enrich contacts, and confirm roles tied to your fintech offer and needs.",
+      "f5": "Focus",
+      "f6": "Apollo and Clay",
+      "f7": "Timeline",
+      "f8": "Weeks 1 to 2",
+      "f9": "checkcircle",
+      "f10": "What you get",
+      "f11": "A fintech account list that fits your ICP",
+      "f12": "Total market",
+      "f13": "9,400",
+      "f14": "fintech accounts",
+      "f15": "Apollo: accounts found",
+      "f16": "Clay: contacts enriched",
+      "f17": "Roles: confirmed",
+      "f18": "Tiers: 3 defined",
+      "f19": "ICP accounts",
+      "f20": "1,180",
+      "f21": "fit and timing",
+      "f22": "target",
+      "f23": "Segments",
+      "f24": "Payments, lending, regtech.",
+      "f25": "target",
+      "f26": "ICP tiers",
+      "f27": "Accounts ranked by fit.",
+      "f28": "target",
+      "f29": "Roles",
+      "f30": "Finance, tech, risk, ops.",
+      "v1": "--bg: #D9EAF7; --i: 1"
+     },
+     {
+      "f1": "03",
+      "f2": "Verified data",
+      "f3": "Build Verified Lead Lists",
+      "f4": "We clean and verify contact data, remove duplicates, apply exclusions, and approve account lists before outreach can go live.",
+      "f5": "Focus",
+      "f6": "Verification and exclusions",
+      "f7": "Timeline",
+      "f8": "Week 2",
+      "f9": "checkcircle",
+      "f10": "What you get",
+      "f11": "Approved, verified lead lists",
+      "f12": "Records checked",
+      "f13": "4,020",
+      "f14": "contacts",
+      "f15": "Emails: verified",
+      "f16": "Duplicates: removed",
+      "f17": "Clients: excluded",
+      "f18": "List: approved",
+      "f19": "Ready to send",
+      "f20": "97%",
+      "f21": "verified",
+      "f22": "target",
+      "f23": "Verification",
+      "f24": "Emails and roles checked.",
+      "f25": "target",
+      "f26": "Exclusions",
+      "f27": "Clients and open deals out.",
+      "f28": "target",
+      "f29": "Approval",
+      "f30": "You sign off the list.",
+      "v1": "--bg: #FCE3D6; --i: 2"
+     },
+     {
+      "f1": "04",
+      "f2": "Launch",
+      "f3": "Launch Email and LinkedIn",
+      "f4": "We launch role-specific email and LinkedIn sequences in Lemlist and HeyReach, then monitor replies, delivery, and follow-ups.",
+      "f5": "Focus",
+      "f6": "Lemlist and HeyReach",
+      "f7": "Timeline",
+      "f8": "Week 3",
+      "f9": "checkcircle",
+      "f10": "What you get",
+      "f11": "Live role-specific sequences",
+      "f12": "Sequences live",
+      "f13": "4",
+      "f14": "by role",
+      "f15": "Lemlist: email live",
+      "f16": "HeyReach: LinkedIn live",
+      "f17": "Inbox health: good",
+      "f18": "Replies: monitored",
+      "f19": "Roles reached",
+      "f20": "5",
+      "f21": "per account",
+      "f22": "target",
+      "f23": "Email",
+      "f24": "Role-specific sequences.",
+      "f25": "target",
+      "f26": "LinkedIn",
+      "f27": "Connects and messages.",
+      "f28": "target",
+      "f29": "Monitoring",
+      "f30": "Delivery and replies daily.",
+      "v1": "--bg: #FFF1CC; --i: 3"
+     },
+     {
+      "f1": "05",
+      "f2": "Qualification",
+      "f3": "Qualify Leads for Handoff",
+      "f4": "We qualify responses, log context in Attio, and use Make.com to route qualified opportunities to sales with clear next steps.",
+      "f5": "Focus",
+      "f6": "Attio and Make.com",
+      "f7": "Timeline",
+      "f8": "Ongoing",
+      "f9": "checkcircle",
+      "f10": "What you get",
+      "f11": "Qualified opportunities routed to sales",
+      "f12": "Replies reviewed",
+      "f13": "All",
+      "f14": "every day",
+      "f15": "Fit: checked",
+      "f16": "Need: confirmed",
+      "f17": "Authority: known",
+      "f18": "Timing: clear",
+      "f19": "Handoff",
+      "f20": "2 min",
+      "f21": "to your AE",
+      "f22": "target",
+      "f23": "Qualify",
+      "f24": "Fit, need, authority, timing.",
+      "f25": "target",
+      "f26": "Attio",
+      "f27": "Context logged.",
+      "f28": "target",
+      "f29": "Make.com",
+      "f30": "Routed with next steps.",
+      "v1": "--bg: #DDF1E6; --i: 4"
+     }
+    ]
+   }
+  }
+ ]
+}

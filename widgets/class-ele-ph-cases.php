@@ -62,7 +62,11 @@ if ( ! class_exists( 'Nexora_PH_Cases_Widget', false ) ) {
 				return [];
 			}
 
-			return [ 'nexora-ph-fonts', 'nexora-ph-shared', 'nexora-ph-cases' ];
+			if ( ! function_exists( 'nexora_ph_tpl_style_depends' ) ) {
+				require_once NEXORA_ELE_PATH . 'includes/ph-tpl.php';
+			}
+
+			return nexora_ph_tpl_style_depends( $this, 'cases_template', [ 'nexora-ph-fonts', 'nexora-ph-shared', 'nexora-ph-cases', 'nexora-ph-svc-gt' ] );
 		}
 
 		/**

@@ -1,0 +1,1222 @@
+{
+ "key": "aw",
+ "wrap": "",
+ "design": "aw",
+ "sections": [
+  {
+   "label": "Header",
+   "fields": [
+    {
+     "id": "f1",
+     "label": "Eyebrow",
+     "type": "text",
+     "default": "Our Process"
+    },
+    {
+     "id": "f2",
+     "label": "Heading",
+     "type": "text",
+     "default": "Our modern AI automation"
+    },
+    {
+     "id": "f3",
+     "label": "Highlight",
+     "type": "text",
+     "default": "process, step by step"
+    },
+    {
+     "id": "f4",
+     "label": "Description",
+     "type": "textarea",
+     "default": "From discovery to optimization, we turn manual tasks into tested AI workflows that run reliably across your channels, data, and CRM."
+    }
+   ]
+  },
+  {
+   "label": "Audit your workflows and find AI opportu",
+   "fields": [
+    {
+     "id": "f5",
+     "label": "Text · 01",
+     "type": "text",
+     "default": "01"
+    },
+    {
+     "id": "f6",
+     "label": "Text 2 · Discover",
+     "type": "text",
+     "default": "Discover"
+    },
+    {
+     "id": "f7",
+     "label": "Title · Audit your workflows and f…",
+     "type": "text",
+     "default": "Audit your workflows and find AI opportunities"
+    },
+    {
+     "id": "f8",
+     "label": "Text 3 · We map your research, outr…",
+     "type": "textarea",
+     "default": "We map your research, outreach, CRM, and reporting work step by step, measure where time goes, and rank automation opportunities by impact and effort."
+    },
+    {
+     "id": "f9",
+     "label": "Icon (f9)",
+     "type": "icon",
+     "default": "checkcircle"
+    },
+    {
+     "id": "f10",
+     "label": "Text 4 · What you get",
+     "type": "text",
+     "default": "What you get"
+    },
+    {
+     "id": "f11",
+     "label": "Label · A ranked AI automation roa…",
+     "type": "text",
+     "default": "A ranked AI automation roadmap"
+    },
+    {
+     "id": "f12",
+     "label": "Text 5 · Manual work found",
+     "type": "text",
+     "default": "Manual work found"
+    },
+    {
+     "id": "f13",
+     "label": "Label 2 · 40+ hrs",
+     "type": "text",
+     "default": "40+ hrs"
+    },
+    {
+     "id": "f14",
+     "label": "Text 6 · per week",
+     "type": "text",
+     "default": "per week"
+    },
+    {
+     "id": "f15",
+     "label": "Text 7 · Roadmap",
+     "type": "text",
+     "default": "Roadmap"
+    },
+    {
+     "id": "f16",
+     "label": "Label 3 · Ranked",
+     "type": "text",
+     "default": "Ranked"
+    },
+    {
+     "id": "f17",
+     "label": "Text 8 · by impact and effort",
+     "type": "text",
+     "default": "by impact and effort"
+    }
+   ]
+  },
+  {
+   "label": "Audit your workflows and find AI opportu · items 1",
+   "repeater": {
+    "id": "r1",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Label",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Focus",
+      "f2": "Time and impact"
+     },
+     {
+      "f1": "Timeline",
+      "f2": "Week 1"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Audit your workflows and find AI opportu · items 2",
+   "repeater": {
+    "id": "r2",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "v1",
+      "label": "Style 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Lead research: 12 hrs",
+      "v1": "position: static; animation-delay: 0s"
+     },
+     {
+      "f1": "CRM updates: 9 hrs",
+      "v1": "position: static; animation-delay: .6s"
+     },
+     {
+      "f1": "Reply triage: 7 hrs",
+      "v1": "position: static; animation-delay: 1.2s"
+     },
+     {
+      "f1": "Reporting: 5 hrs",
+      "v1": "position: static; animation-delay: 1.8s"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Audit your workflows and find AI opportu · items 3",
+   "repeater": {
+    "id": "r3",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Icon",
+      "type": "icon"
+     },
+     {
+      "id": "f2",
+      "label": "Title",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "eye",
+      "f2": "Process audit",
+      "f3": "Every manual step mapped."
+     },
+     {
+      "f1": "clock",
+      "f2": "Time study",
+      "f3": "Hours per task measured."
+     },
+     {
+      "f1": "list",
+      "f2": "Priority list",
+      "f3": "Quick wins ranked first."
+     }
+    ]
+   }
+  },
+  {
+   "label": "Design the workflow blueprint",
+   "fields": [
+    {
+     "id": "f18",
+     "label": "Text 9 · 02",
+     "type": "text",
+     "default": "02"
+    },
+    {
+     "id": "f19",
+     "label": "Text 10 · Design",
+     "type": "text",
+     "default": "Design"
+    },
+    {
+     "id": "f20",
+     "label": "Title 2 · Design the workflow bluepr…",
+     "type": "text",
+     "default": "Design the workflow blueprint"
+    },
+    {
+     "id": "f21",
+     "label": "Text 11 · We define triggers, data s…",
+     "type": "textarea",
+     "default": "We define triggers, data sources, decision points, and outputs for each workflow, and decide where simple rules are enough and where an AI agent should reason."
+    },
+    {
+     "id": "f22",
+     "label": "Icon (f22)",
+     "type": "icon",
+     "default": "checkcircle"
+    },
+    {
+     "id": "f23",
+     "label": "Text 12 · What you get",
+     "type": "text",
+     "default": "What you get"
+    },
+    {
+     "id": "f24",
+     "label": "Label 4 · Approved workflow blueprin…",
+     "type": "text",
+     "default": "Approved workflow blueprints"
+    },
+    {
+     "id": "f25",
+     "label": "Text 13 · Actions",
+     "type": "text",
+     "default": "Actions"
+    },
+    {
+     "id": "f26",
+     "label": "Text 14 · Start sequence",
+     "type": "text",
+     "default": "Start sequence"
+    },
+    {
+     "id": "f27",
+     "label": "Text 15 · Alert rep",
+     "type": "text",
+     "default": "Alert rep"
+    },
+    {
+     "id": "f28",
+     "label": "Text 16 · Human approval",
+     "type": "text",
+     "default": "Human approval"
+    }
+   ]
+  },
+  {
+   "label": "Design the workflow blueprint · items 1",
+   "repeater": {
+    "id": "r4",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Label",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Focus",
+      "f2": "Logic and decisions"
+     },
+     {
+      "f1": "Timeline",
+      "f2": "Weeks 1 to 2"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Design the workflow blueprint · items 2",
+   "repeater": {
+    "id": "r5",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Text 2",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text 3",
+      "type": "text"
+     },
+     {
+      "id": "v7",
+      "label": "Style 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Triggers",
+      "f2": "Form submitted",
+      "f3": "Reply received",
+      "v7": "background: #5FB0E8"
+     },
+     {
+      "f1": "AI decisions",
+      "f2": "Score fit",
+      "f3": "Classify intent",
+      "v7": "background: #F15E22"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Design the workflow blueprint · items 3",
+   "repeater": {
+    "id": "r6",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Icon",
+      "type": "icon"
+     },
+     {
+      "id": "f2",
+      "label": "Title",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "connect",
+      "f2": "Triggers",
+      "f3": "What starts each workflow."
+     },
+     {
+      "f1": "chip",
+      "f2": "AI steps",
+      "f3": "Where AI reads and decides."
+     },
+     {
+      "f1": "users",
+      "f2": "Approvals",
+      "f3": "Where a person signs off."
+     }
+    ]
+   }
+  },
+  {
+   "label": "Connect your data, channels, and CRM",
+   "fields": [
+    {
+     "id": "f29",
+     "label": "Text 17 · 03",
+     "type": "text",
+     "default": "03"
+    },
+    {
+     "id": "f30",
+     "label": "Text 18 · Connect",
+     "type": "text",
+     "default": "Connect"
+    },
+    {
+     "id": "f31",
+     "label": "Title 3 · Connect your data, channel…",
+     "type": "text",
+     "default": "Connect your data, channels, and CRM"
+    },
+    {
+     "id": "f32",
+     "label": "Text 19 · We connect your CRM, inbox…",
+     "type": "textarea",
+     "default": "We connect your CRM, inboxes, messaging channels, and data sources through APIs and webhooks, so every workflow runs on clean, current data."
+    },
+    {
+     "id": "f33",
+     "label": "Icon (f33)",
+     "type": "icon",
+     "default": "checkcircle"
+    },
+    {
+     "id": "f34",
+     "label": "Text 20 · What you get",
+     "type": "text",
+     "default": "What you get"
+    },
+    {
+     "id": "f35",
+     "label": "Label 5 · A clean, connected data la…",
+     "type": "text",
+     "default": "A clean, connected data layer"
+    }
+   ]
+  },
+  {
+   "label": "Connect your data, channels, and CRM · items 1",
+   "repeater": {
+    "id": "r7",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Label",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Focus",
+      "f2": "Data and integrations"
+     },
+     {
+      "f1": "Timeline",
+      "f2": "Week 2"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Connect your data, channels, and CRM · items 2",
+   "repeater": {
+    "id": "r8",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "CRM connected"
+     },
+     {
+      "f1": "Inboxes connected"
+     },
+     {
+      "f1": "Data APIs live"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Connect your data, channels, and CRM · items 3",
+   "repeater": {
+    "id": "r9",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Text 2",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "CRM records",
+      "f2": "Synced"
+     },
+     {
+      "f1": "Enrichment APIs",
+      "f2": "Connected"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Connect your data, channels, and CRM · items 4",
+   "repeater": {
+    "id": "r10",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Text 2",
+      "type": "text"
+     },
+     {
+      "id": "v9",
+      "label": "Style 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Scraping jobs",
+      "f2": "Running",
+      "v9": "animation-duration: 6s"
+     },
+     {
+      "f1": "Webhooks",
+      "f2": "Queued",
+      "v9": "animation-duration: 9s"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Connect your data, channels, and CRM · items 5",
+   "repeater": {
+    "id": "r11",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Icon",
+      "type": "icon"
+     },
+     {
+      "id": "f2",
+      "label": "Title",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "database",
+      "f2": "API connections",
+      "f3": "Tools linked through APIs."
+     },
+     {
+      "f1": "filter",
+      "f2": "Clean data",
+      "f3": "Duplicates and gaps fixed."
+     },
+     {
+      "f1": "lock-outline",
+      "f2": "Secure access",
+      "f3": "Least-privilege keys only."
+     }
+    ]
+   }
+  },
+  {
+   "label": "Build AI agents and multichannel workflo",
+   "fields": [
+    {
+     "id": "f36",
+     "label": "Text 21 · 04",
+     "type": "text",
+     "default": "04"
+    },
+    {
+     "id": "f37",
+     "label": "Text 22 · Build",
+     "type": "text",
+     "default": "Build"
+    },
+    {
+     "id": "f38",
+     "label": "Title 4 · Build AI agents and multic…",
+     "type": "text",
+     "default": "Build AI agents and multichannel workflows"
+    },
+    {
+     "id": "f39",
+     "label": "Text 23 · We build the automations a…",
+     "type": "textarea",
+     "default": "We build the automations and add AI agents for research, scoring, writing, and reply handling, then connect actions across email, LinkedIn, SMS, WhatsApp, and calls."
+    },
+    {
+     "id": "f40",
+     "label": "Icon (f40)",
+     "type": "icon",
+     "default": "checkcircle"
+    },
+    {
+     "id": "f41",
+     "label": "Text 24 · What you get",
+     "type": "text",
+     "default": "What you get"
+    },
+    {
+     "id": "f42",
+     "label": "Label 6 · Working AI workflows in yo…",
+     "type": "text",
+     "default": "Working AI workflows in your stack"
+    },
+    {
+     "id": "f43",
+     "label": "Text 25 · AI agent: reply handler",
+     "type": "text",
+     "default": "AI agent: reply handler"
+    },
+    {
+     "id": "f44",
+     "label": "Text 26 · Runs on:",
+     "type": "text",
+     "default": "Runs on:"
+    },
+    {
+     "id": "f45",
+     "label": "Label 7 · every new reply",
+     "type": "text",
+     "default": "every new reply"
+    },
+    {
+     "id": "f46",
+     "label": "Text 27 · Tags intent as",
+     "type": "text",
+     "default": "Tags intent as"
+    },
+    {
+     "id": "f47",
+     "label": "Text 28 · interested, not now, or re…",
+     "type": "text",
+     "default": "interested, not now, or referral"
+    },
+    {
+     "id": "f48",
+     "label": "Text 29 · , updates the CRM, and pic…",
+     "type": "text",
+     "default": ", updates the CRM, and picks the"
+    },
+    {
+     "id": "f49",
+     "label": "Text 30 · best channel",
+     "type": "text",
+     "default": "best channel"
+    },
+    {
+     "id": "f50",
+     "label": "Text 31 · for the next step.",
+     "type": "text",
+     "default": "for the next step."
+    }
+   ]
+  },
+  {
+   "label": "Build AI agents and multichannel workflo · items 1",
+   "repeater": {
+    "id": "r12",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Label",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Focus",
+      "f2": "AI agents and actions"
+     },
+     {
+      "f1": "Timeline",
+      "f2": "Weeks 2 to 3"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Build AI agents and multichannel workflo · items 2",
+   "repeater": {
+    "id": "r13",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Text 2",
+      "type": "text"
+     },
+     {
+      "id": "v0",
+      "label": "Attribute 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Email",
+      "f2": "Reply sent",
+      "v0": "class=\"on\""
+     },
+     {
+      "f1": "LinkedIn",
+      "f2": "Message",
+      "v0": ""
+     },
+     {
+      "f1": "SMS",
+      "f2": "Reminder",
+      "v0": ""
+     },
+     {
+      "f1": "WhatsApp",
+      "f2": "Follow-up",
+      "v0": ""
+     },
+     {
+      "f1": "Call",
+      "f2": "Rep task",
+      "v0": ""
+     }
+    ]
+   }
+  },
+  {
+   "label": "Build AI agents and multichannel workflo · items 3",
+   "repeater": {
+    "id": "r14",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Icon",
+      "type": "icon"
+     },
+     {
+      "id": "f2",
+      "label": "Title",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "chip",
+      "f2": "AI agents",
+      "f3": "Prompts tuned to your business."
+     },
+     {
+      "f1": "connect",
+      "f2": "Automations",
+      "f3": "Steps, branches, and schedules."
+     },
+     {
+      "f1": "chat",
+      "f2": "Multichannel",
+      "f3": "Email, LinkedIn, SMS, WhatsApp, calls."
+     }
+    ]
+   }
+  },
+  {
+   "label": "Test with real data and human review",
+   "fields": [
+    {
+     "id": "f51",
+     "label": "Text 32 · 05",
+     "type": "text",
+     "default": "05"
+    },
+    {
+     "id": "f52",
+     "label": "Text 33 · Test",
+     "type": "text",
+     "default": "Test"
+    },
+    {
+     "id": "f53",
+     "label": "Title 5 · Test with real data and hu…",
+     "type": "text",
+     "default": "Test with real data and human review"
+    },
+    {
+     "id": "f54",
+     "label": "Text 34 · We run every workflow on r…",
+     "type": "textarea",
+     "default": "We run every workflow on real records, check AI output quality, add approval steps where needed, and set up error alerts and retries before launch."
+    },
+    {
+     "id": "f55",
+     "label": "Icon (f55)",
+     "type": "icon",
+     "default": "checkcircle"
+    },
+    {
+     "id": "f56",
+     "label": "Text 35 · What you get",
+     "type": "text",
+     "default": "What you get"
+    },
+    {
+     "id": "f57",
+     "label": "Label 8 · Tested workflows ready to …",
+     "type": "text",
+     "default": "Tested workflows ready to launch"
+    }
+   ]
+  },
+  {
+   "label": "Test with real data and human review · items 1",
+   "repeater": {
+    "id": "r15",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Label",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Focus",
+      "f2": "Quality and guardrails"
+     },
+     {
+      "f1": "Timeline",
+      "f2": "Weeks 3 to 4"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Test with real data and human review · items 2",
+   "repeater": {
+    "id": "r16",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "200 test records"
+     },
+     {
+      "f1": "Human review on"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Test with real data and human review · items 3",
+   "repeater": {
+    "id": "r17",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Text 2",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Data accuracy",
+      "f2": "Passed"
+     },
+     {
+      "f1": "AI output quality",
+      "f2": "Passed"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Test with real data and human review · items 4",
+   "repeater": {
+    "id": "r18",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Text 2",
+      "type": "text"
+     },
+     {
+      "id": "v9",
+      "label": "Style 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Approval steps",
+      "f2": "Testing",
+      "v9": "animation-duration: 6s"
+     },
+     {
+      "f1": "Error alerts",
+      "f2": "Queued",
+      "v9": "animation-duration: 9s"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Test with real data and human review · items 5",
+   "repeater": {
+    "id": "r19",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Icon",
+      "type": "icon"
+     },
+     {
+      "id": "f2",
+      "label": "Title",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "shield",
+      "f2": "QA on real data",
+      "f3": "Live records, not demos."
+     },
+     {
+      "f1": "users",
+      "f2": "Human review",
+      "f3": "Approvals on sensitive steps."
+     },
+     {
+      "f1": "alert",
+      "f2": "Error alerts",
+      "f3": "Failures caught and retried."
+     }
+    ]
+   }
+  },
+  {
+   "label": "Monitor, measure, and improve",
+   "fields": [
+    {
+     "id": "f58",
+     "label": "Text 36 · 06",
+     "type": "text",
+     "default": "06"
+    },
+    {
+     "id": "f59",
+     "label": "Text 37 · Optimize",
+     "type": "text",
+     "default": "Optimize"
+    },
+    {
+     "id": "f60",
+     "label": "Title 6 · Monitor, measure, and impr…",
+     "type": "text",
+     "default": "Monitor, measure, and improve"
+    },
+    {
+     "id": "f61",
+     "label": "Text 38 · We track runs, costs, time…",
+     "type": "textarea",
+     "default": "We track runs, costs, time saved, and pipeline impact, then refine prompts, rules, and steps as your operations change."
+    },
+    {
+     "id": "f62",
+     "label": "Icon (f62)",
+     "type": "icon",
+     "default": "checkcircle"
+    },
+    {
+     "id": "f63",
+     "label": "Text 39 · What you get",
+     "type": "text",
+     "default": "What you get"
+    },
+    {
+     "id": "f64",
+     "label": "Label 9 · Monthly reports and improv…",
+     "type": "text",
+     "default": "Monthly reports and improvements"
+    },
+    {
+     "id": "f65",
+     "label": "Text 40 · Hours saved",
+     "type": "text",
+     "default": "Hours saved"
+    },
+    {
+     "id": "f66",
+     "label": "Highlight 2 · Growing",
+     "type": "text",
+     "default": "Growing"
+    }
+   ]
+  },
+  {
+   "label": "Monitor, measure, and improve · items 1",
+   "repeater": {
+    "id": "r20",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Label",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Focus",
+      "f2": "Results and costs"
+     },
+     {
+      "f1": "Timeline",
+      "f2": "Every month"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Monitor, measure, and improve · items 2",
+   "repeater": {
+    "id": "r21",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Month 1"
+     },
+     {
+      "f1": "2"
+     },
+     {
+      "f1": "3"
+     },
+     {
+      "f1": "4"
+     },
+     {
+      "f1": "5"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Monitor, measure, and improve · items 3",
+   "repeater": {
+    "id": "r22",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Prompts tuned"
+     },
+     {
+      "f1": "New workflows added"
+     },
+     {
+      "f1": "Costs tracked"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Monitor, measure, and improve · items 4",
+   "repeater": {
+    "id": "r23",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Icon",
+      "type": "icon"
+     },
+     {
+      "id": "f2",
+      "label": "Title",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "chart",
+      "f2": "Run reports",
+      "f3": "Time saved and costs tracked."
+     },
+     {
+      "f1": "loop",
+      "f2": "Prompt tuning",
+      "f3": "AI output keeps improving."
+     },
+     {
+      "f1": "trophy",
+      "f2": "New workflows",
+      "f3": "More manual work removed."
+     }
+    ]
+   }
+  }
+ ]
+}

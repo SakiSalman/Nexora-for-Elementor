@@ -1,0 +1,336 @@
+{
+ "key": "aw",
+ "wrap": "",
+ "design": "aw",
+ "sections": [
+  {
+   "label": "Header",
+   "fields": [
+    {
+     "id": "f1",
+     "label": "Eyebrow",
+     "type": "text",
+     "default": "Services"
+    },
+    {
+     "id": "f2",
+     "label": "Heading",
+     "type": "text",
+     "default": "AI workflow automation services"
+    },
+    {
+     "id": "f3",
+     "label": "Highlight",
+     "type": "text",
+     "default": "built around your GTM"
+    },
+    {
+     "id": "f4",
+     "label": "Description",
+     "type": "textarea",
+     "default": "Research, data, personalization, multichannel outreach, CRM, and reporting, connected in one AI workflow system so your team does less manual work."
+    }
+   ]
+  },
+  {
+   "label": "AI Prospecting & Research Automation",
+   "fields": [
+    {
+     "id": "f5",
+     "label": "Icon (f5)",
+     "type": "icon",
+     "default": "target"
+    },
+    {
+     "id": "f6",
+     "label": "Text · Most popular",
+     "type": "text",
+     "default": "Most popular"
+    },
+    {
+     "id": "f7",
+     "label": "Title · AI Prospecting & Research …",
+     "type": "text",
+     "default": "AI Prospecting & Research Automation"
+    },
+    {
+     "id": "f8",
+     "label": "Text 2 · We automate account resear…",
+     "type": "textarea",
+     "default": "We automate account research, data enrichment, and qualification, so your team only spends time on accounts that fit and are ready to talk."
+    }
+   ]
+  },
+  {
+   "label": "AI Prospecting & Research Automation · items",
+   "repeater": {
+    "id": "r1",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Account research"
+     },
+     {
+      "f1": "Data enrichment"
+     },
+     {
+      "f1": "Fit scoring"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Data Scraping & Enrichment",
+   "fields": [
+    {
+     "id": "f9",
+     "label": "Icon (f9)",
+     "type": "icon",
+     "default": "database"
+    },
+    {
+     "id": "f10",
+     "label": "Title 2 · Data Scraping & Enrichment",
+     "type": "text",
+     "default": "Data Scraping & Enrichment"
+    },
+    {
+     "id": "f11",
+     "label": "Text 3 · We scrape websites, direct…",
+     "type": "textarea",
+     "default": "We scrape websites, directories, and LinkedIn searches, then clean, dedupe, and verify every record automatically."
+    }
+   ]
+  },
+  {
+   "label": "AI Personalization at Scale",
+   "fields": [
+    {
+     "id": "f12",
+     "label": "Icon (f12)",
+     "type": "icon",
+     "default": "pen"
+    },
+    {
+     "id": "f13",
+     "label": "Title 3 · AI Personalization at Scal…",
+     "type": "text",
+     "default": "AI Personalization at Scale"
+    },
+    {
+     "id": "f14",
+     "label": "Text 4 · AI turns research into rel…",
+     "type": "textarea",
+     "default": "AI turns research into relevant first lines and angles for every contact, written in your tone and checked before sending."
+    }
+   ]
+  },
+  {
+   "label": "Multichannel Outreach Automation",
+   "fields": [
+    {
+     "id": "f15",
+     "label": "Icon (f15)",
+     "type": "icon",
+     "default": "send"
+    },
+    {
+     "id": "f16",
+     "label": "Title 4 · Multichannel Outreach Auto…",
+     "type": "text",
+     "default": "Multichannel Outreach Automation"
+    },
+    {
+     "id": "f17",
+     "label": "Text 5 · Outreach runs across email…",
+     "type": "textarea",
+     "default": "Outreach runs across email, LinkedIn, SMS, WhatsApp, and calls from one workflow, and AI picks the next step based on how each prospect engages."
+    }
+   ]
+  },
+  {
+   "label": "Multichannel Outreach Automation · items",
+   "repeater": {
+    "id": "r2",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Item",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "✓",
+      "f2": "Email and LinkedIn sequences"
+     },
+     {
+      "f1": "✓",
+      "f2": "SMS and WhatsApp follow-ups"
+     },
+     {
+      "f1": "✓",
+      "f2": "AI call tasks and voice agents"
+     },
+     {
+      "f1": "✓",
+      "f2": "Reply detection on every channel"
+     }
+    ]
+   }
+  },
+  {
+   "label": "AI Reply Handling",
+   "fields": [
+    {
+     "id": "f18",
+     "label": "Icon (f18)",
+     "type": "icon",
+     "default": "chat"
+    },
+    {
+     "id": "f19",
+     "label": "Title 5 · AI Reply Handling",
+     "type": "text",
+     "default": "AI Reply Handling"
+    },
+    {
+     "id": "f20",
+     "label": "Text 6 · AI reads every reply, tags…",
+     "type": "textarea",
+     "default": "AI reads every reply, tags intent, answers simple questions, and routes interested prospects to the right rep."
+    }
+   ]
+  },
+  {
+   "label": "CRM Automation & Hygiene",
+   "fields": [
+    {
+     "id": "f21",
+     "label": "Icon (f21)",
+     "type": "icon",
+     "default": "card"
+    },
+    {
+     "id": "f22",
+     "label": "Title 6 · CRM Automation & Hygiene",
+     "type": "text",
+     "default": "CRM Automation & Hygiene"
+    },
+    {
+     "id": "f23",
+     "label": "Text 7 · Records, stages, tasks, an…",
+     "type": "textarea",
+     "default": "Records, stages, tasks, and activity update automatically, while duplicates and missing fields are fixed every night."
+    }
+   ]
+  },
+  {
+   "label": "AI Agents for Sales Ops",
+   "fields": [
+    {
+     "id": "f24",
+     "label": "Icon (f24)",
+     "type": "icon",
+     "default": "chip"
+    },
+    {
+     "id": "f25",
+     "label": "Title 7 · AI Agents for Sales Ops",
+     "type": "text",
+     "default": "AI Agents for Sales Ops"
+    },
+    {
+     "id": "f26",
+     "label": "Text 8 · Custom AI agents prepare m…",
+     "type": "textarea",
+     "default": "Custom AI agents prepare meeting briefs, draft follow-ups, and answer internal questions from your CRM data."
+    }
+   ]
+  },
+  {
+   "label": "Lead Routing & Alerts",
+   "fields": [
+    {
+     "id": "f27",
+     "label": "Icon (f27)",
+     "type": "icon",
+     "default": "connect"
+    },
+    {
+     "id": "f28",
+     "label": "Title 8 · Lead Routing & Alerts",
+     "type": "text",
+     "default": "Lead Routing & Alerts"
+    },
+    {
+     "id": "f29",
+     "label": "Text 9 · Leads and buying signals r…",
+     "type": "textarea",
+     "default": "Leads and buying signals reach the right owner in minutes, with context sent straight to your team’s workspace."
+    }
+   ]
+  },
+  {
+   "label": "Revenue Orchestration & Reporting",
+   "fields": [
+    {
+     "id": "f30",
+     "label": "Icon (f30)",
+     "type": "icon",
+     "default": "chart"
+    },
+    {
+     "id": "f31",
+     "label": "Title 9 · Revenue Orchestration & Re…",
+     "type": "text",
+     "default": "Revenue Orchestration & Reporting"
+    },
+    {
+     "id": "f32",
+     "label": "Text 10 · We connect routing, handof…",
+     "type": "textarea",
+     "default": "We connect routing, handoffs, and reporting into one system, so pipeline health, workflow runs, and time saved are visible every week."
+    }
+   ]
+  },
+  {
+   "label": "Revenue Orchestration & Reporting · items",
+   "repeater": {
+    "id": "r3",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Handoff automation"
+     },
+     {
+      "f1": "Pipeline reports"
+     },
+     {
+      "f1": "Workflow monitoring"
+     }
+    ]
+   }
+  }
+ ]
+}

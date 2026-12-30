@@ -381,5 +381,6 @@ if ( ! function_exists( 'nexora_ph_ce_problem_register_content_controls' ) ) {
 		$widget->end_controls_section();
 		require_once NEXORA_ELE_PATH . 'includes/ph-tpl.php';
 		nexora_ph_tpl_setup( $widget, 'ph-ce-problem', 'problem_template', [ 'em' => esc_html__( 'Email Marketing', 'nexora-elementor' ), 'at' => esc_html__( 'Attio CRM Setup', 'nexora-elementor' ), 'hs' => esc_html__( 'HubSpot CRM Consulting', 'nexora-elementor' ) ] );
+		nexora_ph_tpl_setup( $widget, 'ph-ce-problem', 'problem_template', [ 'gt' => esc_html__( 'Go-To-Market Services', 'nexora-elementor' ), 'fn' => esc_html__( 'Fintech Lead Generation', 'nexora-elementor' ), 'aw' => esc_html__( 'AI Workflow Automation', 'nexora-elementor' ) ] );
 	}
 }

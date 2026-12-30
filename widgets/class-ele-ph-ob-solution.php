@@ -66,7 +66,7 @@ if ( ! class_exists( 'Nexora_PH_OB_Solution_Widget', false ) ) {
 				require_once NEXORA_ELE_PATH . 'includes/ph-tpl.php';
 			}
 
-			return nexora_ph_tpl_style_depends( $this, 'solution_template', [ 'nexora-ph-fonts', 'nexora-ph-shared', 'nexora-ph-ob-solution', 'nexora-ph-abm-solution', 'nexora-ph-svc' ] );
+			return nexora_ph_tpl_style_depends( $this, 'solution_template', [ 'nexora-ph-fonts', 'nexora-ph-shared', 'nexora-ph-ob-solution', 'nexora-ph-abm-solution', 'nexora-ph-svc', 'nexora-ph-svc-gt', 'nexora-ph-svc-aw' ] );
 		}
 
 		/**
@@ -122,7 +122,7 @@ if ( ! class_exists( 'Nexora_PH_OB_Solution_Widget', false ) ) {
 			}
 
 			// Template presets: design copy of a service page, compiled from its design (see includes/ph-tpl.php).
-			if ( isset( $settings['solution_template'] ) && in_array( $settings['solution_template'], [ 'em' ], true ) ) {
+			if ( isset( $settings['solution_template'] ) && in_array( $settings['solution_template'], [ 'em', 'gt', 'fn', 'aw' ], true ) ) {
 				require_once NEXORA_ELE_PATH . 'includes/ph-tpl.php';
 				nexora_ph_tpl_render( 'ob-solution', 'ph-ob-solution', (string) $settings['solution_template'], $uid, $settings );
 				return;

@@ -41,6 +41,63 @@ if ( ! function_exists( 'nexora_ph_nav_register_content_controls' ) ) {
 		}
 
 		$widget->start_controls_section(
+			'section_nav_template',
+			[
+				'label' => esc_html__( 'Template style', 'nexora-elementor' ),
+				'tab'   => Controls_Manager::TAB_CONTENT,
+			]
+		);
+
+		$widget->add_control(
+			'nav_template',
+			[
+				'label'       => esc_html__( 'Template style', 'nexora-elementor' ),
+				'type'        => Controls_Manager::SELECT,
+				'options'     => [
+					''   => esc_html__( 'Default', 'nexora-elementor' ),
+					'aw' => esc_html__( 'AI Workflow Automation', 'nexora-elementor' ),
+				],
+				'default'     => '',
+				'label_block' => true,
+				'description' => esc_html__( 'AI Workflow Automation: white logo and light links over the dark hero, normal colors on scroll. Its links show until you select a WordPress menu.', 'nexora-elementor' ),
+			]
+		);
+
+		$widget->add_control(
+			'aw_top_text',
+			[
+				'label'       => esc_html__( 'Links at the top of the page', 'nexora-elementor' ),
+				'type'        => Controls_Manager::COLOR,
+				'default'     => '',
+				'description' => esc_html__( 'Shown over the dark hero, before scrolling.', 'nexora-elementor' ),
+				'selectors'   => [
+					'{{WRAPPER}} .nav.nav-aw' => '--ph-nav-top-text: {{VALUE}};',
+				],
+				'condition'   => [
+					'nav_template' => 'aw',
+				],
+			]
+		);
+
+		$widget->add_control(
+			'aw_panel_text',
+			[
+				'label'       => esc_html__( 'Open menu text', 'nexora-elementor' ),
+				'type'        => Controls_Manager::COLOR,
+				'default'     => '',
+				'description' => esc_html__( 'Text of the open tab and its dropdown. They have a light background, so keep this dark.', 'nexora-elementor' ),
+				'selectors'   => [
+					'{{WRAPPER}} .nav.nav-aw' => '--ph-nav-panel-text: {{VALUE}};',
+				],
+				'condition'   => [
+					'nav_template' => 'aw',
+				],
+			]
+		);
+
+		$widget->end_controls_section();
+
+		$widget->start_controls_section(
 			'section_nav_logo',
 			[
 				'label' => esc_html__( 'Logo', 'nexora-elementor' ),
@@ -87,6 +144,49 @@ if ( ! function_exists( 'nexora_ph_nav_register_content_controls' ) ) {
 			]
 		);
 
+		$widget->add_control(
+			'nav_top_style',
+			[
+				'label'       => esc_html__( 'Colors at the top of the page', 'nexora-elementor' ),
+				'type'        => Controls_Manager::SELECT,
+				'options'     => [
+					''      => esc_html__( 'Dark text (light hero)', 'nexora-elementor' ),
+					'light' => esc_html__( 'Light text (dark hero)', 'nexora-elementor' ),
+				],
+				'default'     => '',
+				'label_block' => true,
+				'separator'   => 'before',
+				'description' => esc_html__( 'Light text suits a dark hero, such as AI Workflow Automation. The normal colors come back on scroll.', 'nexora-elementor' ),
+				'condition'   => [
+					'nav_template' => '',
+				],
+			]
+		);
+
+		$widget->add_control(
+			'logo_image_light',
+			[
+				'label'      => esc_html__( 'Light logo', 'nexora-elementor' ),
+				'type'       => Controls_Manager::MEDIA,
+				'default'    => [
+					'url' => defined( 'NEXORA_ELE_URL' ) ? NEXORA_ELE_URL . 'assets/images/prospects/logo-white.png' : '',
+				],
+				'conditions' => [
+					'relation' => 'or',
+					'terms'    => [
+						[
+							'name'  => 'nav_top_style',
+							'value' => 'light',
+						],
+						[
+							'name'  => 'nav_template',
+							'value' => 'aw',
+						],
+					],
+				],
+			]
+		);
+
 		$widget->end_controls_section();
 
 		$widget->start_controls_section(
@@ -106,6 +206,61 @@ if ( ! function_exists( 'nexora_ph_nav_register_content_controls' ) ) {
 				'default'     => '',
 				'label_block' => true,
 				'description' => esc_html__( 'Top-level items come from this menu. Check Mega menu on one item under Appearance → Menus.', 'nexora-elementor' ),
+			]
+		);
+
+		$links = new Repeater();
+
+		$links->add_control(
+			'link_label',
+			[
+				'label'       => esc_html__( 'Label', 'nexora-elementor' ),
+				'type'        => Controls_Manager::TEXT,
+				'default'     => '',
+				'label_block' => true,
+			]
+		);
+
+		$links->add_control(
+			'link_type',
+			[
+				'label'   => esc_html__( 'Type', 'nexora-elementor' ),
+				'type'    => Controls_Manager::SELECT,
+				'options' => [
+					'link'  => esc_html__( 'Link', 'nexora-elementor' ),
+					'arrow' => esc_html__( 'Link with arrow', 'nexora-elementor' ),
+					'mega'  => esc_html__( 'Mega menu', 'nexora-elementor' ),
+				],
+				'default' => 'link',
+			]
+		);
+
+		$links->add_control(
+			'link_url',
+			[
+				'label'       => esc_html__( 'Link', 'nexora-elementor' ),
+				'type'        => Controls_Manager::TEXT,
+				'default'     => '',
+				'label_block' => true,
+				'condition'   => [
+					'link_type!' => 'mega',
+				],
+			]
+		);
+
+		$widget->add_control(
+			'aw_links',
+			[
+				'label'       => esc_html__( 'Template links', 'nexora-elementor' ),
+				'type'        => Controls_Manager::REPEATER,
+				'fields'      => $links->get_controls(),
+				'default'     => nexora_ph_nav_default_links(),
+				'title_field' => '{{{ link_label }}}',
+				'description' => esc_html__( 'Used while no WordPress menu is selected. Only one item can be the mega menu.', 'nexora-elementor' ),
+				'condition'   => [
+					'nav_template' => 'aw',
+					'nav_menu'     => '',
+				],
 			]
 		);
 

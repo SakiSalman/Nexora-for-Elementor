@@ -93,6 +93,10 @@ if ( ! function_exists( 'nexora_ph_tpl_control' ) ) {
 				'url' => nexora_ph_tpl_image_url( (string) $def ),
 				'id'  => '',
 			);
+		} elseif ( 'select' === $type ) {
+			$args['type']    = $cm::SELECT;
+			$args['default'] = (string) $def;
+			$args['options'] = isset( $f['options'] ) && is_array( $f['options'] ) ? $f['options'] : array();
 		} elseif ( 'textarea' === $type ) {
 			$args['type']        = $cm::TEXTAREA;
 			$args['default']     = (string) $def;
@@ -122,7 +126,7 @@ if ( ! function_exists( 'nexora_ph_tpl_row_defaults' ) ) {
 		foreach ( $r['rows'] as $row ) {
 			foreach ( $row as $id => $v ) {
 				if ( 'image' === ( $types[ $id ] ?? '' ) ) {
-					$row[ $id ] = array( 'url' => nexora_ph_tpl_image_url( (string) $v ), 'id' => '' );
+					$row[ $id ] = array( 'url' => '' === (string) $v ? '' : nexora_ph_tpl_image_url( (string) $v ), 'id' => '' );
 				} elseif ( 'url' === ( $types[ $id ] ?? '' ) ) {
 					$row[ $id ] = array( 'url' => (string) $v, 'is_external' => false, 'nofollow' => false );
 				}
@@ -293,6 +297,14 @@ if ( ! function_exists( 'nexora_ph_tpl_fill' ) ) {
 	 * @param array<string, mixed>                  $values Values by field id (missing = default).
 	 */
 	function nexora_ph_tpl_fill( string $html, array $fields, array $values ): string {
+		// {{?field}}...{{/?field}}: printed only when the field has a value (an optional logo, for example).
+		$html = (string) preg_replace_callback(
+			'/\{\{\?(\w+)\}\}(.*?)\{\{\/\?\1\}\}/s',
+			static function ( $m ) use ( $fields, $values ) {
+				return isset( $fields[ $m[1] ] ) && '' !== nexora_ph_tpl_value( $fields[ $m[1] ], $values[ $m[1] ] ?? null ) ? $m[2] : '';
+			},
+			$html
+		);
 		$html = preg_replace_callback(
 			'/\{\{\{(\w+)\}\}\}/',
 			static function ( $m ) use ( $fields, $values ) {
@@ -347,7 +359,19 @@ if ( ! function_exists( 'nexora_ph_tpl_style_depends' ) ) {
 				return $deps;
 			}
 		}
-		if ( ! in_array( $val, array( 'em', 'at', 'hs', 'atc', 'hsc' ), true ) ) {
+		if ( '' === $val ) {
+			return $deps;
+		}
+		if ( 'aw' === $val ) {
+			return array_values( array_intersect( $deps, array( 'nexora-ph-fonts', 'nexora-ph-shared', 'nexora-ph-stories', 'nexora-ph-svc-aw' ) ) );
+		}
+		if ( in_array( $val, array( 'gt', 'fn' ), true ) ) {
+			// Stories keeps its own stylesheet: only its header changes with the page design.
+			return array_values( array_intersect( $deps, array( 'nexora-ph-fonts', 'nexora-ph-shared', 'nexora-ph-stories', 'nexora-ph-cases', 'nexora-ph-svc-gt' ) ) );
+		}
+		// Every other template never uses the Go-To-Market / Fintech or AI Workflow stylesheets.
+		$deps = array_values( array_diff( $deps, array( 'nexora-ph-svc-gt', 'nexora-ph-svc-aw' ) ) );
+		if ( 'stories_crm_design' === $control || ! in_array( $val, array( 'em', 'at', 'hs', 'atc', 'hsc' ), true ) ) {
 			return $deps;
 		}
 

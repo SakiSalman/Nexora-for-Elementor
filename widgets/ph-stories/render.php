@@ -60,9 +60,14 @@ $html = nexora_ph_stories_apply_media( $html, $settings );
 
 if ( $crm ) {
 	// Design stylesheet scope (assets/css/nexora-ph-svc.css) so the section matches the service-page designs.
-	$design = isset( $settings['stories_crm_design'] ) && in_array( $settings['stories_crm_design'], [ 'at', 'hs' ], true ) ? $settings['stories_crm_design'] : 'em';
+	$design = isset( $settings['stories_crm_design'] ) && in_array( $settings['stories_crm_design'], [ 'at', 'hs', 'gt', 'fn', 'aw' ], true ) ? $settings['stories_crm_design'] : 'em';
 	if ( 'hs' === $design ) {
 		$html = '<div class="hsp">' . $html . '</div>';
+	}
+	if ( 'gt' === $design || 'fn' === $design ) {
+		// Go-To-Market and Fintech share one design scope (assets/css/nexora-ph-svc-gt.css).
+		$html   = '<div class="gtp">' . $html . '</div>';
+		$design = 'gt';
 	}
 	$html = '<div class="nx-svc nx-' . $design . '">' . $html . '</div>';
 }

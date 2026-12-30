@@ -437,6 +437,12 @@ if ( ! class_exists( 'Nexora_Ele_Widget_Registry', false ) ) {
 							'deps'   => [ 'nexora-ph-shared' ],
 							'ver'    => true,
 						],
+						[
+							'handle' => 'nexora-ph-svc-gt',
+							'src'    => 'assets/css/nexora-ph-svc-gt.css',
+							'deps'   => [ 'nexora-ph-shared' ],
+							'ver'    => true,
+						],
 					],
 					'scripts'         => [
 						[
@@ -593,6 +599,12 @@ if ( ! class_exists( 'Nexora_Ele_Widget_Registry', false ) ) {
 						'deps'   => [ 'nexora-ph-shared' ],
 						'ver'    => true,
 					],
+						[
+							'handle' => 'nexora-ph-svc-gt',
+							'src'    => 'assets/css/nexora-ph-svc-gt.css',
+							'deps'   => [ 'nexora-ph-shared' ],
+							'ver'    => true,
+						],
 					],
 					'scripts'         => [
 						[
@@ -776,6 +788,18 @@ if ( ! class_exists( 'Nexora_Ele_Widget_Registry', false ) ) {
 							'deps'   => [ 'nexora-ph-shared' ],
 							'ver'    => true,
 						],
+						[
+							'handle' => 'nexora-ph-svc-gt',
+							'src'    => 'assets/css/nexora-ph-svc-gt.css',
+							'deps'   => [ 'nexora-ph-shared' ],
+							'ver'    => true,
+						],
+						[
+							'handle' => 'nexora-ph-svc-aw',
+							'src'    => 'assets/css/nexora-ph-svc-aw.css',
+							'deps'   => [ 'nexora-ph-shared' ],
+							'ver'    => true,
+						],
 					],
 					'scripts'         => [
 						[
@@ -820,6 +844,18 @@ if ( ! class_exists( 'Nexora_Ele_Widget_Registry', false ) ) {
 							'deps'   => [ 'nexora-ph-shared' ],
 							'ver'    => true,
 						],
+						[
+							'handle' => 'nexora-ph-svc-gt',
+							'src'    => 'assets/css/nexora-ph-svc-gt.css',
+							'deps'   => [ 'nexora-ph-shared' ],
+							'ver'    => true,
+						],
+						[
+							'handle' => 'nexora-ph-svc-aw',
+							'src'    => 'assets/css/nexora-ph-svc-aw.css',
+							'deps'   => [ 'nexora-ph-shared' ],
+							'ver'    => true,
+						],
 					],
 					'scripts'         => [],
 				],
@@ -859,6 +895,18 @@ if ( ! class_exists( 'Nexora_Ele_Widget_Registry', false ) ) {
 						[
 							'handle' => 'nexora-ph-svc',
 							'src'    => 'assets/css/nexora-ph-svc.css',
+							'deps'   => [ 'nexora-ph-shared' ],
+							'ver'    => true,
+						],
+						[
+							'handle' => 'nexora-ph-svc-gt',
+							'src'    => 'assets/css/nexora-ph-svc-gt.css',
+							'deps'   => [ 'nexora-ph-shared' ],
+							'ver'    => true,
+						],
+						[
+							'handle' => 'nexora-ph-svc-aw',
+							'src'    => 'assets/css/nexora-ph-svc-aw.css',
 							'deps'   => [ 'nexora-ph-shared' ],
 							'ver'    => true,
 						],
@@ -969,6 +1017,18 @@ if ( ! class_exists( 'Nexora_Ele_Widget_Registry', false ) ) {
 						[
 							'handle' => 'nexora-ph-svc',
 							'src'    => 'assets/css/nexora-ph-svc.css',
+							'deps'   => [ 'nexora-ph-shared' ],
+							'ver'    => true,
+						],
+						[
+							'handle' => 'nexora-ph-svc-gt',
+							'src'    => 'assets/css/nexora-ph-svc-gt.css',
+							'deps'   => [ 'nexora-ph-shared' ],
+							'ver'    => true,
+						],
+						[
+							'handle' => 'nexora-ph-svc-aw',
+							'src'    => 'assets/css/nexora-ph-svc-aw.css',
 							'deps'   => [ 'nexora-ph-shared' ],
 							'ver'    => true,
 						],
@@ -1088,6 +1148,18 @@ if ( ! class_exists( 'Nexora_Ele_Widget_Registry', false ) ) {
 							'deps'   => [ 'nexora-ph-shared' ],
 							'ver'    => true,
 						],
+						[
+							'handle' => 'nexora-ph-svc-gt',
+							'src'    => 'assets/css/nexora-ph-svc-gt.css',
+							'deps'   => [ 'nexora-ph-shared' ],
+							'ver'    => true,
+						],
+						[
+							'handle' => 'nexora-ph-svc-aw',
+							'src'    => 'assets/css/nexora-ph-svc-aw.css',
+							'deps'   => [ 'nexora-ph-shared' ],
+							'ver'    => true,
+						],
 					],
 					'scripts'         => [
 						[
@@ -1177,11 +1249,30 @@ if ( ! class_exists( 'Nexora_Ele_Widget_Registry', false ) ) {
 							'deps'   => [ 'nexora-ph-shared' ],
 							'ver'    => true,
 						],
+						[
+							'handle' => 'nexora-ph-svc-gt',
+							'src'    => 'assets/css/nexora-ph-svc-gt.css',
+							'deps'   => [ 'nexora-ph-shared' ],
+							'ver'    => true,
+						],
+						[
+							'handle' => 'nexora-ph-svc-aw',
+							'src'    => 'assets/css/nexora-ph-svc-aw.css',
+							'deps'   => [ 'nexora-ph-shared' ],
+							'ver'    => true,
+						],
 					],
 					'scripts'         => [
 						[
 							'handle'    => 'nexora-ph-ce-hover',
 							'src'       => 'assets/js/nexora-ph-ce-hover.js',
+							'deps'      => [],
+							'ver'       => true,
+							'in_footer' => true,
+						],
+						[
+							'handle'    => 'nexora-ph-svc-gt',
+							'src'       => 'assets/js/nexora-ph-svc-gt.js',
 							'deps'      => [],
 							'ver'       => true,
 							'in_footer' => true,
@@ -1278,6 +1369,18 @@ if ( ! class_exists( 'Nexora_Ele_Widget_Registry', false ) ) {
 							'deps'   => [ 'nexora-ph-shared' ],
 							'ver'    => true,
 						],
+						[
+							'handle' => 'nexora-ph-svc-gt',
+							'src'    => 'assets/css/nexora-ph-svc-gt.css',
+							'deps'   => [ 'nexora-ph-shared' ],
+							'ver'    => true,
+						],
+						[
+							'handle' => 'nexora-ph-svc-aw',
+							'src'    => 'assets/css/nexora-ph-svc-aw.css',
+							'deps'   => [ 'nexora-ph-shared' ],
+							'ver'    => true,
+						],
 					],
 					'scripts'         => [],
 				],
@@ -1347,6 +1450,18 @@ if ( ! class_exists( 'Nexora_Ele_Widget_Registry', false ) ) {
 						[
 							'handle' => 'nexora-ph-svc',
 							'src'    => 'assets/css/nexora-ph-svc.css',
+							'deps'   => [ 'nexora-ph-shared' ],
+							'ver'    => true,
+						],
+						[
+							'handle' => 'nexora-ph-svc-gt',
+							'src'    => 'assets/css/nexora-ph-svc-gt.css',
+							'deps'   => [ 'nexora-ph-shared' ],
+							'ver'    => true,
+						],
+						[
+							'handle' => 'nexora-ph-svc-aw',
+							'src'    => 'assets/css/nexora-ph-svc-aw.css',
 							'deps'   => [ 'nexora-ph-shared' ],
 							'ver'    => true,
 						],
@@ -1591,6 +1706,142 @@ if ( ! class_exists( 'Nexora_Ele_Widget_Registry', false ) ) {
 							'ver'    => true,
 						],
 					],
+					'scripts'         => [
+						[
+							'handle'    => 'nexora-ph-crm-tabs',
+							'src'       => 'assets/js/nexora-ph-crm-tabs.js',
+							'deps'      => [],
+							'ver'       => true,
+							'in_footer' => true,
+						],
+					],
+				],
+				'ele-ph-gtm-flow' => [
+					'id'              => 'ele-ph-gtm-flow',
+					'title'           => __( 'GTM Workflow', 'nexora-elementor' ),
+					'description'     => __( 'Interactive GTM workflow board: tap a step to see what happens, with an at a glance view.', 'nexora-elementor' ),
+					'file'            => 'widgets/class-ele-ph-gtm-flow.php',
+					'class'           => 'Nexora_PH_Gtm_Flow_Widget',
+					'default_enabled' => true,
+					'styles'          => [
+						[
+							'handle'   => 'nexora-ph-fonts',
+							'src'      => 'https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Poppins:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap',
+							'deps'     => [],
+							'ver'      => null,
+							'external' => true,
+						],
+						[
+							'handle' => 'nexora-ph-shared',
+							'src'    => 'assets/css/nexora-ph-shared.css',
+							'deps'   => [ 'nexora-ph-fonts' ],
+							'ver'    => true,
+						],
+						[
+							'handle' => 'nexora-ph-svc-gt',
+							'src'    => 'assets/css/nexora-ph-svc-gt.css',
+							'deps'   => [ 'nexora-ph-shared' ],
+							'ver'    => true,
+						],
+					],
+					'scripts'         => [
+						[
+							'handle'    => 'nexora-ph-svc-gt',
+							'src'       => 'assets/js/nexora-ph-svc-gt.js',
+							'deps'      => [],
+							'ver'       => true,
+							'in_footer' => true,
+						],
+					],
+				],
+				'ele-ph-workflows' => [
+					'id'              => 'ele-ph-workflows',
+					'title'           => __( 'Workflow Library', 'nexora-elementor' ),
+					'description'     => __( 'Cards of ready-made automations: a trigger, the tools it runs through and the result.', 'nexora-elementor' ),
+					'file'            => 'widgets/class-ele-ph-workflows.php',
+					'class'           => 'Nexora_PH_Workflows_Widget',
+					'default_enabled' => true,
+					'styles'          => [
+						[
+							'handle'   => 'nexora-ph-fonts',
+							'src'      => 'https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Poppins:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap',
+							'deps'     => [],
+							'ver'      => null,
+							'external' => true,
+						],
+						[
+							'handle' => 'nexora-ph-shared',
+							'src'    => 'assets/css/nexora-ph-shared.css',
+							'deps'   => [ 'nexora-ph-fonts' ],
+							'ver'    => true,
+						],
+						[
+							'handle' => 'nexora-ph-svc-aw',
+							'src'    => 'assets/css/nexora-ph-svc-aw.css',
+							'deps'   => [ 'nexora-ph-shared' ],
+							'ver'    => true,
+						],
+					],
+					'scripts'         => [],
+				],
+				'ele-ph-guardrails' => [
+					'id'              => 'ele-ph-guardrails',
+					'title'           => __( 'Guardrails + Run Log', 'nexora-elementor' ),
+					'description'     => __( 'Reliability points next to a live run log of a workflow.', 'nexora-elementor' ),
+					'file'            => 'widgets/class-ele-ph-guardrails.php',
+					'class'           => 'Nexora_PH_Guardrails_Widget',
+					'default_enabled' => true,
+					'styles'          => [
+						[
+							'handle'   => 'nexora-ph-fonts',
+							'src'      => 'https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Poppins:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap',
+							'deps'     => [],
+							'ver'      => null,
+							'external' => true,
+						],
+						[
+							'handle' => 'nexora-ph-shared',
+							'src'    => 'assets/css/nexora-ph-shared.css',
+							'deps'   => [ 'nexora-ph-fonts' ],
+							'ver'    => true,
+						],
+						[
+							'handle' => 'nexora-ph-svc-aw',
+							'src'    => 'assets/css/nexora-ph-svc-aw.css',
+							'deps'   => [ 'nexora-ph-shared' ],
+							'ver'    => true,
+						],
+					],
+					'scripts'         => [],
+				],
+				'ele-ph-markets' => [
+					'id'              => 'ele-ph-markets',
+					'title'           => __( 'Market Cards', 'nexora-elementor' ),
+					'description'     => __( 'Numbered market cards with an icon, text and audience label.', 'nexora-elementor' ),
+					'file'            => 'widgets/class-ele-ph-markets.php',
+					'class'           => 'Nexora_PH_Markets_Widget',
+					'default_enabled' => true,
+					'styles'          => [
+						[
+							'handle'   => 'nexora-ph-fonts',
+							'src'      => 'https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Poppins:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600&display=swap',
+							'deps'     => [],
+							'ver'      => null,
+							'external' => true,
+						],
+						[
+							'handle' => 'nexora-ph-shared',
+							'src'    => 'assets/css/nexora-ph-shared.css',
+							'deps'   => [ 'nexora-ph-fonts' ],
+							'ver'    => true,
+						],
+						[
+							'handle' => 'nexora-ph-svc-gt',
+							'src'    => 'assets/css/nexora-ph-svc-gt.css',
+							'deps'   => [ 'nexora-ph-shared' ],
+							'ver'    => true,
+						],
+					],
 					'scripts'         => [],
 				],
 				'ele-ph-ob-hero' => [
@@ -1635,6 +1886,18 @@ if ( ! class_exists( 'Nexora_Ele_Widget_Registry', false ) ) {
 						[
 							'handle' => 'nexora-ph-svc',
 							'src'    => 'assets/css/nexora-ph-svc.css',
+							'deps'   => [ 'nexora-ph-shared' ],
+							'ver'    => true,
+						],
+						[
+							'handle' => 'nexora-ph-svc-gt',
+							'src'    => 'assets/css/nexora-ph-svc-gt.css',
+							'deps'   => [ 'nexora-ph-shared' ],
+							'ver'    => true,
+						],
+						[
+							'handle' => 'nexora-ph-svc-aw',
+							'src'    => 'assets/css/nexora-ph-svc-aw.css',
 							'deps'   => [ 'nexora-ph-shared' ],
 							'ver'    => true,
 						],
@@ -1692,6 +1955,18 @@ if ( ! class_exists( 'Nexora_Ele_Widget_Registry', false ) ) {
 						[
 							'handle' => 'nexora-ph-svc',
 							'src'    => 'assets/css/nexora-ph-svc.css',
+							'deps'   => [ 'nexora-ph-shared' ],
+							'ver'    => true,
+						],
+						[
+							'handle' => 'nexora-ph-svc-gt',
+							'src'    => 'assets/css/nexora-ph-svc-gt.css',
+							'deps'   => [ 'nexora-ph-shared' ],
+							'ver'    => true,
+						],
+						[
+							'handle' => 'nexora-ph-svc-aw',
+							'src'    => 'assets/css/nexora-ph-svc-aw.css',
 							'deps'   => [ 'nexora-ph-shared' ],
 							'ver'    => true,
 						],
@@ -1794,6 +2069,18 @@ if ( ! class_exists( 'Nexora_Ele_Widget_Registry', false ) ) {
 						[
 							'handle' => 'nexora-ph-svc',
 							'src'    => 'assets/css/nexora-ph-svc.css',
+							'deps'   => [ 'nexora-ph-shared' ],
+							'ver'    => true,
+						],
+						[
+							'handle' => 'nexora-ph-svc-gt',
+							'src'    => 'assets/css/nexora-ph-svc-gt.css',
+							'deps'   => [ 'nexora-ph-shared' ],
+							'ver'    => true,
+						],
+						[
+							'handle' => 'nexora-ph-svc-aw',
+							'src'    => 'assets/css/nexora-ph-svc-aw.css',
 							'deps'   => [ 'nexora-ph-shared' ],
 							'ver'    => true,
 						],
@@ -2073,6 +2360,18 @@ if ( ! class_exists( 'Nexora_Ele_Widget_Registry', false ) ) {
 							'deps'   => [ 'nexora-ph-shared' ],
 							'ver'    => true,
 						],
+						[
+							'handle' => 'nexora-ph-svc-gt',
+							'src'    => 'assets/css/nexora-ph-svc-gt.css',
+							'deps'   => [ 'nexora-ph-shared' ],
+							'ver'    => true,
+						],
+						[
+							'handle' => 'nexora-ph-svc-aw',
+							'src'    => 'assets/css/nexora-ph-svc-aw.css',
+							'deps'   => [ 'nexora-ph-shared' ],
+							'ver'    => true,
+						],
 					],
 					'scripts'         => [
 						[
@@ -2085,6 +2384,13 @@ if ( ! class_exists( 'Nexora_Ele_Widget_Registry', false ) ) {
 						[
 							'handle'    => 'nexora-ph-ce-anchors',
 							'src'       => 'assets/js/nexora-ph-ce-anchors.js',
+							'deps'      => [],
+							'ver'       => true,
+							'in_footer' => true,
+						],
+						[
+							'handle'    => 'nexora-ph-svc-gt',
+							'src'       => 'assets/js/nexora-ph-svc-gt.js',
 							'deps'      => [],
 							'ver'       => true,
 							'in_footer' => true,

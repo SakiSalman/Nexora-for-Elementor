@@ -189,3 +189,25 @@
 @keyframes cm-z2s{0%,28%{transform:translateX(0)}33%,61%{transform:translateX(-33.333%)}66%,95%{transform:translateX(-66.666%)}100%{transform:translateX(0)}}
 @keyframes cm-z3m{0%,20%{transform:translateX(0)}40%,60%{transform:translateX(calc(100% + 30px))}80%,100%{transform:translateX(calc(200% + 60px));border-color:#22A06B}}
 @keyframes cm-z4d{to{stroke-dashoffset:0}}
+/* Phone: the four illustrations are absolute-positioned collages that were shrunk with zoom (text ~6-8px). Below 641px they flow as normal stacked cards at full size. */
+@media (max-width:760px){
+.nexora-ph-cm-solution .cs-stage{zoom:1;height:auto}
+.nexora-ph-cm-solution .cz-sc{position:relative;inset:auto;display:none;flex-direction:column;gap:14px;transform:none}
+.nexora-ph-cm-solution .cs-panel[data-on="0"] .cz1,
+.nexora-ph-cm-solution .cs-panel[data-on="1"] .cz2,
+.nexora-ph-cm-solution .cs-panel[data-on="2"] .cz3,
+.nexora-ph-cm-solution .cs-panel[data-on="3"] .cz4{display:flex}
+.nexora-ph-cm-solution .cz-sc>*{position:relative !important;left:auto !important;right:auto !important;top:auto !important;bottom:auto !important;width:auto !important;max-width:100% !important;transform:none !important;margin:0 !important;animation:none !important;height:auto !important;min-height:0 !important}
+.nexora-ph-cm-solution .cz-sc>.z1-arr,
+.nexora-ph-cm-solution .cz-sc>.z4-hub{display:none !important}
+.nexora-ph-cm-solution .cz4{flex-wrap:wrap;flex-direction:row}
+.nexora-ph-cm-solution .cz4>.z4-s{flex:1 1 calc(50% - 7px) !important;min-width:0}
+.nexora-ph-cm-solution .z3-cols{grid-template-columns:minmax(0,1fr)}
+.nexora-ph-cm-solution .z3-c{min-height:0}
+.nexora-ph-cm-solution .z3-mv{position:static !important;width:auto !important;margin:0 !important;animation:none !important}
+.nexora-ph-cm-solution .cs-side{display:none}
+.nexora-ph-cm-solution .cs-step{opacity:1;border-left-color:#F15E22}
+.nexora-ph-cm-solution .cs-step .cs-m{margin-top:18px}
+.nexora-ph-cm-solution .cs-m .cz-sc{position:relative;inset:auto;display:flex;opacity:1;visibility:visible;transform:none;transition:none}
+.nexora-ph-cm-solution .cs-m .cz-sc *{animation-play-state:running}
+}

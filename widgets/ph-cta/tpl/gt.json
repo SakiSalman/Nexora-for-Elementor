@@ -1,0 +1,42 @@
+{
+ "key": "gt",
+ "wrap": "gtp",
+ "design": "gt",
+ "sections": [
+  {
+   "label": "Content",
+   "fields": [
+    {
+     "id": "f1",
+     "label": "Heading",
+     "type": "text",
+     "default": "Move from GTM guesswork to"
+    },
+    {
+     "id": "f2",
+     "label": "Highlight",
+     "type": "text",
+     "default": "a clear sales plan today"
+    },
+    {
+     "id": "f3",
+     "label": "Description",
+     "type": "textarea",
+     "default": "If GTM decisions still feel scattered, we will help you find the gaps, set clear priorities, and build a plan your sales team can act on."
+    },
+    {
+     "id": "f4",
+     "label": "Link",
+     "type": "url",
+     "default": "https://tidycal.com/prospectshive/discovery-call"
+    },
+    {
+     "id": "f5",
+     "label": "Button label · Book a strategy call",
+     "type": "text",
+     "default": "Book a strategy call"
+    }
+   ]
+  }
+ ]
+}

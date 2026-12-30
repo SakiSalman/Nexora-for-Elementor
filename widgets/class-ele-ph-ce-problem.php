@@ -67,7 +67,7 @@ if ( ! class_exists( 'Nexora_PH_CE_Problem_Widget', false ) ) {
 				require_once NEXORA_ELE_PATH . 'includes/ph-tpl.php';
 			}
 
-			return nexora_ph_tpl_style_depends( $this, 'problem_template', [ 'nexora-ph-fonts', 'nexora-ph-shared', 'nexora-ph-ce-problem', 'nexora-ph-ob-problem', 'nexora-ph-cm-problem', 'nexora-ph-svc' ] );
+			return nexora_ph_tpl_style_depends( $this, 'problem_template', [ 'nexora-ph-fonts', 'nexora-ph-shared', 'nexora-ph-ce-problem', 'nexora-ph-ob-problem', 'nexora-ph-cm-problem', 'nexora-ph-svc', 'nexora-ph-svc-gt', 'nexora-ph-svc-aw' ] );
 		}
 
 		/**

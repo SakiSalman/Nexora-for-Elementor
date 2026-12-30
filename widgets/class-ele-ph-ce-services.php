@@ -66,7 +66,7 @@ if ( ! class_exists( 'Nexora_PH_CE_Services_Widget', false ) ) {
 				require_once NEXORA_ELE_PATH . 'includes/ph-tpl.php';
 			}
 
-			return nexora_ph_tpl_style_depends( $this, 'services_template', [ 'nexora-ph-fonts', 'nexora-ph-shared', 'nexora-ph-ce-services', 'nexora-ph-svc' ] );
+			return nexora_ph_tpl_style_depends( $this, 'services_template', [ 'nexora-ph-fonts', 'nexora-ph-shared', 'nexora-ph-ce-services', 'nexora-ph-svc', 'nexora-ph-svc-gt', 'nexora-ph-svc-aw' ] );
 		}
 
 		/**
@@ -77,7 +77,13 @@ if ( ! class_exists( 'Nexora_PH_CE_Services_Widget', false ) ) {
 				return [];
 			}
 
-			return [ 'nexora-ph-ce-hover' ];
+			$deps = [ 'nexora-ph-ce-hover' ];
+			// Tab arrows: only for the presets that use the svc-gt design.
+			if ( in_array( 'nexora-ph-svc-gt', $this->get_style_depends(), true ) ) {
+				$deps[] = 'nexora-ph-svc-gt';
+			}
+
+			return $deps;
 		}
 
 		/**

@@ -1,0 +1,370 @@
+{
+ "key": "fn",
+ "wrap": "gtp",
+ "design": "gt",
+ "append": [
+  "lgfn"
+ ],
+ "sections": [
+  {
+   "label": "Content",
+   "fields": [
+    {
+     "id": "f1",
+     "label": "Eyebrow",
+     "type": "text",
+     "default": "Fintech Lead Generation Services"
+    },
+    {
+     "id": "f2",
+     "label": "Heading",
+     "type": "text",
+     "default": "Build More"
+    },
+    {
+     "id": "f3",
+     "label": "Highlight",
+     "type": "text",
+     "default": "Pipeline"
+    },
+    {
+     "id": "f4",
+     "label": "Description",
+     "type": "textarea",
+     "default": "Struggling to reach qualified fintech prospects? Our fintech lead generation services help you target the right accounts, reach key decision-makers, and turn relevant outreach into qualified sales opportunities."
+    },
+    {
+     "id": "f5",
+     "label": "Link",
+     "type": "url",
+     "default": "https://tidycal.com/prospectshive/discovery-call"
+    },
+    {
+     "id": "f6",
+     "label": "Button label · Book A Call",
+     "type": "text",
+     "default": "Book A Call"
+    },
+    {
+     "id": "f7",
+     "label": "Link 2",
+     "type": "url",
+     "default": "#contact"
+    },
+    {
+     "id": "f8",
+     "label": "Button label 2 · Ask A Quote",
+     "type": "text",
+     "default": "Ask A Quote"
+    },
+    {
+     "id": "f9",
+     "label": "Icon (f9)",
+     "type": "icon",
+     "default": "zap"
+    },
+    {
+     "id": "f10",
+     "label": "Label · Full buying committee",
+     "type": "text",
+     "default": "Full buying committee"
+    },
+    {
+     "id": "f11",
+     "label": "Text · Finance, tech, risk, ops",
+     "type": "text",
+     "default": "Finance, tech, risk, ops"
+    },
+    {
+     "id": "f12",
+     "label": "Label 2 · Meeting booked",
+     "type": "text",
+     "default": "Meeting booked"
+    },
+    {
+     "id": "f13",
+     "label": "Text 2 · Tue, 10:00 AM",
+     "type": "text",
+     "default": "Tue, 10:00 AM"
+    },
+    {
+     "id": "f14",
+     "label": "Label 3 · Your fintech pipeline, liv…",
+     "type": "text",
+     "default": "Your fintech pipeline, live"
+    },
+    {
+     "id": "f15",
+     "label": "Text 3 · Example campaign",
+     "type": "text",
+     "default": "Example campaign"
+    },
+    {
+     "id": "f16",
+     "label": "Image",
+     "type": "image",
+     "default": "assets/tool-icon-ob-02.png"
+    },
+    {
+     "id": "f17",
+     "label": "Image alt",
+     "type": "text",
+     "default": "Clay"
+    },
+    {
+     "id": "f18",
+     "label": "Label 4 · Signal detected",
+     "type": "text",
+     "default": "Signal detected"
+    },
+    {
+     "id": "f19",
+     "label": "Text 4 · Northpay expanding to the …",
+     "type": "text",
+     "default": "Northpay expanding to the EU"
+    },
+    {
+     "id": "f20",
+     "label": "Text 5 · 2s ago",
+     "type": "text",
+     "default": "2s ago"
+    },
+    {
+     "id": "f21",
+     "label": "Text 6 · RB",
+     "type": "text",
+     "default": "RB"
+    },
+    {
+     "id": "f22",
+     "label": "Label 5 · Site visit identified",
+     "type": "text",
+     "default": "Site visit identified"
+    },
+    {
+     "id": "f23",
+     "label": "Text 7 · Head of Risk read your sec…",
+     "type": "text",
+     "default": "Head of Risk read your security page"
+    },
+    {
+     "id": "f24",
+     "label": "Text 8 · 4s ago",
+     "type": "text",
+     "default": "4s ago"
+    },
+    {
+     "id": "f25",
+     "label": "Label 6 · Claims checked",
+     "type": "text",
+     "default": "Claims checked"
+    },
+    {
+     "id": "f26",
+     "label": "Text 9 · Approved wording only",
+     "type": "text",
+     "default": "Approved wording only"
+    },
+    {
+     "id": "f27",
+     "label": "Text 10 · 15s ago",
+     "type": "text",
+     "default": "15s ago"
+    },
+    {
+     "id": "f28",
+     "label": "Label 7 · 18",
+     "type": "text",
+     "default": "18"
+    },
+    {
+     "id": "f29",
+     "label": "Text 11 · qualified meetings, exampl…",
+     "type": "text",
+     "default": "qualified meetings, example"
+    }
+   ]
+  },
+  {
+   "label": "List · Reach Qualified",
+   "repeater": {
+    "id": "r1",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Heading",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Reach Qualified"
+     },
+     {
+      "f1": "Fintech Prospects &"
+     }
+    ]
+   }
+  },
+  {
+   "label": "List · Attio",
+   "repeater": {
+    "id": "r2",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Image",
+      "type": "image"
+     },
+     {
+      "id": "f2",
+      "label": "Image alt",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Label",
+      "type": "text"
+     },
+     {
+      "id": "f4",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f5",
+      "label": "Text 2",
+      "type": "text"
+     },
+     {
+      "id": "v1",
+      "label": "Style 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "assets/tool-abm-attio.png",
+      "f2": "Attio",
+      "f3": "Account scored",
+      "f4": "ICP fit 94, Tier 1 payments",
+      "f5": "6s ago",
+      "v1": "--i:2"
+     },
+     {
+      "f1": "assets/tool-abm-salesnav.png",
+      "f2": "LinkedIn",
+      "f3": "Stakeholders mapped",
+      "f4": "CFO, CTO and Head of Risk",
+      "f5": "8s ago",
+      "v1": "--i:3"
+     },
+     {
+      "f1": "assets/tool-cm-claude.png",
+      "f2": "Claude",
+      "f3": "Proof matched by role",
+      "f4": "ROI for CFO, security for Risk",
+      "f5": "10s ago",
+      "v1": "--i:4"
+     },
+     {
+      "f1": "assets/tool-icon-ob-01.png",
+      "f2": "Instantly",
+      "f3": "Email sent",
+      "f4": "CFO, Northpay",
+      "f5": "13s ago",
+      "v1": "--i:5"
+     }
+    ]
+   }
+  },
+  {
+   "label": "List · HeyReach",
+   "repeater": {
+    "id": "r3",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Image",
+      "type": "image"
+     },
+     {
+      "id": "f2",
+      "label": "Image alt",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Label",
+      "type": "text"
+     },
+     {
+      "id": "f4",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f5",
+      "label": "Text 2",
+      "type": "text"
+     },
+     {
+      "id": "v1",
+      "label": "Style 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "assets/tool-abm-heyreach.png",
+      "f2": "HeyReach",
+      "f3": "LinkedIn reply",
+      "f4": "\"Looping in our CTO\"",
+      "f5": "18s ago",
+      "v1": "--i:7"
+     },
+     {
+      "f1": "assets/tool-abm-hubspot.png",
+      "f2": "HubSpot",
+      "f3": "Qualified handoff",
+      "f4": "Fit, need, authority, timing",
+      "f5": "21s ago",
+      "v1": "--i:8"
+     }
+    ]
+   }
+  },
+  {
+   "label": "List · 1,180",
+   "repeater": {
+    "id": "r4",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Label",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Text",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "1,180",
+      "f2": "fintech accounts mapped"
+     },
+     {
+      "f1": "3.4",
+      "f2": "stakeholders per account"
+     }
+    ]
+   }
+  }
+ ]
+}

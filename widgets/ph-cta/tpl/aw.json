@@ -1,0 +1,42 @@
+{
+ "key": "aw",
+ "wrap": "",
+ "design": "aw",
+ "sections": [
+  {
+   "label": "Content",
+   "fields": [
+    {
+     "id": "f1",
+     "label": "Heading",
+     "type": "text",
+     "default": "Save time with AI"
+    },
+    {
+     "id": "f2",
+     "label": "Highlight",
+     "type": "text",
+     "default": "automated sales workflows"
+    },
+    {
+     "id": "f3",
+     "label": "Description",
+     "type": "textarea",
+     "default": "Connect your CRM, outreach, and repetitive sales tasks into workflows that cut manual work and help your team move faster."
+    },
+    {
+     "id": "f4",
+     "label": "Link",
+     "type": "url",
+     "default": "https://tidycal.com/prospectshive/discovery-call"
+    },
+    {
+     "id": "f5",
+     "label": "Button label · Book a strategy call",
+     "type": "text",
+     "default": "Book a strategy call"
+    }
+   ]
+  }
+ ]
+}

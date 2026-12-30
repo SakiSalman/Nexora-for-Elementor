@@ -1,0 +1,141 @@
+{
+ "key": "fn",
+ "wrap": "gtp",
+ "design": "gt",
+ "sections": [
+  {
+   "label": "Content",
+   "fields": [
+    {
+     "id": "f1",
+     "label": "Eyebrow",
+     "type": "text",
+     "default": "Comparison"
+    },
+    {
+     "id": "f2",
+     "label": "Heading",
+     "type": "text",
+     "default": "What sets better fintech"
+    },
+    {
+     "id": "f3",
+     "label": "Highlight",
+     "type": "text",
+     "default": "lead generation apart"
+    },
+    {
+     "id": "f4",
+     "label": "Description",
+     "type": "textarea",
+     "default": "Not every fintech lead generation model delivers the same value once prospects move into the sales process."
+    },
+    {
+     "id": "f5",
+     "label": "Text · Prospects Hive",
+     "type": "text",
+     "default": "Prospects Hive"
+    },
+    {
+     "id": "f6",
+     "label": "Text 2 · Typical fintech lead gen a…",
+     "type": "text",
+     "default": "Typical fintech lead gen agency"
+    },
+    {
+     "id": "f7",
+     "label": "Link",
+     "type": "url",
+     "default": "https://tidycal.com/prospectshive/discovery-call"
+    },
+    {
+     "id": "f8",
+     "label": "Button label · Book A Call",
+     "type": "text",
+     "default": "Book A Call"
+    }
+   ]
+  },
+  {
+   "label": "List · Targeting",
+   "repeater": {
+    "id": "r1",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Text 2",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text 3",
+      "type": "text"
+     },
+     {
+      "id": "f4",
+      "label": "Text 4",
+      "type": "text"
+     },
+     {
+      "id": "f5",
+      "label": "Text 5",
+      "type": "text"
+     },
+     {
+      "id": "v15",
+      "label": "Style 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Targeting",
+      "f2": "✓",
+      "f3": "Targets accounts by ICP fit, signals, and deal potential",
+      "f4": "✓",
+      "f5": "Provides ICP targeting and prospect list building",
+      "v15": "cq-y2"
+     },
+     {
+      "f1": "Stakeholders",
+      "f2": "✓",
+      "f3": "Maps key stakeholders across complex fintech accounts",
+      "f4": "✕",
+      "f5": "May target one contact instead of the full stakeholder group",
+      "v15": "cq-n"
+     },
+     {
+      "f1": "Outreach",
+      "f2": "✓",
+      "f3": "Uses role-specific outreach with relevant business context",
+      "f4": "✓",
+      "f5": "Runs outreach and appointment-setting campaigns",
+      "v15": "cq-y2"
+     },
+     {
+      "f1": "Qualification",
+      "f2": "✓",
+      "f3": "Qualifies fit, need, authority, and timing before handoff",
+      "f4": "✕",
+      "f5": "Qualification may stop once a meeting is booked",
+      "v15": "cq-n"
+     },
+     {
+      "f1": "Reporting",
+      "f2": "✓",
+      "f3": "Tracks campaign impact through CRM and pipeline stages",
+      "f4": "✕",
+      "f5": "Reporting may focus on replies and meetings, not pipeline",
+      "v15": "cq-n"
+     }
+    ]
+   }
+  }
+ ]
+}

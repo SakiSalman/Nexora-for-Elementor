@@ -1,0 +1,367 @@
+{
+ "key": "gt",
+ "wrap": "gtp",
+ "design": "gt",
+ "sections": [
+  {
+   "label": "Content",
+   "fields": [
+    {
+     "id": "f1",
+     "label": "Eyebrow",
+     "type": "text",
+     "default": "Our Process"
+    },
+    {
+     "id": "f2",
+     "label": "Heading",
+     "type": "text",
+     "default": "How we build your GTM"
+    },
+    {
+     "id": "f3",
+     "label": "Highlight",
+     "type": "text",
+     "default": "from strategy to launch"
+    },
+    {
+     "id": "f4",
+     "label": "Description",
+     "type": "textarea",
+     "default": "We begin with your current sales process, then shape the GTM plan, prepare the systems, launch the motion, and use early results to improve what comes next."
+    }
+   ]
+  },
+  {
+   "label": "List · Audit",
+   "repeater": {
+    "id": "r1",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Text 2",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Title",
+      "type": "text"
+     },
+     {
+      "id": "f4",
+      "label": "Text 3",
+      "type": "textarea"
+     },
+     {
+      "id": "f5",
+      "label": "Text 4",
+      "type": "text"
+     },
+     {
+      "id": "f6",
+      "label": "Label",
+      "type": "text"
+     },
+     {
+      "id": "f7",
+      "label": "Text 5",
+      "type": "text"
+     },
+     {
+      "id": "f8",
+      "label": "Label 2",
+      "type": "text"
+     },
+     {
+      "id": "f9",
+      "label": "Icon",
+      "type": "icon"
+     },
+     {
+      "id": "f10",
+      "label": "Text 6",
+      "type": "text"
+     },
+     {
+      "id": "f11",
+      "label": "Label 3",
+      "type": "text"
+     },
+     {
+      "id": "f12",
+      "label": "Text 7",
+      "type": "text"
+     },
+     {
+      "id": "f13",
+      "label": "Label 4",
+      "type": "text"
+     },
+     {
+      "id": "f14",
+      "label": "Text 8",
+      "type": "text"
+     },
+     {
+      "id": "f15",
+      "label": "Text 9",
+      "type": "text"
+     },
+     {
+      "id": "f16",
+      "label": "Text 10",
+      "type": "text"
+     },
+     {
+      "id": "f17",
+      "label": "Text 11",
+      "type": "text"
+     },
+     {
+      "id": "f18",
+      "label": "Text 12",
+      "type": "text"
+     },
+     {
+      "id": "f19",
+      "label": "Text 13",
+      "type": "text"
+     },
+     {
+      "id": "f20",
+      "label": "Label 5",
+      "type": "text"
+     },
+     {
+      "id": "f21",
+      "label": "Text 14",
+      "type": "text"
+     },
+     {
+      "id": "f22",
+      "label": "Icon 2",
+      "type": "icon"
+     },
+     {
+      "id": "f23",
+      "label": "Title 2",
+      "type": "text"
+     },
+     {
+      "id": "f24",
+      "label": "Text 15",
+      "type": "text"
+     },
+     {
+      "id": "f25",
+      "label": "Icon 3",
+      "type": "icon"
+     },
+     {
+      "id": "f26",
+      "label": "Title 3",
+      "type": "text"
+     },
+     {
+      "id": "f27",
+      "label": "Text 16",
+      "type": "text"
+     },
+     {
+      "id": "f28",
+      "label": "Icon 4",
+      "type": "icon"
+     },
+     {
+      "id": "f29",
+      "label": "Title 4",
+      "type": "text"
+     },
+     {
+      "id": "f30",
+      "label": "Text 17",
+      "type": "text"
+     },
+     {
+      "id": "v1",
+      "label": "Style 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "01",
+      "f2": "Audit",
+      "f3": "Audit your current GTM",
+      "f4": "We review your offer, sales process, past pipeline, and current channels to find the GTM gaps that need fixing before we plan.",
+      "f5": "Focus",
+      "f6": "Offer and pipeline",
+      "f7": "Timeline",
+      "f8": "Week 1",
+      "f9": "checkcircle",
+      "f10": "What you get",
+      "f11": "A GTM gap report",
+      "f12": "Deals reviewed",
+      "f13": "86",
+      "f14": "last 12 months",
+      "f15": "Offer: unclear",
+      "f16": "ICP: too broad",
+      "f17": "Channels: 5 in use",
+      "f18": "CRM: gaps found",
+      "f19": "GTM gaps",
+      "f20": "7",
+      "f21": "ranked by impact",
+      "f22": "target",
+      "f23": "Offer review",
+      "f24": "Positioning and pricing checked.",
+      "f25": "target",
+      "f26": "Pipeline review",
+      "f27": "Won and lost deals analyzed.",
+      "f28": "target",
+      "f29": "Channel review",
+      "f30": "What works and what does not.",
+      "v1": "--bg: #E4E1F7; --i: 0"
+     },
+     {
+      "f1": "02",
+      "f2": "Market and ICP",
+      "f3": "Map your market and ICP",
+      "f4": "Apollo and Clay help us research the market, verify account data, and shape an ICP based on fit, timing, and sales potential.",
+      "f5": "Focus",
+      "f6": "Market research",
+      "f7": "Timeline",
+      "f8": "Weeks 1 to 2",
+      "f9": "checkcircle",
+      "f10": "What you get",
+      "f11": "A verified ICP and account list",
+      "f12": "Total market",
+      "f13": "48,200",
+      "f14": "accounts",
+      "f15": "Apollo: accounts found",
+      "f16": "Clay: data verified",
+      "f17": "Signals: added",
+      "f18": "Tiers: 3 defined",
+      "f19": "ICP accounts",
+      "f20": "1,240",
+      "f21": "fit and timing",
+      "f22": "target",
+      "f23": "Market sizing",
+      "f24": "Segments and demand mapped.",
+      "f25": "target",
+      "f26": "ICP tiers",
+      "f27": "Accounts ranked by fit.",
+      "f28": "target",
+      "f29": "Buying signals",
+      "f30": "Timing triggers chosen.",
+      "v1": "--bg: #D9EAF7; --i: 1"
+     },
+     {
+      "f1": "03",
+      "f2": "Playbook",
+      "f3": "Build the GTM playbook",
+      "f4": "We turn research into clear positioning, pricing, channel roles, qualification rules, and a sales playbook your team can use.",
+      "f5": "Focus",
+      "f6": "Strategy",
+      "f7": "Timeline",
+      "f8": "Weeks 2 to 3",
+      "f9": "checkcircle",
+      "f10": "What you get",
+      "f11": "A GTM playbook your team can use",
+      "f12": "Messaging angles",
+      "f13": "4",
+      "f14": "by persona",
+      "f15": "Value proposition",
+      "f16": "Pricing by segment",
+      "f17": "Channel roles",
+      "f18": "Qualification rules",
+      "f19": "Playbook",
+      "f20": "Ready",
+      "f21": "approved by team",
+      "f22": "target",
+      "f23": "Positioning",
+      "f24": "One clear message.",
+      "f25": "target",
+      "f26": "Channel plan",
+      "f27": "Email, LinkedIn, partners.",
+      "f28": "target",
+      "f29": "Sales playbook",
+      "f30": "Talk tracks and objections.",
+      "v1": "--bg: #FCE3D6; --i: 2"
+     },
+     {
+      "f1": "04",
+      "f2": "Systems",
+      "f3": "Set up GTM systems",
+      "f4": "Attio and Make.com connect account data, lead stages, routing, and follow-up rules, so your GTM system is ready before launch.",
+      "f5": "Focus",
+      "f6": "CRM and automation",
+      "f7": "Timeline",
+      "f8": "Weeks 3 to 4",
+      "f9": "checkcircle",
+      "f10": "What you get",
+      "f11": "A connected GTM system",
+      "f12": "Tools connected",
+      "f13": "6",
+      "f14": "one system",
+      "f15": "Attio: configured",
+      "f16": "Make.com: workflows live",
+      "f17": "Routing: automated",
+      "f18": "Follow-ups: scheduled",
+      "f19": "Data in sync",
+      "f20": "100%",
+      "f21": "before launch",
+      "f22": "target",
+      "f23": "CRM setup",
+      "f24": "Stages and fields ready.",
+      "f25": "target",
+      "f26": "Automation",
+      "f27": "Routing and follow-ups.",
+      "f28": "target",
+      "f29": "Reporting",
+      "f30": "Pipeline views built.",
+      "v1": "--bg: #FFF1CC; --i: 3"
+     },
+     {
+      "f1": "05",
+      "f2": "Launch",
+      "f3": "Launch, measure, refine",
+      "f4": "Using Instantly, HeyReach, Google Ads, and LinkedIn Ads, we launch outreach and paid campaigns, track replies and opportunities, then refine targeting and messaging from early results.",
+      "f5": "Focus",
+      "f6": "Launch and learn",
+      "f7": "Timeline",
+      "f8": "Week 4 onward",
+      "f9": "checkcircle",
+      "f10": "What you get",
+      "f11": "Live campaigns and monthly insights",
+      "f12": "Replies tracked",
+      "f13": "312",
+      "f14": "first month",
+      "f15": "Instantly: email live",
+      "f16": "HeyReach: LinkedIn live",
+      "f17": "Opportunities: growing",
+      "f18": "Tests: 3 running",
+      "f19": "Qualified meetings",
+      "f20": "24",
+      "f21": "first 60 days",
+      "f22": "target",
+      "f23": "Launch",
+      "f24": "Email and LinkedIn live.",
+      "f25": "target",
+      "f26": "Measure",
+      "f27": "Replies and opportunities.",
+      "f28": "target",
+      "f29": "Refine",
+      "f30": "Targeting and messaging.",
+      "v1": "--bg: #DDF1E6; --i: 4"
+     }
+    ]
+   }
+  }
+ ]
+}

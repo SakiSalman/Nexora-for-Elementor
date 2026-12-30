@@ -93,6 +93,19 @@
 			if (strip && typeof self._tabScrollLeft === 'number') {
 				strip.scrollLeft = self._tabScrollLeft;
 			}
+			/* The tabs change on their own (and on click): keep the active one inside the visible strip. */
+			var on = strip && strip.querySelector('.tab.on');
+			if (on && strip.scrollWidth > strip.clientWidth) {
+				var left = on.offsetLeft - strip.offsetLeft;
+				var right = left + on.offsetWidth;
+				var pad = 24;
+				if (left - pad < strip.scrollLeft) {
+					strip.scrollLeft = Math.max(left - pad, 0);
+				} else if (right + pad > strip.scrollLeft + strip.clientWidth) {
+					strip.scrollLeft = right + pad - strip.clientWidth;
+				}
+				self._tabScrollLeft = strip.scrollLeft;
+			}
 			syncTabArrows(root);
 		};
 		if (typeof requestAnimationFrame === 'function') requestAnimationFrame(run);

@@ -45,7 +45,7 @@ if ( 'cm' === $ce_process_tpl ) {
 }
 
 // Template presets: design copy of a service page, compiled from its design (see includes/ph-tpl.php).
-if ( isset( $settings['process_template'] ) && in_array( $settings['process_template'], [ 'em', 'at', 'hs' ], true ) ) {
+if ( isset( $settings['process_template'] ) && in_array( $settings['process_template'], [ 'em', 'at', 'hs', 'gt', 'fn', 'aw' ], true ) ) {
 	require_once NEXORA_ELE_PATH . 'includes/ph-tpl.php';
 	nexora_ph_tpl_render( 'ce-process', 'ph-ce-process', (string) $settings['process_template'], $uid, $settings );
 	return;

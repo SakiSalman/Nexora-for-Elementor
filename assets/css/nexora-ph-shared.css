@@ -2254,3 +2254,12 @@
         var(--ph-media-empty-base-end-stop, 100%)
     );
 }
+
+/* Mobile: scroll-driven reveal leaves cards half faded when the page stops scrolling; show them fully. */
+@media (max-width: 760px) {
+  .nexora-ph .reveal {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

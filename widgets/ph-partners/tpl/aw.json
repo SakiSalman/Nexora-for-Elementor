@@ -1,0 +1,111 @@
+{
+ "key": "aw",
+ "wrap": "",
+ "design": "aw",
+ "sections": [
+  {
+   "label": "Header",
+   "fields": [
+    {
+     "id": "f1",
+     "label": "Eyebrow",
+     "type": "text",
+     "default": "Partners"
+    },
+    {
+     "id": "f2",
+     "label": "Heading",
+     "type": "text",
+     "default": "Our official partners"
+    },
+    {
+     "id": "f3",
+     "label": "Text · Certified by the tools we …",
+     "type": "text",
+     "default": "Certified by the tools we build your system on."
+    }
+   ]
+  },
+  {
+   "label": "Partner cards",
+   "repeater": {
+    "id": "r1",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Image",
+      "type": "image"
+     },
+     {
+      "id": "f2",
+      "label": "Image alt",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Label",
+      "type": "text"
+     },
+     {
+      "id": "f4",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "v6",
+      "label": "Style 1",
+      "type": "hidden"
+     },
+     {
+      "id": "v7",
+      "label": "Style 2",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "assets/badge-instantly.webp",
+      "f2": "Instantly Certified Expert",
+      "f3": "Instantly",
+      "f4": "Certified Expert",
+      "v6": "float",
+      "v7": "height: 92px; width: auto"
+     },
+     {
+      "f1": "assets/badge-getsales.webp",
+      "f2": "GetSales Certified Expert",
+      "f3": "GetSales",
+      "f4": "Certified Expert",
+      "v6": "float2",
+      "v7": "height: 92px; width: auto"
+     },
+     {
+      "f1": "assets/badge-heyreach.webp",
+      "f2": "HeyReach Expert",
+      "f3": "HeyReach",
+      "f4": "Expert",
+      "v6": "float",
+      "v7": "height: 92px; width: auto"
+     },
+     {
+      "f1": "assets/badge-lemlist.webp",
+      "f2": "lemlist Service Partner",
+      "f3": "lemlist",
+      "f4": "Service Partner",
+      "v6": "float2",
+      "v7": "width: 100%; max-width: 150px; height: auto"
+     },
+     {
+      "f1": "assets/badge-apollo.webp",
+      "f2": "Apollo.io Certified Partner",
+      "f3": "Apollo.io",
+      "f4": "Certified Partner",
+      "v6": "float",
+      "v7": "height: 92px; width: auto"
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -133,11 +133,11 @@
 .nexora-ph-ce-process .stk-panel .ce-v3-mail{font-size:12.5px;padding:12px 14px}
 .nexora-ph-ce-process .stk-panel .ce-v5-bars{height:120px}
 .nexora-ph-ce-process .stk-panel .ce-v1-col b{font-size:20px}
-@media (max-width:1024px){.nexora-ph-ce-process .stk-card{grid-template-columns:1fr;top:calc(84px + var(--i) * 56px)}}
+@media (max-width:1024px){.nexora-ph-ce-process .stk-card{grid-template-columns:1fr;position:relative;top:auto}.nexora-ph-ce-process .stk{gap:20px}}
 @media (max-width:760px){
 .nexora-ph-ce-process .stk-sec{padding:72px 0 80px}
 .nexora-ph-ce-process .stk{gap:16px}
-.nexora-ph-ce-process .stk-card{position:sticky;top:calc(12px + var(--i) * 40px);padding:22px;border-radius:24px;gap:16px}
+.nexora-ph-ce-process .stk-card{position:relative;top:auto;padding:22px;border-radius:24px;gap:16px}
 .nexora-ph-ce-process .stk-lab{font-size:15px;gap:10px;min-height:0}
 .nexora-ph-ce-process .stk-lab em{display:inline-flex;align-items:center;justify-content:center;min-width:28px;height:28px;font-size:12px;padding:0 8px;background:#FFFFFF;box-shadow:0 4px 10px -6px rgba(11,22,32,.35)}
 .nexora-ph-ce-process .stk-left{gap:10px;padding:0}

@@ -69,5 +69,6 @@ if ( ! function_exists( 'nexora_ph_cm_compare_register_content_controls' ) ) {
 		nexora_ph_tpl_register( $widget, 'ph-cm-compare', 'em', [ 'compare_template' => 'em' ] );
 		require_once NEXORA_ELE_PATH . 'includes/ph-tpl.php';
 		nexora_ph_tpl_setup( $widget, 'ph-cm-compare', 'compare_template', [ 'at' => esc_html__( 'Attio CRM Setup (why teams move)', 'nexora-elementor' ), 'atc' => esc_html__( 'Attio CRM Setup (basic vs connected)', 'nexora-elementor' ), 'hsc' => esc_html__( 'HubSpot CRM Consulting (basic vs connected)', 'nexora-elementor' ) ], false );
+		nexora_ph_tpl_setup( $widget, 'ph-cm-compare', 'compare_template', [ 'gt' => esc_html__( 'Go-To-Market Services', 'nexora-elementor' ), 'fn' => esc_html__( 'Fintech Lead Generation', 'nexora-elementor' ), 'aw' => esc_html__( 'AI Workflow Automation', 'nexora-elementor' ) ] );
 	}
 }

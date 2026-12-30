@@ -1,0 +1,370 @@
+{
+ "key": "gt",
+ "wrap": "gtp",
+ "design": "gt",
+ "append": [
+  "lggt"
+ ],
+ "sections": [
+  {
+   "label": "Content",
+   "fields": [
+    {
+     "id": "f1",
+     "label": "Eyebrow",
+     "type": "text",
+     "default": "Go-To-Market Services"
+    },
+    {
+     "id": "f2",
+     "label": "Heading",
+     "type": "text",
+     "default": "Into"
+    },
+    {
+     "id": "f3",
+     "label": "Highlight",
+     "type": "text",
+     "default": "Pipeline"
+    },
+    {
+     "id": "f4",
+     "label": "Description",
+     "type": "textarea",
+     "default": "B2B go-to-market strategy and execution for a stronger pipeline. If your pipeline feels inconsistent, your targeting is too broad, or your GTM motion is unclear, we build and run a GTM engine that connects your market, sales execution, and measurable pipeline growth."
+    },
+    {
+     "id": "f5",
+     "label": "Link",
+     "type": "url",
+     "default": "https://tidycal.com/prospectshive/discovery-call"
+    },
+    {
+     "id": "f6",
+     "label": "Button label · Book A Call",
+     "type": "text",
+     "default": "Book A Call"
+    },
+    {
+     "id": "f7",
+     "label": "Link 2",
+     "type": "url",
+     "default": "#contact"
+    },
+    {
+     "id": "f8",
+     "label": "Button label 2 · Ask A Quote",
+     "type": "text",
+     "default": "Ask A Quote"
+    },
+    {
+     "id": "f9",
+     "label": "Icon (f9)",
+     "type": "icon",
+     "default": "zap"
+    },
+    {
+     "id": "f10",
+     "label": "Label · One GTM engine",
+     "type": "text",
+     "default": "One GTM engine"
+    },
+    {
+     "id": "f11",
+     "label": "Text · Outbound + Ads + Inbound",
+     "type": "text",
+     "default": "Outbound + Ads + Inbound"
+    },
+    {
+     "id": "f12",
+     "label": "Label 2 · Meeting booked",
+     "type": "text",
+     "default": "Meeting booked"
+    },
+    {
+     "id": "f13",
+     "label": "Text 2 · Tue, 10:00 AM",
+     "type": "text",
+     "default": "Tue, 10:00 AM"
+    },
+    {
+     "id": "f14",
+     "label": "Label 3 · Your GTM engine, live",
+     "type": "text",
+     "default": "Your GTM engine, live"
+    },
+    {
+     "id": "f15",
+     "label": "Text 3 · Running 24/7",
+     "type": "text",
+     "default": "Running 24/7"
+    },
+    {
+     "id": "f16",
+     "label": "Image",
+     "type": "image",
+     "default": "assets/tool-icon-ob-02.png"
+    },
+    {
+     "id": "f17",
+     "label": "Image alt",
+     "type": "text",
+     "default": "Clay"
+    },
+    {
+     "id": "f18",
+     "label": "Label 4 · Signal detected",
+     "type": "text",
+     "default": "Signal detected"
+    },
+    {
+     "id": "f19",
+     "label": "Text 4 · Brightlane raised Series A",
+     "type": "text",
+     "default": "Brightlane raised Series A"
+    },
+    {
+     "id": "f20",
+     "label": "Text 5 · 2s ago",
+     "type": "text",
+     "default": "2s ago"
+    },
+    {
+     "id": "f21",
+     "label": "Text 6 · RB",
+     "type": "text",
+     "default": "RB"
+    },
+    {
+     "id": "f22",
+     "label": "Label 5 · Site visit identified",
+     "type": "text",
+     "default": "Site visit identified"
+    },
+    {
+     "id": "f23",
+     "label": "Text 7 · VP Sales viewed pricing tw…",
+     "type": "text",
+     "default": "VP Sales viewed pricing twice"
+    },
+    {
+     "id": "f24",
+     "label": "Text 8 · 4s ago",
+     "type": "text",
+     "default": "4s ago"
+    },
+    {
+     "id": "f25",
+     "label": "Label 6 · Google Ads click",
+     "type": "text",
+     "default": "Google Ads click"
+    },
+    {
+     "id": "f26",
+     "label": "Text 9 · Searched \"gtm agency\"",
+     "type": "text",
+     "default": "Searched \"gtm agency\""
+    },
+    {
+     "id": "f27",
+     "label": "Text 10 · 15s ago",
+     "type": "text",
+     "default": "15s ago"
+    },
+    {
+     "id": "f28",
+     "label": "Label 7 · 24",
+     "type": "text",
+     "default": "24"
+    },
+    {
+     "id": "f29",
+     "label": "Text 11 · meetings in 60 days",
+     "type": "text",
+     "default": "meetings in 60 days"
+    }
+   ]
+  },
+  {
+   "label": "List · Go-To-Market Services",
+   "repeater": {
+    "id": "r1",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Heading",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Go-To-Market Services"
+     },
+     {
+      "f1": "That Turn Strategy"
+     }
+    ]
+   }
+  },
+  {
+   "label": "List · Attio",
+   "repeater": {
+    "id": "r2",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Image",
+      "type": "image"
+     },
+     {
+      "id": "f2",
+      "label": "Image alt",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Label",
+      "type": "text"
+     },
+     {
+      "id": "f4",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f5",
+      "label": "Text 2",
+      "type": "text"
+     },
+     {
+      "id": "v1",
+      "label": "Style 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "assets/tool-abm-attio.png",
+      "f2": "Attio",
+      "f3": "Account scored",
+      "f4": "ICP fit 92, Tier 1",
+      "f5": "6s ago",
+      "v1": "--i:2"
+     },
+     {
+      "f1": "assets/tool-abm-salesnav.png",
+      "f2": "LinkedIn",
+      "f3": "LinkedIn Ads served",
+      "f4": "Buying team saw your offer",
+      "f5": "8s ago",
+      "v1": "--i:3"
+     },
+     {
+      "f1": "assets/tool-cm-claude.png",
+      "f2": "Claude",
+      "f3": "Message drafted",
+      "f4": "Reviewed by Jordan K.",
+      "f5": "10s ago",
+      "v1": "--i:4"
+     },
+     {
+      "f1": "assets/tool-icon-ob-01.png",
+      "f2": "Instantly",
+      "f3": "Email sent",
+      "f4": "VP Sales, Brightlane",
+      "f5": "13s ago",
+      "v1": "--i:5"
+     }
+    ]
+   }
+  },
+  {
+   "label": "List · HeyReach",
+   "repeater": {
+    "id": "r3",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Image",
+      "type": "image"
+     },
+     {
+      "id": "f2",
+      "label": "Image alt",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Label",
+      "type": "text"
+     },
+     {
+      "id": "f4",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f5",
+      "label": "Text 2",
+      "type": "text"
+     },
+     {
+      "id": "v1",
+      "label": "Style 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "assets/tool-abm-heyreach.png",
+      "f2": "HeyReach",
+      "f3": "LinkedIn reply",
+      "f4": "\"Happy to chat next week\"",
+      "f5": "18s ago",
+      "v1": "--i:7"
+     },
+     {
+      "f1": "assets/tool-abm-hubspot.png",
+      "f2": "HubSpot",
+      "f3": "Meeting booked",
+      "f4": "Tue 10:00 AM, with your AE",
+      "f5": "21s ago",
+      "v1": "--i:8"
+     }
+    ]
+   }
+  },
+  {
+   "label": "List · 6,200",
+   "repeater": {
+    "id": "r4",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Label",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Text",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "6,200",
+      "f2": "contacts reached, first month"
+     },
+     {
+      "f1": "312",
+      "f2": "replies, first month"
+     }
+    ]
+   }
+  }
+ ]
+}

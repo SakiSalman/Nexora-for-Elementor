@@ -1,0 +1,119 @@
+{
+ "key": "aw",
+ "wrap": "",
+ "design": "aw",
+ "sections": [
+  {
+   "label": "Header and image",
+   "fields": [
+    {
+     "id": "f1",
+     "label": "Eyebrow",
+     "type": "text",
+     "default": "FAQ"
+    },
+    {
+     "id": "f2",
+     "label": "Heading",
+     "type": "text",
+     "default": "Questions about our AI"
+    },
+    {
+     "id": "f3",
+     "label": "Highlight",
+     "type": "text",
+     "default": "workflow automation services"
+    },
+    {
+     "id": "f4",
+     "label": "Description",
+     "type": "textarea",
+     "default": "Clear answers on what AI workflow automation is, what it can automate, how it works, and how it helps your business operations."
+    },
+    {
+     "id": "f5",
+     "label": "Image",
+     "type": "image",
+     "default": "assets/24db096df25d3eafe5b1285698d1f28d.webp"
+    },
+    {
+     "id": "f6",
+     "label": "Image alt",
+     "type": "text",
+     "default": "AI workflow automation FAQ illustration"
+    }
+   ]
+  },
+  {
+   "label": "Questions",
+   "repeater": {
+    "id": "r1",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Title",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Text",
+      "type": "textarea"
+     },
+     {
+      "id": "v1",
+      "label": "Attribute 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "What is AI workflow automation?",
+      "f2": "AI workflow automation connects your tools, data, and processes so repetitive tasks run automatically. Large language models like Claude and ChatGPT handle the steps that need judgment, such as research, scoring, writing, and classifying replies.",
+      "v1": "open=\"\""
+     },
+     {
+      "f1": "What does an AI automation agency do?",
+      "f2": "An AI automation agency audits your current process, finds manual work worth automating, designs and builds AI workflows and agents, connects your tools, tests everything on real data, and improves the system after launch.",
+      "v1": ""
+     },
+     {
+      "f1": "What workflows can Prospects Hive automate?",
+      "f2": "We automate prospect research and qualification, data scraping and enrichment, personalized outreach, reply classification, meeting prep, CRM updates, lead routing, sales alerts, and pipeline reporting.",
+      "v1": ""
+     },
+     {
+      "f1": "What is the difference between AI agents and regular automation?",
+      "f2": "Regular automation follows fixed if-then rules. AI agents can read context, make decisions, and write, so they handle tasks like researching an account or deciding what a reply means. We combine both, using rules where they are enough and agents where judgment is needed.",
+      "v1": ""
+     },
+     {
+      "f1": "Which AI models and tools do you use?",
+      "f2": "We use Claude, ChatGPT, Gemini, and Perplexity for AI steps, Make.com, n8n, and Zapier for orchestration, Clay, Apollo, Apify, RapidAPI, and Firecrawl for data, lemlist, Instantly, and HeyReach for outreach, and HubSpot or Attio for CRM. We also build on your existing stack.",
+      "v1": ""
+     },
+     {
+      "f1": "Do you use Make.com, n8n, or Zapier?",
+      "f2": "It depends on your needs. Make.com suits most visual GTM workflows, n8n is great for complex or self-hosted automation with full data control, and Zapier works well for simple app-to-app tasks your team already runs.",
+      "v1": ""
+     },
+     {
+      "f1": "Is our data secure with AI automation?",
+      "f2": "Yes. We use least-privilege access, store keys securely, only send AI models the data each step needs, and add human approval to sensitive actions. Every run is logged so you can see exactly what happened.",
+      "v1": ""
+     },
+     {
+      "f1": "How much does AI workflow automation cost?",
+      "f2": "Cost depends on the number of workflows, tools, and AI steps involved. We share a clear quote after a short discovery call, and many teams start with one or two high-impact workflows before scaling.",
+      "v1": ""
+     },
+     {
+      "f1": "How long does it take to launch AI workflows?",
+      "f2": "Most first workflows go live within two to four weeks, including discovery, build, and testing. More complex AI agents and multi-system orchestration can take longer, and we improve them every month after launch.",
+      "v1": ""
+     }
+    ]
+   }
+  }
+ ]
+}

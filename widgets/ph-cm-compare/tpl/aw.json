@@ -1,0 +1,140 @@
+{
+ "key": "aw",
+ "wrap": "",
+ "design": "aw",
+ "sections": [
+  {
+   "label": "Header and column titles",
+   "fields": [
+    {
+     "id": "f1",
+     "label": "Eyebrow",
+     "type": "text",
+     "default": "Comparison"
+    },
+    {
+     "id": "f2",
+     "label": "Heading",
+     "type": "text",
+     "default": "How Prospects Hive goes"
+    },
+    {
+     "id": "f3",
+     "label": "Highlight",
+     "type": "text",
+     "default": "beyond basic AI automation"
+    },
+    {
+     "id": "f4",
+     "label": "Description",
+     "type": "textarea",
+     "default": "A typical automation provider connects tools. Prospects Hive connects automation with the sales, outreach, and marketing processes behind those tools."
+    },
+    {
+     "id": "f5",
+     "label": "Title · Prospects Hive",
+     "type": "text",
+     "default": "Prospects Hive"
+    },
+    {
+     "id": "f6",
+     "label": "Title 2 · Typical AI automation agen…",
+     "type": "text",
+     "default": "Typical AI automation agency"
+    }
+   ]
+  },
+  {
+   "label": "Prospects Hive column",
+   "repeater": {
+    "id": "r1",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Item",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "✓",
+      "f2": "Builds prospect-to-CRM automation workflows"
+     },
+     {
+      "f1": "✓",
+      "f2": "Connects research, outreach, CRM, and follow-ups"
+     },
+     {
+      "f1": "✓",
+      "f2": "Automates research, enrichment, and personalization"
+     },
+     {
+      "f1": "✓",
+      "f2": "Creates workflows your team can run independently"
+     },
+     {
+      "f1": "✓",
+      "f2": "Improves workflows using performance feedback"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Other agency column",
+   "repeater": {
+    "id": "r2",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Item",
+      "type": "text"
+     },
+     {
+      "id": "v4",
+      "label": "Attribute 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "~",
+      "f2": "Creates automations for specific business tasks",
+      "v4": "style=\"background: #EEF5FB; color: #1A5A87\""
+     },
+     {
+      "f1": "~",
+      "f2": "Automates defined tasks using selected tools",
+      "v4": "style=\"background: #EEF5FB; color: #1A5A87\""
+     },
+     {
+      "f1": "✕",
+      "f2": "May focus only on task-based automation setup",
+      "v4": ""
+     },
+     {
+      "f1": "✕",
+      "f2": "May leave teams dependent after implementation",
+      "v4": ""
+     },
+     {
+      "f1": "✕",
+      "f2": "May not refine workflows after initial delivery",
+      "v4": ""
+     }
+    ]
+   }
+  }
+ ]
+}

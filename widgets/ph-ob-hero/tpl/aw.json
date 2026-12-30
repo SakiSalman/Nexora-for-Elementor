@@ -1,0 +1,259 @@
+{
+ "key": "aw",
+ "wrap": "",
+ "design": "aw",
+ "append": [
+  "lgaw"
+ ],
+ "sections": [
+  {
+   "label": "Hero",
+   "fields": [
+    {
+     "id": "f1",
+     "label": "Eyebrow",
+     "type": "text",
+     "default": "AI Workflow Automation Services"
+    },
+    {
+     "id": "f2",
+     "label": "Heading",
+     "type": "text",
+     "default": "AI Workflow Automation"
+    },
+    {
+     "id": "f3",
+     "label": "Heading 2 · That",
+     "type": "text",
+     "default": "That"
+    },
+    {
+     "id": "f4",
+     "label": "Highlight",
+     "type": "text",
+     "default": "Removes Manual Work"
+    },
+    {
+     "id": "f5",
+     "label": "Description",
+     "type": "textarea",
+     "default": "Prospects Hive is an AI automation agency that builds AI agents and connected workflows for research, personalization, CRM updates, and follow-up across email, LinkedIn, SMS, WhatsApp, and calls."
+    },
+    {
+     "id": "f6",
+     "label": "Link",
+     "type": "url",
+     "default": "https://tidycal.com/prospectshive/discovery-call"
+    },
+    {
+     "id": "f7",
+     "label": "Button label · Book A Call",
+     "type": "text",
+     "default": "Book A Call"
+    },
+    {
+     "id": "f8",
+     "label": "Link 2",
+     "type": "url",
+     "default": "#contact"
+    },
+    {
+     "id": "f9",
+     "label": "Button label 2 · Ask A Quote",
+     "type": "text",
+     "default": "Ask A Quote"
+    },
+    {
+     "id": "f10",
+     "label": "Icon (f10)",
+     "type": "icon",
+     "default": "mail"
+    },
+    {
+     "id": "f11",
+     "label": "Text · Email",
+     "type": "text",
+     "default": "Email"
+    },
+    {
+     "id": "f12",
+     "label": "Icon (f12)",
+     "type": "icon",
+     "default": "linkedin"
+    },
+    {
+     "id": "f13",
+     "label": "Text 2 · LinkedIn",
+     "type": "text",
+     "default": "LinkedIn"
+    },
+    {
+     "id": "f14",
+     "label": "Icon (f14)",
+     "type": "icon",
+     "default": "chat"
+    },
+    {
+     "id": "f15",
+     "label": "Text 3 · SMS",
+     "type": "text",
+     "default": "SMS"
+    },
+    {
+     "id": "f16",
+     "label": "Icon (f16)",
+     "type": "icon",
+     "default": "whatsapp"
+    },
+    {
+     "id": "f17",
+     "label": "Text 4 · WhatsApp",
+     "type": "text",
+     "default": "WhatsApp"
+    },
+    {
+     "id": "f18",
+     "label": "Icon (f18)",
+     "type": "icon",
+     "default": "phone"
+    },
+    {
+     "id": "f19",
+     "label": "Text 5 · Calls",
+     "type": "text",
+     "default": "Calls"
+    },
+    {
+     "id": "f20",
+     "label": "Icon (f20)",
+     "type": "icon",
+     "default": "mail"
+    },
+    {
+     "id": "f21",
+     "label": "Icon (f21)",
+     "type": "icon",
+     "default": "linkedin"
+    },
+    {
+     "id": "f22",
+     "label": "Icon (f22)",
+     "type": "icon",
+     "default": "whatsapp"
+    },
+    {
+     "id": "f23",
+     "label": "Icon (f23)",
+     "type": "icon",
+     "default": "phone"
+    },
+    {
+     "id": "f24",
+     "label": "Icon (f24)",
+     "type": "icon",
+     "default": "card"
+    },
+    {
+     "id": "f25",
+     "label": "Icon (f25)",
+     "type": "icon",
+     "default": "chip"
+    },
+    {
+     "id": "f26",
+     "label": "Label · AI agent",
+     "type": "text",
+     "default": "AI agent"
+    },
+    {
+     "id": "f27",
+     "label": "Text 6 · Reads, decides, acts",
+     "type": "text",
+     "default": "Reads, decides, acts"
+    },
+    {
+     "id": "f28",
+     "label": "Text 7 · Replies handled",
+     "type": "text",
+     "default": "Replies handled"
+    },
+    {
+     "id": "f29",
+     "label": "Label 2 · Automatically",
+     "type": "text",
+     "default": "Automatically"
+    },
+    {
+     "id": "f30",
+     "label": "Text 8 · Intent tagged and routed",
+     "type": "text",
+     "default": "Intent tagged and routed"
+    },
+    {
+     "id": "f31",
+     "label": "Text 9 · Every workflow",
+     "type": "text",
+     "default": "Every workflow"
+    },
+    {
+     "id": "f32",
+     "label": "Label 3 · 24/7",
+     "type": "text",
+     "default": "24/7"
+    },
+    {
+     "id": "f33",
+     "label": "Text 10 · Logged and monitored",
+     "type": "text",
+     "default": "Logged and monitored"
+    }
+   ]
+  },
+  {
+   "label": "Orbit logos",
+   "repeater": {
+    "id": "r1",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Image",
+      "type": "image"
+     },
+     {
+      "id": "f2",
+      "label": "Image alt",
+      "type": "text"
+     },
+     {
+      "id": "v1",
+      "label": "Style 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "assets/a46e7f531cd2786d90c41142f3e2c3ee.png",
+      "f2": "Supabase",
+      "v1": "--a: 200deg"
+     },
+     {
+      "f1": "assets/tool-cm-claude.png",
+      "f2": "Claude",
+      "v1": "--a: 240deg"
+     },
+     {
+      "f1": "assets/tool-cm-grok.png",
+      "f2": "Grok",
+      "v1": "--a: 280deg"
+     },
+     {
+      "f1": "assets/b029f6f465f5eca65892f78b6fd6cbeb.png",
+      "f2": "n8n",
+      "v1": "--a: 320deg"
+     }
+    ]
+   }
+  }
+ ]
+}

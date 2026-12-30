@@ -84,3 +84,15 @@
 .ph-story-poster{object-fit:cover;z-index:1}
 .ph-story-play{z-index:3}
 .ph-story-player.is-playing .ph-story-play,.ph-story-player.is-playing .ph-story-poster{display:none !important}
+/* Video popup. It is appended to <body>, outside .nexora-ph. */
+html.ph-story-lock{overflow:hidden;scrollbar-gutter:stable}
+.ph-story-modal{position:fixed;inset:0;z-index:2147483000;display:flex;align-items:center;justify-content:center;box-sizing:border-box;padding:68px 20px;background:rgba(6,12,18,.86);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);animation:ph-story-in .22s ease both}
+.ph-story-modal *{box-sizing:border-box}
+.ph-story-modal-box{position:relative;width:min(1040px,100%,calc((100vh - 136px) * 16 / 9));width:min(1040px,100%,calc((100dvh - 136px) * 16 / 9));aspect-ratio:16/9;border-radius:18px;background:#000;box-shadow:0 50px 100px -30px rgba(0,0,0,.8)}
+.ph-story-modal-box.is-tall{width:min(420px,100%,calc((100vh - 136px) * 9 / 16));width:min(420px,100%,calc((100dvh - 136px) * 9 / 16));aspect-ratio:9/16}
+.ph-story-modal-media{position:absolute;inset:0;display:block;width:100% !important;height:100% !important;max-width:none !important;border:0;border-radius:18px;background:#000}
+.ph-story-modal button.ph-story-modal-close{-webkit-appearance:none !important;appearance:none !important;position:absolute;top:-56px;right:0;width:44px !important;height:44px !important;min-width:0 !important;min-height:0 !important;margin:0 !important;padding:0 !important;display:flex !important;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.28) !important;border-radius:50% !important;background:rgba(255,255,255,.14) !important;color:#FFFFFF !important;line-height:1 !important;cursor:pointer;box-shadow:none !important;transition:background .2s ease !important}
+.ph-story-modal button.ph-story-modal-close:hover{background:#F15E22 !important;border-color:#F15E22 !important}
+.ph-story-modal button.ph-story-modal-close:focus-visible{outline:2px solid #FFFFFF !important;outline-offset:3px}
+@keyframes ph-story-in{from{opacity:0}to{opacity:1}}
+@media (prefers-reduced-motion:reduce){.ph-story-modal{animation:none}}

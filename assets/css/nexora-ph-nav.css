@@ -310,3 +310,44 @@ body.admin-bar .nav{top:32px}
 @keyframes menuIn{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
 @keyframes mmIn{from{opacity:0;transform:translateY(-10px) scale(.985)}to{opacity:1;transform:none}}
 @keyframes mmFade{from{opacity:0}to{opacity:1}}
+/* Opt-in "Light text (dark hero)": only while the bar is transparent at the top of the page. */
+.nav.nav-light>nav>a:first-child{position:relative}
+.nav.nav-light>nav>a:first-child img{transition:opacity .5s ease}
+.nav.nav-light>nav>a:first-child img.nav-logo-light{position:absolute;inset:0;width:100% !important;height:100% !important;max-width:none !important;object-fit:contain;object-position:left center;opacity:0;pointer-events:none}
+.nav.nav-light:not(.nav-solid):not(.m-open)>nav>a:first-child:has(.nav-logo-light) img{opacity:0}
+.nav.nav-light:not(.nav-solid):not(.m-open)>nav>a:first-child:has(.nav-logo-light) img.nav-logo-light{opacity:1}
+.nav.nav-light:not(.nav-solid):not(.m-open)>nav a.navlink:not(.on),
+.nav.nav-light:not(.nav-solid):not(.m-open)>nav button.navlink:not(.on){color:#E6EDF3 !important}
+.nav.nav-light:not(.nav-solid):not(.m-open)>nav a.navlink:not(.on):hover,
+.nav.nav-light:not(.nav-solid):not(.m-open)>nav button.navlink:not(.on):hover{color:#FFB08C !important;background:rgba(255,255,255,.08) !important}
+.nav.nav-light:not(.nav-solid):not(.m-open)>nav a.btn.btn-dark.nav-cta:not(:hover){background:var(--ph-accent,#F15E22) !important}
+/* "AI Workflow Automation" template: flat colors, so the bar and button fade smoothly on scroll. */
+.nav.nav-aw a.navlink.nav-arrow{display:inline-flex;align-items:center;gap:4px}
+.nav.nav-aw>nav{transition:background-color .5s ease,box-shadow .5s ease,border-color .5s ease,-webkit-backdrop-filter .5s ease,backdrop-filter .5s ease}
+.nav.nav-aw:not(.nav-solid):not(.m-open)>nav{background:rgba(255,250,246,0) !important}
+.nav.nav-aw.nav-solid:not(.m-open)>nav{background:var(--ph-nav-bar-solid,rgba(255,250,246,.92)) !important;-webkit-backdrop-filter:blur(14px) !important;backdrop-filter:blur(14px) !important}
+.nav.nav-aw a.navlink,.nav.nav-aw button.navlink{transition:color .5s ease,background-color .3s ease}
+.nav.nav-aw>nav a.btn.btn-dark.nav-cta{transition:background-color .5s ease,transform .25s ease,box-shadow .3s ease !important}
+.nav.nav-aw.nav-solid>nav a.btn.btn-dark.nav-cta:not(:hover):not(:focus-visible){background:var(--ph-btn-dark-end,#0B1620) !important}
+.nav.nav-aw a.btn.btn-dark.nav-cta,.nav.nav-aw .m-menu a.btn.btn-primary{font-weight:600 !important}
+.nav.nav-aw>nav>a:first-child img{object-fit:contain;object-position:left center}
+@media (max-width:360px){.nav.nav-aw>nav a.btn.btn-dark.nav-cta{padding:0 12px !important}.nav.nav-aw>nav a.btn.btn-dark.nav-cta .btn-arr{display:none}}
+/* Keep the template's own type when the Elementor kit sets a link typography (.elementor-kit-N a). */
+.nav.nav-aw a{font-family:"Poppins","Segoe UI",system-ui,sans-serif}
+.nav.nav-aw a.navlink{font-size:15px;font-weight:500}
+.nav.nav-aw a.navlink.on{font-weight:600 !important}
+.nav.nav-aw a.mm-all{font-size:13.5px;font-weight:600}
+.nav.nav-aw a.mm-other{font-size:14px;font-weight:600}
+.nav.nav-aw a.mm-item,.nav.nav-aw a.mm-cta,.nav.nav-aw .dd a{font-size:16px;font-weight:400}
+.nav.nav-aw .m-menu a.m-link{font-size:17px;font-weight:600}
+.nav.nav-aw .m-sub a{font-size:14.5px;font-weight:500}
+/* Open tab and panels are always light, so their text has its own dark color instead of the brand text color. */
+.nav.nav-aw>nav a.navlink.on,.nav.nav-aw>nav button.navlink.on,
+.nav.nav-aw .dd a,.nav.nav-aw a.mm-item,.nav.nav-aw a.mm-other,
+.nav.nav-aw .m-menu a.m-link,.nav.nav-aw .m-menu button.m-link:not(.on){color:var(--ph-nav-panel-text,#0B1620) !important}
+.nav.nav-aw .m-sub a{color:var(--ph-nav-panel-text,#2B3843) !important}
+.nav.nav-aw:not(.nav-solid):not(.m-open)>nav a.navlink:not(.on):not(:hover),
+.nav.nav-aw:not(.nav-solid):not(.m-open)>nav button.navlink:not(.on):not(:hover){color:var(--ph-nav-top-text,#E6EDF3) !important}
+.nav.nav-aw>nav a.navlink.on,.nav.nav-aw>nav button.navlink.on{transition-duration:.12s}
+.nav.nav-aw>nav button.menu-btn,.nav.nav-aw>nav button.menu-btn svg{color:var(--ph-nav-panel-text,#0B1620) !important}
+.nav.nav-aw>nav button.menu-btn svg,.nav.nav-aw>nav button.menu-btn svg path{stroke:var(--ph-nav-panel-text,#0B1620) !important}

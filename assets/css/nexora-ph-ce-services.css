@@ -40,7 +40,7 @@
 .nexora-ph-ce-services .card:hover,
 .nexora-ph-ce-services .hv-grid:not(:hover) .hv-card.hv-on,
 .nexora-ph-ce-services .hv-grid .hv-card:hover{transform:none}
-.nexora-ph-ce-services .hv-card.stack-sm{display:grid !important;grid-template-columns:minmax(0,1fr) minmax(0,1fr) !important;gap:14px !important;align-items:stretch;padding:22px !important}
+.nexora-ph-ce-services .hv-card.stack-sm{display:grid !important;grid-template-columns:minmax(0,1fr) !important;gap:16px !important;align-items:start;padding:22px !important}
 .nexora-ph-ce-services .hv-card.stack-sm>div:first-child{gap:12px !important}
 .nexora-ph-ce-services .hv-card.stack-sm h3{font-size:18px !important;line-height:1.25 !important}
 .nexora-ph-ce-services .hv-card.stack-sm ul{padding:14px !important;gap:10px !important;border-radius:16px !important}

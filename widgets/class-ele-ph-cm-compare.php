@@ -66,7 +66,7 @@ if ( ! class_exists( 'Nexora_PH_CM_Compare_Widget', false ) ) {
 				require_once NEXORA_ELE_PATH . 'includes/ph-tpl.php';
 			}
 
-			return nexora_ph_tpl_style_depends( $this, 'compare_template', [ 'nexora-ph-fonts', 'nexora-ph-shared', 'nexora-ph-cm-compare', 'nexora-ph-svc' ] );
+			return nexora_ph_tpl_style_depends( $this, 'compare_template', [ 'nexora-ph-fonts', 'nexora-ph-shared', 'nexora-ph-cm-compare', 'nexora-ph-svc', 'nexora-ph-svc-gt', 'nexora-ph-svc-aw' ] );
 		}
 
 		/**
@@ -77,7 +77,13 @@ if ( ! class_exists( 'Nexora_PH_CM_Compare_Widget', false ) ) {
 				return [];
 			}
 
-			return [ 'nexora-ph-ob', 'nexora-ph-ce-anchors' ];
+			$deps = [ 'nexora-ph-ob', 'nexora-ph-ce-anchors' ];
+			// Phone cards: only for the presets that use the svc-gt design.
+			if ( in_array( 'nexora-ph-svc-gt', $this->get_style_depends(), true ) ) {
+				$deps[] = 'nexora-ph-svc-gt';
+			}
+
+			return $deps;
 		}
 
 		/**
@@ -122,7 +128,7 @@ if ( ! class_exists( 'Nexora_PH_CM_Compare_Widget', false ) ) {
 			}
 
 			// Template presets: the design copy of a service page, compiled from its design (see includes/ph-tpl.php).
-			if ( isset( $settings['compare_template'] ) && in_array( $settings['compare_template'], [ 'em', 'at', 'atc', 'hsc' ], true ) ) {
+			if ( isset( $settings['compare_template'] ) && in_array( $settings['compare_template'], [ 'em', 'at', 'atc', 'hsc', 'gt', 'fn', 'aw' ], true ) ) {
 				require_once NEXORA_ELE_PATH . 'includes/ph-tpl.php';
 				nexora_ph_tpl_render( 'cm-compare', 'ph-cm-compare', (string) $settings['compare_template'], $uid, $settings );
 				return;

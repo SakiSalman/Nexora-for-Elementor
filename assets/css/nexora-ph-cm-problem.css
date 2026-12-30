@@ -57,3 +57,4 @@
 .nexora-ph-ce-problem .cm-tpl .pa-ph{display:flex;align-items:center;gap:10px}
 @media (min-width:1025px){.nexora-ph-ce-problem .cm-tpl .cxs-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr) !important}}
 @keyframes cm-czfl{50%{transform:translateY(-6px)}}
+@media (max-width:640px){.nexora-ph-ce-problem .cm-tpl .qb>.qb-doc{order:1}.nexora-ph-ce-problem .cm-tpl .qb>.qb-post{order:2}.nexora-ph-ce-problem .cm-tpl .qb>.qb-chat{order:3}.nexora-ph-ce-problem .cm-tpl .qb>.qb-ai{order:4}}

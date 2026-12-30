@@ -1,0 +1,202 @@
+{
+ "key": "fn",
+ "wrap": "gtp",
+ "design": "gt",
+ "sections": [
+  {
+   "label": "Content",
+   "fields": [
+    {
+     "id": "f1",
+     "label": "Eyebrow",
+     "type": "text",
+     "default": "The Solution"
+    },
+    {
+     "id": "f2",
+     "label": "Heading",
+     "type": "text",
+     "default": "Move qualified fintech"
+    },
+    {
+     "id": "f3",
+     "label": "Highlight",
+     "type": "text",
+     "default": "prospects into sales faster"
+    },
+    {
+     "id": "f4",
+     "label": "Description",
+     "type": "textarea",
+     "default": "Clear ICPs, buying signals, role-specific outreach, and lead qualification help reach the right fintech accounts and move stronger prospects to sales."
+    },
+    {
+     "id": "f5",
+     "label": "Link",
+     "type": "url",
+     "default": "https://tidycal.com/prospectshive/discovery-call"
+    },
+    {
+     "id": "f6",
+     "label": "Button label · Book A Call",
+     "type": "text",
+     "default": "Book A Call"
+    },
+    {
+     "id": "f7",
+     "label": "Text · Tier 1",
+     "type": "text",
+     "default": "Tier 1"
+    },
+    {
+     "id": "f8",
+     "label": "Title · Northpay",
+     "type": "text",
+     "default": "Northpay"
+    },
+    {
+     "id": "f9",
+     "label": "Text 2 · Payments, card issuing",
+     "type": "text",
+     "default": "Payments, card issuing"
+    },
+    {
+     "id": "f10",
+     "label": "Label · CFO",
+     "type": "text",
+     "default": "CFO"
+    },
+    {
+     "id": "f11",
+     "label": "Text 3 · ROI proof sent",
+     "type": "text",
+     "default": "ROI proof sent"
+    },
+    {
+     "id": "f12",
+     "label": "Label 2 · CMO",
+     "type": "text",
+     "default": "CMO"
+    },
+    {
+     "id": "f13",
+     "label": "Text 4 · Pipeline growth plan",
+     "type": "text",
+     "default": "Pipeline growth plan"
+    },
+    {
+     "id": "f14",
+     "label": "Label 3 · Head of Risk",
+     "type": "text",
+     "default": "Head of Risk"
+    },
+    {
+     "id": "f15",
+     "label": "Text 5 · Controls and audit",
+     "type": "text",
+     "default": "Controls and audit"
+    },
+    {
+     "id": "f16",
+     "label": "Label 4 · Ops lead",
+     "type": "text",
+     "default": "Ops lead"
+    },
+    {
+     "id": "f17",
+     "label": "Text 6 · Rollout plan",
+     "type": "text",
+     "default": "Rollout plan"
+    },
+    {
+     "id": "f18",
+     "label": "Text 7 · Qualified opportunity, sen…",
+     "type": "text",
+     "default": "Qualified opportunity, sent to sales"
+    }
+   ]
+  },
+  {
+   "label": "List · Target",
+   "repeater": {
+    "id": "r1",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Title",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text 2",
+      "type": "textarea"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Target",
+      "f2": "Target Accounts That Match ICP",
+      "f3": "We define your ICP and use buying signals to focus outreach on fintech accounts with the right fit, need, and a stronger reason to engage."
+     },
+     {
+      "f1": "Reach",
+      "f2": "Reach Every Key Decision-Maker",
+      "f3": "We map finance, tech, risk, and ops contacts so outreach reaches key decision-makers involved in evaluation, approval, and sales progress."
+     },
+     {
+      "f1": "Trust",
+      "f2": "Earn Trust with Relevant Proof",
+      "f3": "Role-specific messaging, relevant proof, and accurate claims make outreach credible and give fintech prospects one clear reason to engage."
+     },
+     {
+      "f1": "Qualify",
+      "f2": "Check Fit Before Sales Handoff",
+      "f3": "We qualify fit, need, authority, and timing before handoff, so sales spends more time on qualified prospects with a real path to pipeline."
+     }
+    ]
+   }
+  },
+  {
+   "label": "List · ICP fit",
+   "repeater": {
+    "id": "r2",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Label",
+      "type": "text"
+     },
+     {
+      "id": "v1",
+      "label": "Attribute 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "ICP fit",
+      "f2": "94",
+      "v1": ""
+     },
+     {
+      "f1": "Buying committee",
+      "f2": "4 of 4 reached",
+      "v1": "style=\"margin-top:6px\""
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,1487 @@
+{
+ "key": "gt",
+ "wrap": "gtp",
+ "design": "gt",
+ "sections": [
+  {
+   "label": "Content",
+   "fields": [
+    {
+     "id": "f1",
+     "label": "Eyebrow",
+     "type": "text",
+     "default": "What We Run"
+    },
+    {
+     "id": "f2",
+     "label": "Heading",
+     "type": "text",
+     "default": "One system and team"
+    },
+    {
+     "id": "f3",
+     "label": "Highlight",
+     "type": "text",
+     "default": "to run your growth"
+    },
+    {
+     "id": "f4",
+     "label": "Description",
+     "type": "textarea",
+     "default": "Coordinate outbound, ABM, paid ads, content and inbound, and RevOps around the buyers you want to reach, with one team running it all."
+    }
+   ]
+  },
+  {
+   "label": "List · GTM Engineering",
+   "repeater": {
+    "id": "r1",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "v0",
+      "label": "Style 1",
+      "type": "hidden"
+     },
+     {
+      "id": "v1",
+      "label": "Style 2",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "GTM Engineering",
+      "v0": "sbt0",
+      "v1": "sb-tb t0"
+     },
+     {
+      "f1": "Outbound",
+      "v0": "sbt1",
+      "v1": "sb-tb t1"
+     },
+     {
+      "f1": "Account-Based Marketing",
+      "v0": "sbt2",
+      "v1": "sb-tb t2"
+     },
+     {
+      "f1": "Paid Ads",
+      "v0": "sbt5",
+      "v1": "sb-tb t5"
+     },
+     {
+      "f1": "Content & Inbound",
+      "v0": "sbt3",
+      "v1": "sb-tb t3"
+     },
+     {
+      "f1": "RevOps",
+      "v0": "sbt4",
+      "v1": "sb-tb t4"
+     }
+    ]
+   }
+  },
+  {
+   "label": "GTM Engineering",
+   "fields": [
+    {
+     "id": "f5",
+     "label": "Text · GTM Engineering",
+     "type": "text",
+     "default": "GTM Engineering"
+    },
+    {
+     "id": "f6",
+     "label": "Title · Senior GTM engineers, buil…",
+     "type": "text",
+     "default": "Senior GTM engineers, built into your team"
+    },
+    {
+     "id": "f7",
+     "label": "Text 2 · We build and run the data,…",
+     "type": "textarea",
+     "default": "We build and run the data, signals, and workflows your sales team relies on, working inside your CRM and Slack like the rest of your team."
+    },
+    {
+     "id": "f8",
+     "label": "Link",
+     "type": "url",
+     "default": "https://tidycal.com/prospectshive/discovery-call"
+    },
+    {
+     "id": "f9",
+     "label": "Button label · Book a call",
+     "type": "text",
+     "default": "Book a call"
+    },
+    {
+     "id": "f10",
+     "label": "Label · Brightlane",
+     "type": "text",
+     "default": "Brightlane"
+    },
+    {
+     "id": "f11",
+     "label": "Text 3 · Account record",
+     "type": "text",
+     "default": "Account record"
+    },
+    {
+     "id": "f12",
+     "label": "Text 4 · High fit",
+     "type": "text",
+     "default": "High fit"
+    },
+    {
+     "id": "f13",
+     "label": "Text 5 · IN YOUR CRM",
+     "type": "text",
+     "default": "IN YOUR CRM"
+    },
+    {
+     "id": "f14",
+     "label": "Label 2 · Routed in 2 min",
+     "type": "text",
+     "default": "Routed in 2 min"
+    },
+    {
+     "id": "f15",
+     "label": "Text 6 · Owner Jordan K.",
+     "type": "text",
+     "default": "Owner Jordan K."
+    },
+    {
+     "id": "f16",
+     "label": "Text 7 · Slack alert",
+     "type": "text",
+     "default": "Slack alert"
+    },
+    {
+     "id": "f17",
+     "label": "Label 3 · Sent",
+     "type": "text",
+     "default": "Sent"
+    },
+    {
+     "id": "f18",
+     "label": "Text 8 · Illustrative workflow",
+     "type": "text",
+     "default": "Illustrative workflow"
+    }
+   ]
+  },
+  {
+   "label": "GTM Engineering · items 1",
+   "repeater": {
+    "id": "r2",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Item",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "01",
+      "f2": "Account targeting"
+     },
+     {
+      "f1": "02",
+      "f2": "Buyer research"
+     },
+     {
+      "f1": "03",
+      "f2": "Signal tracking"
+     },
+     {
+      "f1": "04",
+      "f2": "Lead scoring"
+     },
+     {
+      "f1": "05",
+      "f2": "CRM workflows"
+     },
+     {
+      "f1": "06",
+      "f2": "Sales handoff"
+     }
+    ]
+   }
+  },
+  {
+   "label": "GTM Engineering · items 2",
+   "repeater": {
+    "id": "r3",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Image",
+      "type": "image"
+     },
+     {
+      "id": "f2",
+      "label": "Image alt",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "v1",
+      "label": "Style 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "assets/tool-abm-salesnav.png",
+      "f2": "LinkedIn",
+      "f3": "New VP of Sales",
+      "v1": "--d:0.00s"
+     },
+     {
+      "f1": "assets/tool-icon-ob-02.png",
+      "f2": "Clay",
+      "f3": "Hiring 3 SDRs",
+      "v1": "--d:0.15s"
+     }
+    ]
+   }
+  },
+  {
+   "label": "GTM Engineering · items 3",
+   "repeater": {
+    "id": "r4",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Label",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "v0",
+      "label": "Style 1",
+      "type": "hidden"
+     },
+     {
+      "id": "v21",
+      "label": "Style 2",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "ICP score",
+      "f2": "92",
+      "v0": "--d:0.55s",
+      "v21": "g"
+     },
+     {
+      "f1": "Signal",
+      "f2": "New VP of Sales",
+      "v0": "--d:0.67s",
+      "v21": "o"
+     },
+     {
+      "f1": "Owner",
+      "f2": "Jordan K.",
+      "v0": "--d:0.79s",
+      "v21": "b"
+     },
+     {
+      "f1": "Research",
+      "f2": "Attached",
+      "v0": "--d:0.91s",
+      "v21": "g"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Outbound",
+   "fields": [
+    {
+     "id": "f19",
+     "label": "Text 9 · Outbound",
+     "type": "text",
+     "default": "Outbound"
+    },
+    {
+     "id": "f20",
+     "label": "Title 2 · Signal-based outbound that…",
+     "type": "text",
+     "default": "Signal-based outbound that books meetings"
+    },
+    {
+     "id": "f21",
+     "label": "Text 10 · Cold email and LinkedIn ou…",
+     "type": "textarea",
+     "default": "Cold email and LinkedIn outreach that starts from a real reason to reach out, reviewed by a human before anything is sent."
+    },
+    {
+     "id": "f22",
+     "label": "Link 2",
+     "type": "url",
+     "default": "https://tidycal.com/prospectshive/discovery-call"
+    },
+    {
+     "id": "f23",
+     "label": "Button label 2 · Book a call",
+     "type": "text",
+     "default": "Book a call"
+    },
+    {
+     "id": "f24",
+     "label": "Label 4 · To VP Sales at Brightlane",
+     "type": "text",
+     "default": "To VP Sales at Brightlane"
+    },
+    {
+     "id": "f25",
+     "label": "Text 11 · Your next 100 accounts, on…",
+     "type": "text",
+     "default": "Your next 100 accounts, on us"
+    },
+    {
+     "id": "f26",
+     "label": "Text 12 · High fit",
+     "type": "text",
+     "default": "High fit"
+    },
+    {
+     "id": "f27",
+     "label": "Text 13 · Saw you just raised and ar…",
+     "type": "text",
+     "default": "Saw you just raised and are hiring SDRs. Instead of a pitch, we will build your reps their"
+    },
+    {
+     "id": "f28",
+     "label": "Text 14 · next 100 target accounts",
+     "type": "text",
+     "default": "next 100 target accounts"
+    },
+    {
+     "id": "f29",
+     "label": "Text 15 · , each with a reason to re…",
+     "type": "text",
+     "default": ", each with a reason to reach out this week."
+    },
+    {
+     "id": "f30",
+     "label": "Text 16 · Should I send them over?",
+     "type": "text",
+     "default": "Should I send them over?"
+    },
+    {
+     "id": "f31",
+     "label": "Text 17 · J",
+     "type": "text",
+     "default": "J"
+    },
+    {
+     "id": "f32",
+     "label": "Text 18 · Jordan K.",
+     "type": "text",
+     "default": "Jordan K."
+    },
+    {
+     "id": "f33",
+     "label": "Text 19 · Edit",
+     "type": "text",
+     "default": "Edit"
+    },
+    {
+     "id": "f34",
+     "label": "Label 5 · Approved ✓",
+     "type": "text",
+     "default": "Approved ✓"
+    },
+    {
+     "id": "f35",
+     "label": "Text 20 · IN YOUR SEQUENCER",
+     "type": "text",
+     "default": "IN YOUR SEQUENCER"
+    },
+    {
+     "id": "f36",
+     "label": "Label 6 · Sends Tue, 9:10",
+     "type": "text",
+     "default": "Sends Tue, 9:10"
+    },
+    {
+     "id": "f37",
+     "label": "Text 21 · Approved by Jordan",
+     "type": "text",
+     "default": "Approved by Jordan"
+    },
+    {
+     "id": "f38",
+     "label": "Text 22 · Research",
+     "type": "text",
+     "default": "Research"
+    },
+    {
+     "id": "f39",
+     "label": "Label 7 · Attached",
+     "type": "text",
+     "default": "Attached"
+    },
+    {
+     "id": "f40",
+     "label": "Text 23 · Illustrative workflow",
+     "type": "text",
+     "default": "Illustrative workflow"
+    }
+   ]
+  },
+  {
+   "label": "Outbound · items 1",
+   "repeater": {
+    "id": "r5",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Item",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "01",
+      "f2": "ICP lists"
+     },
+     {
+      "f1": "02",
+      "f2": "Sending setup"
+     },
+     {
+      "f1": "03",
+      "f2": "Email sequences"
+     },
+     {
+      "f1": "04",
+      "f2": "LinkedIn outreach"
+     },
+     {
+      "f1": "05",
+      "f2": "Reply handling"
+     },
+     {
+      "f1": "06",
+      "f2": "Meeting booking"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Outbound · items 2",
+   "repeater": {
+    "id": "r6",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Image",
+      "type": "image"
+     },
+     {
+      "id": "f2",
+      "label": "Image alt",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "v1",
+      "label": "Style 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "assets/tool-abm-salesnav.png",
+      "f2": "LinkedIn",
+      "f3": "New VP of Sales",
+      "v1": "--d:0.00s"
+     },
+     {
+      "f1": "assets/tool-icon-ob-02.png",
+      "f2": "Clay",
+      "f3": "Raised Series A",
+      "v1": "--d:0.15s"
+     },
+     {
+      "f1": "assets/tool-icon-ob-01.png",
+      "f2": "Instantly",
+      "f3": "Email sequence: step 1",
+      "v1": "--d:0.30s"
+     },
+     {
+      "f1": "assets/f0d6c60dfa3afcf81a36c423b93b9415.png",
+      "f2": "Gmail",
+      "f3": "Email opened twice",
+      "v1": "--d:0.45s"
+     }
+    ]
+   }
+  },
+  {
+   "label": "ABM",
+   "fields": [
+    {
+     "id": "f41",
+     "label": "Text 24 · ABM",
+     "type": "text",
+     "default": "ABM"
+    },
+    {
+     "id": "f42",
+     "label": "Title 3 · Turn target accounts into …",
+     "type": "text",
+     "default": "Turn target accounts into pipeline"
+    },
+    {
+     "id": "f43",
+     "label": "Text 25 · We pick target accounts wi…",
+     "type": "textarea",
+     "default": "We pick target accounts with your team and reach the people involved in each purchase with ads, content, and outbound, so the whole buying group hears one story."
+    },
+    {
+     "id": "f44",
+     "label": "Link 3",
+     "type": "url",
+     "default": "https://tidycal.com/prospectshive/discovery-call"
+    },
+    {
+     "id": "f45",
+     "label": "Button label 3 · Book a call",
+     "type": "text",
+     "default": "Book a call"
+    },
+    {
+     "id": "f46",
+     "label": "Label 8 · Shared account plan",
+     "type": "text",
+     "default": "Shared account plan"
+    },
+    {
+     "id": "f47",
+     "label": "Text 26 · Brightlane, Tier 1",
+     "type": "text",
+     "default": "Brightlane, Tier 1"
+    },
+    {
+     "id": "f48",
+     "label": "Text 27 · Tier 1",
+     "type": "text",
+     "default": "Tier 1"
+    },
+    {
+     "id": "f49",
+     "label": "Label 9 · Sales next action",
+     "type": "text",
+     "default": "Sales next action"
+    },
+    {
+     "id": "f50",
+     "label": "Text 28 · Pending",
+     "type": "text",
+     "default": "Pending"
+    },
+    {
+     "id": "f51",
+     "label": "Text 29 · BUYING GROUP",
+     "type": "text",
+     "default": "BUYING GROUP"
+    },
+    {
+     "id": "f52",
+     "label": "Label 10 · 3 of 5 engaged",
+     "type": "text",
+     "default": "3 of 5 engaged"
+    },
+    {
+     "id": "f53",
+     "label": "Text 30 · This week",
+     "type": "text",
+     "default": "This week"
+    },
+    {
+     "id": "f54",
+     "label": "Text 31 · Next play",
+     "type": "text",
+     "default": "Next play"
+    },
+    {
+     "id": "f55",
+     "label": "Label 11 · Exec intro",
+     "type": "text",
+     "default": "Exec intro"
+    },
+    {
+     "id": "f56",
+     "label": "Text 32 · Illustrative workflow",
+     "type": "text",
+     "default": "Illustrative workflow"
+    }
+   ]
+  },
+  {
+   "label": "ABM · items 1",
+   "repeater": {
+    "id": "r7",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Item",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "01",
+      "f2": "Account selection"
+     },
+     {
+      "f1": "02",
+      "f2": "Buyer mapping"
+     },
+     {
+      "f1": "03",
+      "f2": "Account campaigns"
+     },
+     {
+      "f1": "04",
+      "f2": "Sales coordination"
+     },
+     {
+      "f1": "05",
+      "f2": "Pipeline reporting"
+     }
+    ]
+   }
+  },
+  {
+   "label": "ABM · items 2",
+   "repeater": {
+    "id": "r8",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Image",
+      "type": "image"
+     },
+     {
+      "id": "f2",
+      "label": "Image alt",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "v1",
+      "label": "Style 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "assets/tool-icon-ob-02.png",
+      "f2": "Clay",
+      "f3": "Account fit",
+      "v1": "--d:0.00s"
+     },
+     {
+      "f1": "assets/tool-abm-salesnav.png",
+      "f2": "LinkedIn",
+      "f3": "Contacts mapped",
+      "v1": "--d:0.15s"
+     },
+     {
+      "f1": "assets/tool-cm-google-analytics.png",
+      "f2": "Google Analytics",
+      "f3": "Engagement",
+      "v1": "--d:0.30s"
+     }
+    ]
+   }
+  },
+  {
+   "label": "ABM · items 3",
+   "repeater": {
+    "id": "r9",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Label",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "v0",
+      "label": "Style 1",
+      "type": "hidden"
+     },
+     {
+      "id": "v21",
+      "label": "Style 2",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Account tier",
+      "f2": "Prioritized",
+      "v0": "--d:0.55s",
+      "v21": "o"
+     },
+     {
+      "f1": "Buyer mapping",
+      "f2": "Mapped",
+      "v0": "--d:0.67s",
+      "v21": "b"
+     },
+     {
+      "f1": "Ads plus outbound",
+      "f2": "Coordinated",
+      "v0": "--d:0.79s",
+      "v21": "o"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Content and Inbound",
+   "fields": [
+    {
+     "id": "f57",
+     "label": "Text 33 · Content and Inbound",
+     "type": "text",
+     "default": "Content and Inbound"
+    },
+    {
+     "id": "f58",
+     "label": "Title 4 · Content that brings in rev…",
+     "type": "text",
+     "default": "Content that brings in revenue"
+    },
+    {
+     "id": "f59",
+     "label": "Text 34 · We interview your founders…",
+     "type": "textarea",
+     "default": "We interview your founders and team, then write posts, articles, and search pages built around real buyer questions. Your content ranks on Google, gets cited in AI answers like ChatGPT and Perplexity, and every inbound lead is routed to the right owner in your CRM."
+    },
+    {
+     "id": "f60",
+     "label": "Link 4",
+     "type": "url",
+     "default": "https://tidycal.com/prospectshive/discovery-call"
+    },
+    {
+     "id": "f61",
+     "label": "Button label 4 · Book a call",
+     "type": "text",
+     "default": "Book a call"
+    },
+    {
+     "id": "f62",
+     "label": "Label 12 · Your company",
+     "type": "text",
+     "default": "Your company"
+    },
+    {
+     "id": "f63",
+     "label": "Text 35 · Company page",
+     "type": "text",
+     "default": "Company page"
+    },
+    {
+     "id": "f64",
+     "label": "Text 36 · From founder call",
+     "type": "text",
+     "default": "From founder call"
+    },
+    {
+     "id": "f65",
+     "label": "Text 37 · 3 lessons from 200 sales c…",
+     "type": "text",
+     "default": "3 lessons from 200 sales calls about what B2B buyers actually ask before they book a demo."
+    },
+    {
+     "id": "f66",
+     "label": "Text 38 · Posted Tue, 8:30",
+     "type": "text",
+     "default": "Posted Tue, 8:30"
+    },
+    {
+     "id": "f67",
+     "label": "Label 13 · Read the post →",
+     "type": "text",
+     "default": "Read the post →"
+    },
+    {
+     "id": "f68",
+     "label": "Text 39 · INBOUND AND AI SEARCH",
+     "type": "text",
+     "default": "INBOUND AND AI SEARCH"
+    },
+    {
+     "id": "f69",
+     "label": "Label 14 · Found by buyers",
+     "type": "text",
+     "default": "Found by buyers"
+    },
+    {
+     "id": "f70",
+     "label": "Text 40 · Google, AI answers, Linked…",
+     "type": "text",
+     "default": "Google, AI answers, LinkedIn"
+    },
+    {
+     "id": "f71",
+     "label": "Text 41 · Illustrative workflow",
+     "type": "text",
+     "default": "Illustrative workflow"
+    }
+   ]
+  },
+  {
+   "label": "Content and Inbound · items 1",
+   "repeater": {
+    "id": "r10",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Item",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "01",
+      "f2": "Founder and team content"
+     },
+     {
+      "f1": "02",
+      "f2": "Search topic plan"
+     },
+     {
+      "f1": "03",
+      "f2": "Service and landing pages"
+     },
+     {
+      "f1": "04",
+      "f2": "AI answer visibility"
+     },
+     {
+      "f1": "05",
+      "f2": "Inbound lead routing"
+     },
+     {
+      "f1": "06",
+      "f2": "Design and publishing"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Content and Inbound · items 2",
+   "repeater": {
+    "id": "r11",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Image",
+      "type": "image"
+     },
+     {
+      "id": "f2",
+      "label": "Image alt",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "v1",
+      "label": "Style 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "assets/tool-abm-salesnav.png",
+      "f2": "LinkedIn",
+      "f3": "Founder call",
+      "v1": "--d:0.00s"
+     },
+     {
+      "f1": "assets/tool-cm-substack.png",
+      "f2": "Substack",
+      "f3": "Customer story",
+      "v1": "--d:0.15s"
+     },
+     {
+      "f1": "assets/tool-cm-search-console.png",
+      "f2": "Search Console",
+      "f3": "Ranking: page 1",
+      "v1": "--d:0.30s"
+     },
+     {
+      "f1": "assets/tool-cm-perplexity.png",
+      "f2": "Perplexity",
+      "f3": "Cited in AI answer",
+      "v1": "--d:0.45s"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Content and Inbound · items 3",
+   "repeater": {
+    "id": "r12",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Label",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Ranking on Google",
+      "f2": "✓"
+     },
+     {
+      "f1": "Cited in AI answers",
+      "f2": "✓"
+     },
+     {
+      "f1": "Inbound lead routed",
+      "f2": "✓"
+     }
+    ]
+   }
+  },
+  {
+   "label": "RevOps",
+   "fields": [
+    {
+     "id": "f72",
+     "label": "Text 42 · RevOps",
+     "type": "text",
+     "default": "RevOps"
+    },
+    {
+     "id": "f73",
+     "label": "Title 5 · CRM data, routing, and rep…",
+     "type": "text",
+     "default": "CRM data, routing, and reports you can trust"
+    },
+    {
+     "id": "f74",
+     "label": "Text 43 · We work in your HubSpot or…",
+     "type": "textarea",
+     "default": "We work in your HubSpot or Attio, or set up a new one, and use Clay to fill in and check records. We test changes before they go live and train your team."
+    },
+    {
+     "id": "f75",
+     "label": "Link 5",
+     "type": "url",
+     "default": "https://tidycal.com/prospectshive/discovery-call"
+    },
+    {
+     "id": "f76",
+     "label": "Button label 5 · Book a call",
+     "type": "text",
+     "default": "Book a call"
+    },
+    {
+     "id": "f77",
+     "label": "Label 15 · All accounts",
+     "type": "text",
+     "default": "All accounts"
+    },
+    {
+     "id": "f78",
+     "label": "Text 44 · One clean list in your CRM",
+     "type": "text",
+     "default": "One clean list in your CRM"
+    },
+    {
+     "id": "f79",
+     "label": "Text 45 · Clean",
+     "type": "text",
+     "default": "Clean"
+    },
+    {
+     "id": "f80",
+     "label": "Text 46 · Pipeline report",
+     "type": "text",
+     "default": "Pipeline report"
+    },
+    {
+     "id": "f81",
+     "label": "Label 16 · Updated",
+     "type": "text",
+     "default": "Updated"
+    },
+    {
+     "id": "f82",
+     "label": "Text 47 · Illustrative workflow",
+     "type": "text",
+     "default": "Illustrative workflow"
+    }
+   ]
+  },
+  {
+   "label": "RevOps · items 1",
+   "repeater": {
+    "id": "r13",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Item",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "01",
+      "f2": "Clean data"
+     },
+     {
+      "f1": "02",
+      "f2": "Lead routing"
+     },
+     {
+      "f1": "03",
+      "f2": "Attribution"
+     },
+     {
+      "f1": "04",
+      "f2": "Account tiers"
+     },
+     {
+      "f1": "05",
+      "f2": "AI workflows"
+     }
+    ]
+   }
+  },
+  {
+   "label": "RevOps · items 2",
+   "repeater": {
+    "id": "r14",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Image",
+      "type": "image"
+     },
+     {
+      "id": "f2",
+      "label": "Image alt",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "v1",
+      "label": "Style 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "assets/tool-cm-google-analytics.png",
+      "f2": "Google Analytics",
+      "f3": "Website form",
+      "v1": "--d:0.00s"
+     },
+     {
+      "f1": "assets/tool-icon-ob-02.png",
+      "f2": "Clay",
+      "f3": "Enrichment",
+      "v1": "--d:0.15s"
+     },
+     {
+      "f1": "assets/tool-cm-google-sheets.png",
+      "f2": "Google Sheets",
+      "f3": "CSV import",
+      "v1": "--d:0.30s"
+     },
+     {
+      "f1": "assets/tool-cm-notion.png",
+      "f2": "Notion",
+      "f3": "Sales playbook",
+      "v1": "--d:0.45s"
+     }
+    ]
+   }
+  },
+  {
+   "label": "RevOps · items 3",
+   "repeater": {
+    "id": "r15",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Label",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "v0",
+      "label": "Style 1",
+      "type": "hidden"
+     },
+     {
+      "id": "v21",
+      "label": "Style 2",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Brightlane",
+      "f2": "Merged",
+      "v0": "--d:0.55s",
+      "v21": "g"
+     },
+     {
+      "f1": "Northwind",
+      "f2": "Enriched",
+      "v0": "--d:0.67s",
+      "v21": "b"
+     },
+     {
+      "f1": "Helio",
+      "f2": "New owner",
+      "v0": "--d:0.79s",
+      "v21": "o"
+     },
+     {
+      "f1": "Orbit AI",
+      "f2": "Owner: your AE",
+      "v0": "--d:0.91s",
+      "v21": "n"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Paid Ads",
+   "fields": [
+    {
+     "id": "f83",
+     "label": "Text 48 · Paid Ads",
+     "type": "text",
+     "default": "Paid Ads"
+    },
+    {
+     "id": "f84",
+     "label": "Title 6 · Maximize the ROI of your a…",
+     "type": "text",
+     "default": "Maximize the ROI of your ad spend"
+    },
+    {
+     "id": "f85",
+     "label": "Text 49 · We run Google search ads f…",
+     "type": "textarea",
+     "default": "We run Google search ads for buyers already looking for a solution, and LinkedIn Ads that put your offer in front of target accounts by role and company. Every click is tracked through to pipeline in your CRM."
+    },
+    {
+     "id": "f86",
+     "label": "Link 6",
+     "type": "url",
+     "default": "https://tidycal.com/prospectshive/discovery-call"
+    },
+    {
+     "id": "f87",
+     "label": "Button label 6 · Book a call",
+     "type": "text",
+     "default": "Book a call"
+    },
+    {
+     "id": "f88",
+     "label": "Text 50 · b2b gtm agency",
+     "type": "text",
+     "default": "b2b gtm agency"
+    },
+    {
+     "id": "f89",
+     "label": "Label 17 · Sponsored · prospectshive.…",
+     "type": "text",
+     "default": "Sponsored · prospectshive.com"
+    },
+    {
+     "id": "f90",
+     "label": "Text 51 · Google Ads and LinkedIn Ad…",
+     "type": "text",
+     "default": "Google Ads and LinkedIn Ads"
+    },
+    {
+     "id": "f91",
+     "label": "Text 52 · High intent",
+     "type": "text",
+     "default": "High intent"
+    },
+    {
+     "id": "f92",
+     "label": "Label 18 · Go-to-Market Agency for B2…",
+     "type": "text",
+     "default": "Go-to-Market Agency for B2B Teams"
+    },
+    {
+     "id": "f93",
+     "label": "Text 53 · One team for outbound, ABM…",
+     "type": "text",
+     "default": "One team for outbound, ABM, and RevOps."
+    },
+    {
+     "id": "f94",
+     "label": "Text 54 · Book a strategy call",
+     "type": "text",
+     "default": "Book a strategy call"
+    },
+    {
+     "id": "f95",
+     "label": "Text 55 · .",
+     "type": "text",
+     "default": "."
+    },
+    {
+     "id": "f96",
+     "label": "Text 56 · Clicked Tue, 9:42",
+     "type": "text",
+     "default": "Clicked Tue, 9:42"
+    },
+    {
+     "id": "f97",
+     "label": "Label 19 · Form submitted",
+     "type": "text",
+     "default": "Form submitted"
+    },
+    {
+     "id": "f98",
+     "label": "Text 57 · IN YOUR CRM",
+     "type": "text",
+     "default": "IN YOUR CRM"
+    },
+    {
+     "id": "f99",
+     "label": "Label 20 · Demo booked",
+     "type": "text",
+     "default": "Demo booked"
+    },
+    {
+     "id": "f100",
+     "label": "Text 58 · Source: paid ads",
+     "type": "text",
+     "default": "Source: paid ads"
+    },
+    {
+     "id": "f101",
+     "label": "Text 59 · Illustrative workflow",
+     "type": "text",
+     "default": "Illustrative workflow"
+    }
+   ]
+  },
+  {
+   "label": "Paid Ads · items 1",
+   "repeater": {
+    "id": "r16",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Item",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "01",
+      "f2": "Google search campaigns"
+     },
+     {
+      "f1": "02",
+      "f2": "LinkedIn account targeting"
+     },
+     {
+      "f1": "03",
+      "f2": "Keyword and audience research"
+     },
+     {
+      "f1": "04",
+      "f2": "Landing pages"
+     },
+     {
+      "f1": "05",
+      "f2": "Conversion tracking"
+     },
+     {
+      "f1": "06",
+      "f2": "Cost per meeting"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Paid Ads · items 2",
+   "repeater": {
+    "id": "r17",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Image",
+      "type": "image"
+     },
+     {
+      "id": "f2",
+      "label": "Image alt",
+      "type": "text"
+     },
+     {
+      "id": "f3",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "v1",
+      "label": "Style 1",
+      "type": "hidden"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "assets/tool-abm-salesnav.png",
+      "f2": "LinkedIn",
+      "f3": "LinkedIn Ads: VP Sales",
+      "v1": "--d:0.15s"
+     },
+     {
+      "f1": "assets/tool-cm-google-analytics.png",
+      "f2": "Google Analytics",
+      "f3": "Pricing page visit",
+      "v1": "--d:0.30s"
+     }
+    ]
+   }
+  },
+  {
+   "label": "Paid Ads · items 3",
+   "repeater": {
+    "id": "r18",
+    "label": "Items",
+    "fields": [
+     {
+      "id": "f1",
+      "label": "Text",
+      "type": "text"
+     },
+     {
+      "id": "f2",
+      "label": "Label",
+      "type": "text"
+     }
+    ],
+    "rows": [
+     {
+      "f1": "Google Ads",
+      "f2": "Tracked"
+     },
+     {
+      "f1": "LinkedIn Ads",
+      "f2": "Tracked"
+     }
+    ]
+   }
+  }
+ ]
+}

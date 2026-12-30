@@ -88,11 +88,16 @@ if ( ! function_exists( 'nexora_ph_nav_html' ) ) {
 		if ( ! is_array( $settings ) ) {
 			$settings = [];
 		}
-		$rows = [];
+		$is_aw = 'aw' === nexora_ph_nav_text( $settings, 'nav_template', '' );
+		$rows  = [];
 		if ( isset( $settings['_items'] ) && is_array( $settings['_items'] ) ) {
 			$rows = $settings['_items'];
 		} else {
 			$rows = nexora_ph_nav_menu_items( (int) nexora_ph_nav_text( $settings, 'nav_menu', '0' ) );
+			// Only while no menu is selected: a selected menu always wins.
+			if ( $is_aw && (int) nexora_ph_nav_text( $settings, 'nav_menu', '0' ) <= 0 ) {
+				$rows = nexora_ph_nav_link_items( $settings );
+			}
 		}
 		$groups = nexora_ph_nav_groups_from_items( $rows, $settings );
 
@@ -120,6 +125,18 @@ if ( ! function_exists( 'nexora_ph_nav_html' ) ) {
 			$logo_img = '<img src="' . $src . '" alt="' . nexora_ph_nav_h( $logo_alt ) . '" style="height: 26px; width: auto; display: block">';
 		}
 
+		// Opt-in: light text and logo while the bar sits over a dark hero.
+		$light      = $is_aw || 'light' === nexora_ph_nav_text( $settings, 'nav_top_style', '' );
+		$logo_light = '';
+		if ( $light && '' !== $logo_img ) {
+			$light_src = isset( $settings['logo_image_light'] ) && is_array( $settings['logo_image_light'] ) ? trim( (string) ( $settings['logo_image_light']['url'] ?? '' ) ) : '';
+			if ( '' !== $light_src ) {
+				// Same short form as the main logo, so the shared assets/ rewrite expands it once.
+				$light_src  = false !== strpos( $light_src, 'logo-white.png' ) ? 'assets/logo-white.png' : ( function_exists( 'esc_url' ) ? esc_url( $light_src ) : htmlspecialchars( $light_src, ENT_QUOTES, 'UTF-8' ) );
+				$logo_light = '<img class="nav-logo-light" src="' . $light_src . '" alt="" aria-hidden="true">';
+			}
+		}
+
 		$desktop = '';
 		$phone   = '';
 		$panels  = '';
@@ -132,7 +149,8 @@ if ( ! function_exists( 'nexora_ph_nav_html' ) ) {
 			$mark    = $current ? ' on' : '';
 			$style   = $current ? ' style="color: var(--ph-ink, #0B1620); font-weight: 600"' : '';
 			if ( 'link' === $group['type'] ) {
-				$desktop .= '<a class="navlink' . $mark . '" data-nav-link' . nexora_ph_nav_attr_url( $group['url'] ) . $style . '>' . $label . '</a>';
+				$arrow    = ! empty( $group['chevron'] ) ? ' ' . nexora_ph_nav_chevron() : '';
+				$desktop .= '<a class="navlink' . ( '' !== $arrow ? ' nav-arrow' : '' ) . $mark . '" data-nav-link' . nexora_ph_nav_attr_url( $group['url'] ) . $style . '>' . $label . $arrow . '</a>';
 				$phone   .= '<a class="m-link' . $mark . '" data-nav-link' . nexora_ph_nav_attr_url( $group['url'] ) . $style . '>' . $label . ' <span aria-hidden="true">→</span></a>';
 				continue;
 			}
@@ -153,9 +171,9 @@ if ( ! function_exists( 'nexora_ph_nav_html' ) ) {
 		$button     = '<a class="btn btn-dark sheen nav-cta"' . nexora_ph_nav_attr_url( $btn_url ) . ' data-nav-link style="height: 46px; padding: 0 22px; font-size: 15px">' . nexora_ph_nav_h( $btn_text ) . ' ' . nexora_ph_nav_arrow() . '</a>';
 		$phone_btn  = '<a class="btn btn-primary sheen"' . nexora_ph_nav_attr_url( $btn_url ) . ' data-nav-link style="height: 52px; margin-top: 8px; font-size: 16px">' . nexora_ph_nav_h( $btn_text ) . ' ' . nexora_ph_nav_arrow() . '</a>';
 
-		return '<header class="nav">'
+		return '<header class="nav' . ( $light ? ' nav-light' : '' ) . ( $is_aw ? ' nav-aw' : '' ) . '">'
 			. '<nav aria-label="Main" class="wrap" style="height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 24px">'
-			. '<a' . nexora_ph_nav_attr_url( $logo_url ) . ' style="display: flex; align-items: center; text-decoration: none" aria-label="' . nexora_ph_nav_h( $logo_label ) . '">' . $logo_img . '</a>'
+			. '<a' . nexora_ph_nav_attr_url( $logo_url ) . ' style="display: flex; align-items: center; text-decoration: none" aria-label="' . nexora_ph_nav_h( $logo_label ) . '">' . $logo_img . $logo_light . '</a>'
 			. '<div class="hide-md nav-links">' . $desktop . '</div>'
 			. $button
 			. '<button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" data-nav-menu>'
